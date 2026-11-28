@@ -117,12 +117,20 @@ def _fonte_confiavel(fonte: str) -> bool:
 POR_FONTE = 4   # no máximo 4 notícias de cada fonte, para misturar Brasil e exterior
 
 
-def coletar(nicho: str, limite: int = 15) -> list[dict]:
+def manchetes_recentes(horas: int = 36, maximo: int = 30) -> list[str]:
+    """Manchetes já postadas nas últimas horas (para a IA não repetir o mesmo assunto)."""
+    corte = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() - horas * 3600))
+    return [h.get("manchete", h["titulo"]) for h in carregar_historico()
+            if h.get("quando", "") >= corte][-maximo:]
+
+
+def coletar(nicho: str, limite: int = 15, feeds: list[str] | None = None,
+            idade_horas: float | None = None) -> list[dict]:
     """Retorna até `limite` notícias inéditas do nicho, da mais nova para a mais antiga."""
     vistos = [_normalizar(h["titulo"]) for h in carregar_historico()]
     itens = []
-    limite_idade = time.time() - config.IDADE_MAXIMA_HORAS * 3600
-    for url in config.NICHOS[nicho]:
+    limite_idade = time.time() - (idade_horas or config.IDADE_MAXIMA_HORAS) * 3600
+    for url in (feeds or config.NICHOS[nicho]):
         feed = _baixar_feed(url)
         if feed is None:
             continue

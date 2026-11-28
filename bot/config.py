@@ -26,13 +26,13 @@ COR_SECUNDARIA = "#9AA4B2" # cinza
 # Para adicionar um nicho, copie uma linha e mude o nome e os termos.
 def _google_news(busca: str) -> str:
     from urllib.parse import quote
-    return (f"https://news.google.com/rss/search?q={quote(busca)}+when:6h"
+    return (f"https://news.google.com/rss/search?q={quote(busca)}+when:4h"
             "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
 
 def _google_news_en(busca: str) -> str:
     """Google Notícias em inglês (EUA), para notícias internacionais."""
     from urllib.parse import quote
-    return (f"https://news.google.com/rss/search?q={quote(busca)}+when:6h"
+    return (f"https://news.google.com/rss/search?q={quote(busca)}+when:4h"
             "&hl=en-US&gl=US&ceid=US:en")
 
 
@@ -51,7 +51,8 @@ NICHOS = {
         "https://www.infomoney.com.br/economia/feed/",
     ],
     "EMPREENDEDORISMO": [
-        _google_news("abertura de empresas OR Sebrae OR MEI OR recuperação judicial OR falências OR ABF franquias OR pequenos negócios dados"),
+        _google_news("MEI OR microempreendedores OR abertura de empresas OR Sebrae OR recuperação judicial OR falências OR franquias ABF"),
+        _google_news("dívida ativa OR PGFN OR inadimplência empresas OR Serasa empresas OR Receita Federal empresas"),
     ],
     "NEGÓCIOS": [
         _google_news("empresa lucro OR aquisição OR fusão OR varejo OR faturamento"),
@@ -98,7 +99,17 @@ NICHOS = {
     ],
 }
 # Notícias mais antigas que isso são ignoradas (horas)
-IDADE_MAXIMA_HORAS = 12
+IDADE_MAXIMA_HORAS = 6
+
+# PLANTÃO: a cada rodada o robô olha as manchetes principais do momento (Brasil e mundo).
+# Se houver um acontecimento GRANDE ainda não postado, ele fura a fila e posta na hora.
+FEEDS_PLANTAO = [
+    "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+]
+IDADE_MAXIMA_PLANTAO_HORAS = 3
 
 # ---------------------------------------------------------------
 # 3. RITMO DE POSTAGEM

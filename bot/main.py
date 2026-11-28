@@ -68,15 +68,31 @@ def rodada() -> None:
         return
 
     feitos = 0
-    for nicho in nicho_da_vez():
+    recentes = noticias.manchetes_recentes()
+
+    # 1) PLANTÃO: acontecimento grande ainda não postado fura a fila
+    plantao = None
+    try:
+        manchetes = noticias.coletar("PLANTÃO", limite=20, feeds=config.FEEDS_PLANTAO,
+                                     idade_horas=config.IDADE_MAXIMA_PLANTAO_HORAS)
+        print(f"[PLANTÃO] {len(manchetes)} manchetes recentes")
+        idx = redator.verificar_plantao(manchetes, recentes)
+        if idx is not None:
+            plantao = [manchetes[idx]]
+            print("[PLANTÃO] Acontecimento grande detectado:", manchetes[idx]["titulo"])
+    except Exception as erro:
+        print("[PLANTÃO] falhou, seguindo o rodízio normal:", erro)
+
+    ordem = (["PLANTÃO"] if plantao else []) + nicho_da_vez()
+    for nicho in ordem:
         if feitos >= config.POSTS_POR_EXECUCAO:
             break
-        lista = noticias.coletar(nicho)
+        lista = plantao if nicho == "PLANTÃO" else noticias.coletar(nicho)
         print(f"[{nicho}] {len(lista)} notícias inéditas")
         if not lista:
             continue
         try:
-            textos = redator.escrever(lista, nicho)
+            textos = redator.escrever(lista, nicho, recentes)
         except Exception as erro:  # problema com a IA nesse tema: tenta o próximo
             print(f"[{nicho}] erro na IA, indo para o próximo tema: {erro}")
             continue

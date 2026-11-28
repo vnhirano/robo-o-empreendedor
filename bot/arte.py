@@ -143,10 +143,10 @@ def camada_frente(manchete: str, linha_apoio: str, nicho: str, fonte_noticia: st
 
     # MANCHETE (encaixa o tamanho da letra no espaço)
     margem, largura_txt = 96, W - 96 - 70
-    for tamanho in range(92, 50, -4):
+    for tamanho in range(92, 42, -4):
         f_manchete = _fonte("Black", tamanho)
         linhas = _quebrar(manchete, f_manchete, largura_txt)
-        if len(linhas) <= (5 if h >= 1700 else 4):
+        if len(linhas) <= (6 if h >= 1700 else 5):
             break
     altura_linha = int(tamanho * 1.12)
     f_apoio = _fonte("Medium", 36)
