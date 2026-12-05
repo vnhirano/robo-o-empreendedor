@@ -169,8 +169,11 @@ com linha de direita, que busca engajamento. Receberá a lista de ASSUNTOS EM AL
 e o que já foi postado. Escolha UM assunto em alta que seja de POLÍTICA, ECONOMIA, MERCADO,
 GOVERNO, impostos, STF/Congresso, geopolítica ou grande empresa, e que ainda NÃO foi postado.
 Ignore futebol e esportes, celebridades, música, K-pop, novelas, séries, games, memes, promoções.
+Diga também se o assunto está QUENTE: um fato grande acontecendo AGORA que domina a conversa
+(ex.: votação/decisão importante em andamento, escândalo estourando, anúncio do governo que
+revoltou, eleição, queda forte de mercado). Assunto comum do dia NÃO é quente.
 Responda APENAS com JSON:
-{"assunto": "<assunto da lista ou null>", "busca": "<3 a 6 palavras em português para buscar a notícia no Google Notícias>"}"""
+{"assunto": "<assunto da lista ou null>", "busca": "<3 a 6 palavras em português para buscar a notícia no Google Notícias>", "quente": <true ou false>}"""
 
 
 def escolher_tendencia(tendencias: list[str], recentes: list[str]) -> dict | None:

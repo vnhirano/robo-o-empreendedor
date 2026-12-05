@@ -69,6 +69,8 @@ def rodada() -> None:
         return
 
     feitos = 0
+    quente = False
+    escolha = None
     recentes = noticias.manchetes_recentes()
 
     # 1) PLANTÃO: acontecimento grande ainda não postado fura a fila
@@ -137,8 +139,34 @@ def rodada() -> None:
 
         noticias.salvar_no_historico(noticia["titulo"], nicho, textos["manchete"], noticia["fonte"])
         feitos += 1
+        if nicho == "PLANTÃO" or (nicho == "EM ALTA" and escolha and escolha.get("quente")):
+            quente = True
 
     print(f"Rodada concluída: {feitos} post(s).")
+    definir_ritmo(quente)
+
+
+ESTADO = Path(__file__).resolve().parent.parent / "data" / "estado.json"
+
+
+def definir_ritmo(quente: bool) -> None:
+    """Notícia quente: a próxima rodada vem em 20 min (até RAPIDAS_MAX vezes seguidas).
+    Sem notícia quente: volta ao ritmo normal de hora em hora."""
+    import json
+    try:
+        estado = json.loads(ESTADO.read_text())
+    except Exception:
+        estado = {}
+    seguidas = estado.get("rapidas_seguidas", 0)
+    rapido = quente and seguidas < config.RAPIDAS_MAX
+    estado["rapidas_seguidas"] = seguidas + 1 if rapido else 0
+    ESTADO.write_text(json.dumps(estado))
+    ritmo = "rapido" if rapido else "normal"
+    print(f"Ritmo da próxima rodada: {ritmo}")
+    saida = os.getenv("GITHUB_OUTPUT")
+    if saida:
+        with open(saida, "a") as f:
+            f.write(f"ritmo={ritmo}\n")
 
 
 if __name__ == "__main__":

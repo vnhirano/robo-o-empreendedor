@@ -111,6 +111,10 @@ FEEDS_PLANTAO = [
 ]
 IDADE_MAXIMA_PLANTAO_HORAS = 3
 
+# NOTÍCIA QUENTE: quando há acontecimento grande, a próxima rodada vem em 20 min em vez de 1h.
+# Limite de rodadas rápidas seguidas (depois volta ao normal, mesmo que o assunto siga quente).
+RAPIDAS_MAX = 4
+
 # Ordem do rodízio de temas (política e economia aparecem mais vezes: são as que mais engajam)
 RODIZIO = ["POLÍTICA", "ECONOMIA", "MERCADO", "POLÍTICA", "GEOPOLÍTICA", "ECONOMIA",
            "NEGÓCIOS", "POLÍTICA", "CRIPTO", "ECONOMIA", "IMOBILIÁRIO", "POLÍTICA",
