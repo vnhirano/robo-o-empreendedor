@@ -111,7 +111,7 @@ FEEDS_PLANTAO = [
 ]
 IDADE_MAXIMA_PLANTAO_HORAS = 3
 
-# NOTÍCIA QUENTE: quando há acontecimento grande, a próxima rodada vem em 20 min em vez de 1h.
+# NOTÍCIA QUENTE: quando há acontecimento grande, a próxima rodada vem em 15 min em vez de 30 min.
 # Limite de rodadas rápidas seguidas (depois volta ao normal, mesmo que o assunto siga quente).
 RAPIDAS_MAX = 4
 

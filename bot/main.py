@@ -150,7 +150,7 @@ ESTADO = Path(__file__).resolve().parent.parent / "data" / "estado.json"
 
 
 def definir_ritmo(quente: bool) -> None:
-    """Notícia quente: a próxima rodada vem em 20 min (até RAPIDAS_MAX vezes seguidas).
+    """Notícia quente: a próxima rodada vem em 15 min (até RAPIDAS_MAX vezes seguidas).
     Sem notícia quente: volta ao ritmo normal de hora em hora."""
     import json
     try:
