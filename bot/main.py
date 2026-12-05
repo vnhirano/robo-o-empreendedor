@@ -90,7 +90,7 @@ def rodada() -> None:
     em_alta, lista_alta = [], []
     try:
         em_alta = tendencias.buscar()
-        escolha = redator.escolher_tendencia(em_alta, recentes) if not plantao else None
+        escolha = redator.escolher_tendencia(em_alta, recentes)
         if escolha:
             lista_alta = noticias.coletar("EM ALTA", feeds=[config._google_news(escolha["busca"])])
             print(f"[EM ALTA] '{escolha['assunto']}': {len(lista_alta)} notícias")

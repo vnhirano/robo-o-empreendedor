@@ -58,6 +58,8 @@ Como escrever o comentário (é ele que gera engajamento):
   contradição, ou uma pergunta que obriga o leitor a se posicionar.
   Exemplos de tom: "Mas o problema do Brasil é o MEI, né?" / "Quem paga a conta? Spoiler: você."
   / "E o corte de gastos, alguém viu?" / "Concorda ou vai defender?"
+  Esses exemplos mostram o TOM: NÃO copie as frases. Crie uma tirada nova e específica para cada
+  notícia, sem repetir bordões ("spoiler", "quem paga a conta") de posts anteriores.
 - Em notícia boa para o mercado ou para quem empreende, pode celebrar com a mesma pegada.
 - Em notícia neutra (setor, empresa), diga quem ganha e quem perde, de forma direta.
 - Nada de lição genérica ("fique de olho", "planeje-se").
@@ -107,7 +109,9 @@ postado. Diga se existe um ACONTECIMENTO GRANDE, recente e ainda NÃO postado, q
 fila agora. Exemplos de grande: resultado de eleição ou votação importante, decisão de juros
 (Copom/Fed), queda ou alta forte de bolsa/dólar, grande fusão/aquisição, prisão ou saída de
 figura central da economia/política, guerra/ataque com efeito econômico, desastre de grande
-impacto, medida do governo que afeta todo mundo. NÃO é grande: notícia de rotina, opinião,
+impacto NO BRASIL, medida do governo que afeta todo mundo. Tem que ser algo que o brasileiro
+comum vai comentar hoje no X. NÃO é grande: fato violento ou regional de outro país sem efeito
+claro no Brasil ou nos mercados (ex.: ataque a uma mina no Paquistão), notícia de rotina, opinião,
 esporte, celebridade, crime comum, curiosidade, assunto já postado (mesmo com outro título).
 Responda APENAS com JSON: {"urgente": <número da notícia ou null>, "motivo": "<curto>"}"""
 
