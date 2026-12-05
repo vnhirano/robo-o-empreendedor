@@ -4,6 +4,7 @@
 #   Cada rodada posta, espera até o próximo minuto 17 e então dispara a rodada seguinte sozinha.
 #   Assim o robô não depende do agendamento do GitHub, que atrasa em repositórios novos.
 #   O agendamento (schedule) fica só como reserva: se a corrente parar, ele a religa.
+#   Se houver NOTÍCIA QUENTE, a próxima rodada vem em 20 minutos (até 4 vezes seguidas).
 #   Repositório público = minutos ilimitados, então a espera não custa nada.
 name: Robo O Empreendedor
 
@@ -74,6 +75,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Rodar o robô
+        id: robo
         if: steps.guarda.outputs.pular == 'nao'
         continue-on-error: true      # mesmo se falhar, a corrente continua
         env:
@@ -96,16 +98,20 @@ jobs:
         run: |
           git config user.name "robo-o-empreendedor"
           git config user.email "robo@users.noreply.github.com"
-          git add data/postados.json
+          git add data/postados.json data/estado.json
           git diff --cached --quiet || (git commit -m "histórico de posts" && git push)
 
-      - name: Esperar o próximo minuto 17 e disparar a próxima rodada
+      - name: Esperar e disparar a próxima rodada (20 min se notícia quente; senão minuto 17)
         if: steps.guarda.outputs.continuar == 'sim' && (github.event_name == 'schedule' || github.event.inputs.corrente != 'nao')
         run: |
           AGORA=$(date +%s)
           MIN=$(date +%-M); SEG=$(date +%-S)
           ESPERA=$(( ( (17 - MIN + 60) % 60 ) * 60 - SEG ))
-          if [ "$ESPERA" -lt 600 ]; then ESPERA=$(( ESPERA + 3600 )); fi
+          if [ "$ESPERA" -lt 300 ]; then ESPERA=$(( ESPERA + 3600 )); fi
+          if [ "${{ steps.robo.outputs.ritmo }}" = "rapido" ]; then
+            ESPERA=$(( 20 * 60 - (SEG) ))
+            echo "Notícia quente: ritmo acelerado."
+          fi
           echo "Próxima rodada em $(( ESPERA / 60 )) minutos."
           sleep "$ESPERA"
           gh workflow run robo.yml -R "$GITHUB_REPOSITORY" --ref main -f formato=auto -f forcar=nao -f corrente=sim -f pai="$GITHUB_RUN_ID"
