@@ -1,10 +1,10 @@
 # Este arquivo diz ao GitHub QUANDO e COMO rodar o robô.
 #
 # COMO O "DESPERTADOR" FUNCIONA (corrente):
-#   Cada rodada posta, espera até o próximo minuto 17 e então dispara a rodada seguinte sozinha.
+#   Cada rodada posta, espera até o próximo minuto 17 ou 47 (a cada 30 min) e então dispara a rodada seguinte sozinha.
 #   Assim o robô não depende do agendamento do GitHub, que atrasa em repositórios novos.
 #   O agendamento (schedule) fica só como reserva: se a corrente parar, ele a religa.
-#   Se houver NOTÍCIA QUENTE, a próxima rodada vem em 20 minutos (até 4 vezes seguidas).
+#   Se houver NOTÍCIA QUENTE, a próxima rodada vem em 15 minutos (até 4 vezes seguidas).
 #   Repositório público = minutos ilimitados, então a espera não custa nada.
 name: Robo O Empreendedor
 
@@ -101,15 +101,15 @@ jobs:
           git add data/postados.json data/estado.json
           git diff --cached --quiet || (git commit -m "histórico de posts" && git push)
 
-      - name: Esperar e disparar a próxima rodada (20 min se notícia quente; senão minuto 17)
+      - name: Esperar e disparar a próxima rodada (15 min se notícia quente; senão minuto 17 ou 47)
         if: steps.guarda.outputs.continuar == 'sim' && (github.event_name == 'schedule' || github.event.inputs.corrente != 'nao')
         run: |
-          AGORA=$(date +%s)
           MIN=$(date +%-M); SEG=$(date +%-S)
-          ESPERA=$(( ( (17 - MIN + 60) % 60 ) * 60 - SEG ))
-          if [ "$ESPERA" -lt 300 ]; then ESPERA=$(( ESPERA + 3600 )); fi
+          # próxima rodada no minuto 17 ou 47 (a cada 30 min), com pelo menos 5 min de folga
+          ESPERA=$(( ( (17 - MIN + 60) % 30 ) * 60 - SEG ))
+          if [ "$ESPERA" -lt 300 ]; then ESPERA=$(( ESPERA + 1800 )); fi
           if [ "${{ steps.robo.outputs.ritmo }}" = "rapido" ]; then
-            ESPERA=$(( 20 * 60 - (SEG) ))
+            ESPERA=$(( 15 * 60 - SEG ))
             echo "Notícia quente: ritmo acelerado."
           fi
           echo "Próxima rodada em $(( ESPERA / 60 )) minutos."
