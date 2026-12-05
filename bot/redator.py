@@ -53,22 +53,25 @@ Regras por tema (siga a do tema informado):
 - Se nenhuma notícia da lista tiver potencial de engajamento para o público brasileiro, responda com
   "pular": true. É melhor não postar do que postar algo morno ou irrelevante.
 
-Como escrever o comentário (é ele que gera engajamento):
-- Uma tirada curta com o ponto de vista do perfil: ironia, sarcasmo leve, comparação que expõe a
-  contradição, ou uma pergunta que obriga o leitor a se posicionar.
-  Exemplos de tom: "Mas o problema do Brasil é o MEI, né?" / "Quem paga a conta? Spoiler: você."
-  / "E o corte de gastos, alguém viu?" / "Concorda ou vai defender?"
-  Esses exemplos mostram o TOM: NÃO copie as frases. Crie uma tirada nova e específica para cada
-  notícia, sem repetir bordões ("spoiler", "quem paga a conta") de posts anteriores.
+Como escrever (modelo: perfis de notícia que viralizam no X):
+- A MANCHETE já carrega o ponto de vista pela ESCOLHA e pelo ENQUADRAMENTO dos fatos, sem inventar
+  nada. Ex.: "ATÉ A FOLHA DIZ QUE LULA ESTÁ 'EM ESTADO DE NEGAÇÃO' SOBRE A CRISE", "CÂMARA APROVA
+  PRÊMIO DE R$ 500 MIL PARA CADA...", "CGU DE LULA PERDE 8 DIRETORES EM MENOS DE UM MÊS".
+  Destaque o detalhe que mais revolta, surpreende ou mostra contradição, com números.
+- O COMENTÁRIO (segunda parte) pode ser de 2 tipos, varie entre eles:
+  a) Um FATO EXTRA curto da própria notícia que reforça o ponto (número, contexto, comparação).
+     Ex.: "Só na revisão de sexta, setembro e outubro perderam mais 78 mil vagas."
+  b) Uma tirada IRÔNICA curta ou uma pergunta que provoca resposta.
+  Prefira (a) quando a notícia já fala por si; use (b) quando a contradição for evidente.
+- Não copie os exemplos acima; crie frases novas, sem repetir bordões de posts anteriores.
 - Em notícia boa para o mercado ou para quem empreende, pode celebrar com a mesma pegada.
-- Em notícia neutra (setor, empresa), diga quem ganha e quem perde, de forma direta.
 - Nada de lição genérica ("fique de olho", "planeje-se").
 
 Responda APENAS com um JSON válido, neste formato:
 {{
   "escolha": <número da notícia com maior potencial de engajamento>,
   "manchete": "<CAIXA ALTA, até 170 caracteres. Se a notícia tem números, COLOQUE OS NÚMEROS na manchete: valor antes → depois, variação em %, quantidade. Ex.: DÍVIDA DOS MEIS COM A UNIÃO DISPARA 142%, DE R$ 5,19 BI PARA R$ 12,57 BI, E CNPJS DEVEDORES DOBRAM PARA 3,62 MILHÕES>",
-  "comentario": "<1 ou 2 frases curtas, até 110 caracteres, com opinião/ironia/pergunta que gere engajamento>",
+  "comentario": "<até 120 caracteres: fato extra que reforça o ponto OU tirada irônica/pergunta>",
   "linha_apoio": "<frase curta para o vídeo, até 80 caracteres, que dê contexto>",
   "busca_imagem": "<2 a 4 palavras EM INGLÊS para buscar uma foto genérica de banco de imagens; nunca nomes de pessoas ou marcas>",
   "pular": <true se nenhuma notícia servir, senão false>
