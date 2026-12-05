@@ -111,6 +111,11 @@ FEEDS_PLANTAO = [
 ]
 IDADE_MAXIMA_PLANTAO_HORAS = 3
 
+# Ordem do rodízio de temas (política e economia aparecem mais vezes: são as que mais engajam)
+RODIZIO = ["POLÍTICA", "ECONOMIA", "MERCADO", "POLÍTICA", "GEOPOLÍTICA", "ECONOMIA",
+           "NEGÓCIOS", "POLÍTICA", "CRIPTO", "ECONOMIA", "IMOBILIÁRIO", "POLÍTICA",
+           "AUTOMOTIVO", "MERCADO", "IA", "EMPREENDEDORISMO"]
+
 # ---------------------------------------------------------------
 # 3. RITMO DE POSTAGEM
 # ---------------------------------------------------------------

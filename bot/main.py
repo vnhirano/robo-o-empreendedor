@@ -15,7 +15,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import arte, config, noticias, publicar, redator
+from . import tendencias, arte, config, noticias, publicar, redator
 
 PASTA_SAIDA = Path(__file__).resolve().parent.parent / "saida"
 
@@ -33,9 +33,10 @@ def hora_brasilia() -> int:
 
 def nicho_da_vez() -> list[str]:
     """Gira entre os nichos a cada hora; devolve a ordem de tentativa."""
-    nichos = list(config.NICHOS)
+    nichos = list(config.RODIZIO)
     inicio = (int(time.time() // 3600)) % len(nichos)
-    return nichos[inicio:] + nichos[:inicio]
+    ordem = nichos[inicio:] + nichos[:inicio]
+    return list(dict.fromkeys(ordem))   # tira repetidos mantendo a ordem
 
 
 def sortear_formato() -> str:
@@ -83,16 +84,32 @@ def rodada() -> None:
     except Exception as erro:
         print("[PLANTÃO] falhou, seguindo o rodízio normal:", erro)
 
-    ordem = (["PLANTÃO"] if plantao else []) + nicho_da_vez()
+    # 2) EM ALTA: assunto de política/economia que está bombando no X agora
+    em_alta, lista_alta = [], []
+    try:
+        em_alta = tendencias.buscar()
+        escolha = redator.escolher_tendencia(em_alta, recentes) if not plantao else None
+        if escolha:
+            lista_alta = noticias.coletar("EM ALTA", feeds=[config._google_news(escolha["busca"])])
+            print(f"[EM ALTA] '{escolha['assunto']}': {len(lista_alta)} notícias")
+    except Exception as erro:
+        print("[EM ALTA] falhou, seguindo o rodízio normal:", erro)
+
+    ordem = (["PLANTÃO"] if plantao else []) + (["EM ALTA"] if lista_alta else []) + nicho_da_vez()
     for nicho in ordem:
         if feitos >= config.POSTS_POR_EXECUCAO:
             break
-        lista = plantao if nicho == "PLANTÃO" else noticias.coletar(nicho)
+        if nicho == "PLANTÃO":
+            lista = plantao
+        elif nicho == "EM ALTA":
+            lista = lista_alta
+        else:
+            lista = noticias.coletar(nicho)
         print(f"[{nicho}] {len(lista)} notícias inéditas")
         if not lista:
             continue
         try:
-            textos = redator.escrever(lista, nicho, recentes)
+            textos = redator.escrever(lista, nicho, recentes, em_alta)
         except Exception as erro:  # problema com a IA nesse tema: tenta o próximo
             print(f"[{nicho}] erro na IA, indo para o próximo tema: {erro}")
             continue

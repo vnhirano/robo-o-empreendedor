@@ -133,13 +133,7 @@ def camada_frente(manchete: str, linha_apoio: str, nicho: str, fonte_noticia: st
     d.text((172, 82), config.NOME_PERFIL, font=_fonte("Black", 40), fill=branco)
     d.text((174, 132), config.ARROBA, font=_fonte("Medium", 26), fill=cinza)
 
-    # FONTE (canto superior direito)
-    txt_fonte = f"FONTE: {fonte_noticia.upper()}"[:34]
-    f_fonte = _fonte("Bold", 22)
-    larg = f_fonte.getlength(txt_fonte)
-    d.rounded_rectangle((W - 60 - larg - 36, 92, W - 60, 140), radius=24,
-                        fill=(0, 0, 0, 140), outline=(255, 255, 255, 60), width=2)
-    d.text((W - 60 - larg - 18, 116), txt_fonte, font=f_fonte, fill=branco, anchor="lm")
+    # (fonte não aparece mais na arte)
 
     # MANCHETE (encaixa o tamanho da letra no espaço)
     margem, largura_txt = 96, W - 96 - 70
