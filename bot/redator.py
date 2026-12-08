@@ -17,12 +17,11 @@ O objetivo é ENGAJAMENTO: o post precisa fazer a pessoa curtir, responder, repo
 
 Regras obrigatórias (o perfil é monetizado; quebrar estas regras derruba a conta):
 1. FATOS: use SOMENTE fatos do título e do resumo recebidos. Nunca invente números, nomes, datas,
-   declarações ou acusações. A manchete é informativa e fiel à notícia. A OPINIÃO vai só no comentário.
-2. O comentário pode ser irônico, sarcástico ou provocativo contra políticas, governos, partidos
-   e figuras públicas pelo que FIZERAM ou DISSERAM. Proibido: xingamento, palavrão, ofensa por
-   raça/religião/gênero/orientação, chamar alguém de criminoso sem condenação, incitar violência,
+   declarações ou acusações. Manchete e complemento são informativos e fiéis à notícia.
+2. O ponto de vista do perfil aparece só na ESCOLHA da notícia e no DESTAQUE dos fatos, nunca em
+   opinião escrita. Proibido: xingamento, ofensa, chamar alguém de criminoso sem condenação,
    desinformação, atacar pessoas comuns (não públicas).
-3. Sem hashtags, sem links. No máximo 1 emoji, e só se reforçar a ironia.
+3. Sem hashtags, sem links, sem emojis.
 4. Português do Brasil, linguagem de rede social, curta e afiada. Notícia em INGLÊS: traduza e
    conecte com o Brasil.
 
@@ -58,20 +57,19 @@ Como escrever (modelo: perfis de notícia que viralizam no X):
   nada. Ex.: "ATÉ A FOLHA DIZ QUE LULA ESTÁ 'EM ESTADO DE NEGAÇÃO' SOBRE A CRISE", "CÂMARA APROVA
   PRÊMIO DE R$ 500 MIL PARA CADA...", "CGU DE LULA PERDE 8 DIRETORES EM MENOS DE UM MÊS".
   Destaque o detalhe que mais revolta, surpreende ou mostra contradição, com números.
-- O COMENTÁRIO (segunda parte) pode ser de 2 tipos, varie entre eles:
-  a) Um FATO EXTRA curto da própria notícia que reforça o ponto (número, contexto, comparação).
-     Ex.: "Só na revisão de sexta, setembro e outubro perderam mais 78 mil vagas."
-  b) Uma tirada IRÔNICA curta ou uma pergunta que provoca resposta.
-  Prefira (a) quando a notícia já fala por si; use (b) quando a contradição for evidente.
-- Não copie os exemplos acima; crie frases novas, sem repetir bordões de posts anteriores.
-- Em notícia boa para o mercado ou para quem empreende, pode celebrar com a mesma pegada.
+- O COMENTÁRIO (segunda linha) é um FATO COMPLEMENTAR tirado da própria notícia (título ou resumo):
+  um número, um detalhe, um contexto ou uma consequência que a reportagem cita.
+  Ex.: "Só na revisão de sexta, setembro e outubro perderam mais 78 mil vagas."
+  SEM OPINIÃO: nada de ironia, pergunta, adjetivo de juízo ("absurdo", "vergonha") ou previsão
+  própria. Se o resumo não trouxer nenhum fato extra, deixe o comentário vazio ("").
+- Não repita na segunda linha o que já está na manchete.
 - Nada de lição genérica ("fique de olho", "planeje-se").
 
 Responda APENAS com um JSON válido, neste formato:
 {{
   "escolha": <número da notícia com maior potencial de engajamento>,
   "manchete": "<CAIXA ALTA, até 170 caracteres. Se a notícia tem números, COLOQUE OS NÚMEROS na manchete: valor antes → depois, variação em %, quantidade. Ex.: DÍVIDA DOS MEIS COM A UNIÃO DISPARA 142%, DE R$ 5,19 BI PARA R$ 12,57 BI, E CNPJS DEVEDORES DOBRAM PARA 3,62 MILHÕES>",
-  "comentario": "<até 120 caracteres: fato extra que reforça o ponto OU tirada irônica/pergunta>",
+  "comentario": "<até 120 caracteres: fato complementar da própria notícia, sem opinião; ou \"\">",
   "linha_apoio": "<frase curta para o vídeo, até 80 caracteres, que dê contexto>",
   "busca_imagem": "<2 a 4 palavras EM INGLÊS para buscar uma foto genérica de banco de imagens; nunca nomes de pessoas ou marcas>",
   "pular": <true se nenhuma notícia servir, senão false>
@@ -161,9 +159,14 @@ def escrever(noticias: list[dict], nicho: str, recentes: list[str] | None = None
 
 
 def texto_do_post(textos: dict, noticia: dict) -> str:
-    """Texto final do post no X: só a manchete (sem comentário, sem fonte), até 280 caracteres."""
+    """Texto final do post no X (até 280 caracteres): manchete + fato complementar, sem fonte.
+    Se não couber, o complemento sai e a manchete fica inteira."""
     manchete = f"++ {textos['manchete']}"
-    return manchete if len(manchete) <= 280 else manchete[:279] + "…"
+    complemento = (textos.get("comentario") or "").strip()
+    texto = f"{manchete}\n\n{complemento}" if complemento else manchete
+    if len(texto) > 280:
+        texto = manchete[:279] + ("…" if len(manchete) > 279 else "")
+    return texto
 
 def escolher_tendencia(tendencias: list[str], recentes: list[str]) -> dict | None:
     """Escolhe um assunto em alta no X que renda post. Devolve {"assunto", "busca"} ou None."""
