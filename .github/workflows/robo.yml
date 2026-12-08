@@ -72,9 +72,17 @@ jobs:
 
       - name: Instalar ffmpeg e bibliotecas
         if: steps.guarda.outputs.pular == 'nao'
+        timeout-minutes: 8
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt
+          # ffmpeg: usa o do sistema se existir; senão baixa via pip (rápido) e, por último, apt com limite de tempo
+          if ! command -v ffmpeg >/dev/null; then
+            if pip install -q imageio-ffmpeg; then
+              sudo ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+            fi
+          fi
+          command -v ffmpeg >/dev/null || (timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg) || echo "ffmpeg indisponível: posts em vídeo viram imagem nesta rodada"
+          ffmpeg -version | head -1 || true
 
       - name: Rodar o robô
         id: robo
