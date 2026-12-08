@@ -46,8 +46,10 @@ jobs:
           PAI: ${{ github.event.inputs.pai }}
         run: |
           PAI=${PAI:-0}
-          OUTRAS=$(gh run list -R "$GITHUB_REPOSITORY" --workflow robo.yml --limit 20 --json databaseId,status \
-            --jq "[.[] | select((.status==\"in_progress\" or .status==\"queued\" or .status==\"waiting\") and .databaseId != $GITHUB_RUN_ID and .databaseId != $PAI)] | length")
+          # rodada "na fila" há mais de 20 min é considerada travada e ignorada (o GitHub às vezes não a inicia)
+          LIMITE=$(date -u -d '20 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          OUTRAS=$(gh run list -R "$GITHUB_REPOSITORY" --workflow robo.yml --limit 20 --json databaseId,status,createdAt \
+            --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID and .databaseId != $PAI) | select(.status==\"in_progress\" or ((.status==\"queued\" or .status==\"waiting\") and .createdAt > \"$LIMITE\"))] | length")
           echo "Outras rodadas ativas: $OUTRAS"
           if [ "$OUTRAS" != "0" ]; then
             # já existe uma corrente: não cria outra
