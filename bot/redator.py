@@ -180,7 +180,7 @@ Diga também se o assunto está QUENTE: um fato grande acontecendo AGORA que dom
 (ex.: votação/decisão importante em andamento, escândalo estourando, anúncio do governo que
 revoltou, eleição, queda forte de mercado). Assunto comum do dia NÃO é quente.
 Responda APENAS com JSON:
-{"assunto": "<assunto da lista ou null>", "busca": "<3 a 6 palavras em português para buscar a notícia no Google Notícias>", "quente": <true ou false>}"""
+{"assunto": "<assunto da lista ou null>", "busca": "<2 a 4 palavras-chave em português, sem palavras como notícia/hoje/últimas>", "quente": <true ou false>}"""
 
 
 def escolher_tendencia(tendencias: list[str], recentes: list[str]) -> dict | None:

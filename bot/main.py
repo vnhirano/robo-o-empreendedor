@@ -94,6 +94,8 @@ def rodada() -> None:
         escolha = redator.escolher_tendencia(em_alta, recentes)
         if escolha:
             lista_alta = noticias.coletar("EM ALTA", feeds=[config._google_news(escolha["busca"])])
+            if not lista_alta:   # busca muito específica: tenta só com o nome do assunto
+                lista_alta = noticias.coletar("EM ALTA", feeds=[config._google_news(escolha["assunto"])])
             print(f"[EM ALTA] '{escolha['assunto']}': {len(lista_alta)} notícias")
     except Exception as erro:
         print("[EM ALTA] falhou, seguindo o rodízio normal:", erro)
