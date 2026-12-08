@@ -10,6 +10,7 @@ Uso:
   python -m bot.main --teste    -> gera um vídeo de exemplo, sem internet e sem postar
 """
 import os
+import shutil
 import random
 import sys
 import time
@@ -125,6 +126,8 @@ def rodada() -> None:
         formato = sortear_formato()
         print("Formato:", formato)
         url = None
+        if formato == "video" and not shutil.which("ffmpeg"):
+            formato = "imagem"   # sem ffmpeg nesta rodada: posta o card no lugar do vídeo
         if formato == "video":
             arquivo, _capa = arte.gerar_video(textos, noticia, PASTA_SAIDA)
         elif formato == "imagem":
