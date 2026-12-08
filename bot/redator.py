@@ -161,27 +161,9 @@ def escrever(noticias: list[dict], nicho: str, recentes: list[str] | None = None
 
 
 def texto_do_post(textos: dict, noticia: dict) -> str:
-    """Texto final do post no X (até 280 caracteres): manchete + comentário, sem fonte.
-    Se não couber, o comentário sai primeiro; a manchete com os números é preservada."""
+    """Texto final do post no X: só a manchete (sem comentário, sem fonte), até 280 caracteres."""
     manchete = f"++ {textos['manchete']}"
-    comentario = (textos.get("comentario") or "").strip()
-    texto = f"{manchete}\n\n{comentario}" if comentario else manchete
-    if len(texto) > 280:
-        texto = manchete[:279] + ("…" if len(manchete) > 279 else "")
-    return texto
-
-
-INSTRUCOES_TENDENCIA = """Você é o editor de um perfil de notícias de política e economia no X,
-com linha de direita, que busca engajamento. Receberá a lista de ASSUNTOS EM ALTA no X Brasil agora
-e o que já foi postado. Escolha UM assunto em alta que seja de POLÍTICA, ECONOMIA, MERCADO,
-GOVERNO, impostos, STF/Congresso, geopolítica ou grande empresa, e que ainda NÃO foi postado.
-Ignore futebol e esportes, celebridades, música, K-pop, novelas, séries, games, memes, promoções.
-Diga também se o assunto está QUENTE: um fato grande acontecendo AGORA que domina a conversa
-(ex.: votação/decisão importante em andamento, escândalo estourando, anúncio do governo que
-revoltou, eleição, queda forte de mercado). Assunto comum do dia NÃO é quente.
-Responda APENAS com JSON:
-{"assunto": "<assunto da lista ou null>", "busca": "<2 a 4 palavras-chave em português, sem palavras como notícia/hoje/últimas>", "quente": <true ou false>}"""
-
+    return manchete if len(manchete) <= 280 else manchete[:279] + "…"
 
 def escolher_tendencia(tendencias: list[str], recentes: list[str]) -> dict | None:
     """Escolhe um assunto em alta no X que renda post. Devolve {"assunto", "busca"} ou None."""
