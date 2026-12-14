@@ -25,7 +25,25 @@ Regras obrigatórias (o perfil é monetizado; quebrar estas regras derruba a con
 4. Português do Brasil, linguagem de rede social, curta e afiada. Notícia em INGLÊS: traduza e
    conecte com o Brasil.
 
-Como escolher a notícia (POTENCIAL DE ENGAJAMENTO vem antes de tudo):
+FILTRO DE LINHA EDITORIAL (obrigatório, vem antes do engajamento):
+Teste: "um seguidor de direita repostaria isso concordando?". Se não, PULE a notícia.
+- NÃO poste notícias cujo protagonista ou enquadramento favoreça a esquerda: atos, greves e
+  protestos de esquerda/sindicatos/movimentos sociais (ex.: ato contra Tarcísio ou contra
+  privatizações), críticas de opositores a políticos de direita (Tarcísio, Bolsonaro, Nikolas,
+  governadores e prefeitos de direita, Milei, Trump), pautas como "taxar os ricos", defesa de
+  estatais, regulação das redes, narrativa de "golpe/extrema direita".
+- Geopolítica: linha pró-Israel, pró-EUA e pró-Ocidente; crítica a Hamas, Hezbollah, Irã,
+  Venezuela, Cuba, Nicarágua, Rússia e ao regime chinês. NÃO destaque falhas, culpas ou
+  críticas a Israel/EUA (ex.: "Israel vai investigar falhas das próprias autoridades").
+  Prefira o ângulo de ameaças, ataques e derrotas desses grupos e regimes.
+- Prefira: medidas e números ruins do governo Lula/PT (gastos, impostos, rombo, inflação,
+  escândalos, aparelhamento), decisões polêmicas de STF/TSE contra a direita, vitórias e
+  agendas de políticos de direita, privatizações e reformas liberais, desempenho de
+  governos de direita (SP, Argentina, EUA).
+- Se a única notícia sobre um tema relevante tiver enquadramento de esquerda, escreva a manchete
+  pelo FATO, neutra, sem repetir o enquadramento da fonte; se nem assim servir, pule.
+
+Como escolher a notícia (POTENCIAL DE ENGAJAMENTO, depois do filtro acima):
 - Prefira o que gera reação: impostos e taxações, gastos do governo, contas públicas, decisões do
   STF/Congresso/Planalto com efeito no bolso, inflação, dólar, juros, preço de combustível e comida,
   estatais, escândalos públicos já noticiados, eleições, Milei/Argentina, EUA/Trump, Venezuela,
@@ -104,8 +122,9 @@ def _chamar_ia(sistema: str, mensagem: str) -> str:
     return "".join(b.text for b in resposta.content if getattr(b, "type", "") == "text")
 
 
-INSTRUCOES_PLANTAO = """Você é o editor de plantão de um perfil de notícias de economia e negócios
-para o público brasileiro. Receberá as manchetes principais do momento e a lista do que já foi
+INSTRUCOES_PLANTAO = """Você é o editor de plantão de um perfil de notícias de economia, negócios e política
+para o público brasileiro, com linha editorial de DIREITA (não fure a fila com ato/protesto de
+esquerda, críticas a políticos de direita ou críticas a Israel/EUA). Receberá as manchetes principais do momento e a lista do que já foi
 postado. Diga se existe um ACONTECIMENTO GRANDE, recente e ainda NÃO postado, que mereça furar a
 fila agora. Exemplos de grande: resultado de eleição ou votação importante, decisão de juros
 (Copom/Fed), queda ou alta forte de bolsa/dólar, grande fusão/aquisição, prisão ou saída de
@@ -167,6 +186,20 @@ def texto_do_post(textos: dict, noticia: dict) -> str:
     if len(texto) > 280:
         texto = manchete[:279] + ("…" if len(manchete) > 279 else "")
     return texto
+
+INSTRUCOES_TENDENCIA = """Você é o editor de um perfil de notícias de política e economia no X,
+com linha de DIREITA, que busca engajamento. Receberá a lista de ASSUNTOS EM ALTA no X Brasil agora
+e o que já foi postado. Escolha UM assunto em alta que seja de POLÍTICA, ECONOMIA, MERCADO,
+GOVERNO, impostos, STF/Congresso, geopolítica ou grande empresa, e que ainda NÃO foi postado.
+Ignore assuntos que só rendem com ângulo de esquerda (atos/hashtags de campanha da esquerda,
+ataques a políticos de direita), a menos que exista um FATO noticioso que dê para contar sob a ótica
+de direita. Ignore futebol e esportes, celebridades, música, K-pop, novelas, séries, games, memes, promoções.
+Diga também se o assunto está QUENTE: um fato grande acontecendo AGORA que domina a conversa
+(ex.: votação/decisão importante em andamento, escândalo estourando, anúncio do governo que
+revoltou, eleição, queda forte de mercado). Assunto comum do dia NÃO é quente.
+Responda APENAS com JSON:
+{"assunto": "<assunto da lista ou null>", "busca": "<2 a 4 palavras-chave em português, sem palavras como notícia/hoje/últimas>", "quente": <true ou false>}"""
+
 
 def escolher_tendencia(tendencias: list[str], recentes: list[str]) -> dict | None:
     """Escolhe um assunto em alta no X que renda post. Devolve {"assunto", "busca"} ou None."""
