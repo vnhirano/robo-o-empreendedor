@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Renovação por 30 dias da subvenção de R$ 2,12 por litro de diesel deve ser publicada nesta sexta, diz Fazenda",
-   "nicho": "ECONOMIA",
-   "manchete": "GOVERNO RENOVA POR 30 DIAS SUBVENÇÃO DE R$ 2,12 POR LITRO DE DIESEL",
-   "fonte": "g1",
-   "quando": "2026-11-26 19:18"
-  },
-  {
    "titulo": "Com mais US$ 6M no caixa, Avra aposta em P&D para crescer dentro da base",
    "nicho": "EMPREENDEDORISMO",
    "manchete": "AVRA CAPTA US$ 6 MILHÕES E APOSTA EM P&D PARA CRESCER DENTRO DA BASE DE CLIENTES",
@@ -3499,6 +3492,13 @@
    "manchete": "STF FORMA MAIORIA PARA MANTER REGRAS DA ESCALA 5X2 APROVADAS PELO CONGRESSO, E EMPRESAS TERÃO QUE SE ADAPTAR",
    "fonte": "g1",
    "quando": "2026-12-15 21:17"
+  },
+  {
+   "titulo": "Senador do PL cobra Fachin por quebra dos sigilos das filhas de Flávio Bolsonaro",
+   "nicho": "EM ALTA",
+   "manchete": "SENADOR DO PL COBRA FACHIN POR QUEBRA DOS SIGILOS DAS FILHAS DE FLÁVIO BOLSONARO",
+   "fonte": "VEJA",
+   "quando": "2026-12-15 21:47"
   }
  ]
 }
