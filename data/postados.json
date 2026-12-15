@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EUA propõem novas tarifas sobre produtos brasileiros, incluindo aeronaves",
-   "nicho": "ECONOMIA",
-   "manchete": "EUA PROPÕEM NOVAS TARIFAS SOBRE PRODUTOS BRASILEIROS, INCLUINDO AERONAVES",
-   "quando": "2026-11-25 13:40"
-  },
-  {
    "titulo": "Confederação Nacional da Indústria aciona STF contra regulamentação do fim da escala 6x1",
    "nicho": "EMPREENDEDORISMO",
    "manchete": "CNI VAI AO STF CONTRA A REGULAMENTAÇÃO DO FIM DA ESCALA 6X1",
@@ -3488,6 +3482,13 @@
    "manchete": "IRÃ ATACA VÁRIOS PETROLEIROS NO ESTREITO DE ORMUZ, SEGUNDO O UKMTO, E MÍSSIL HOUTHI É DERRUBADO PERTO DE RIAD",
    "fonte": "ABC News - Breaking News, Latest News and Videos",
    "quando": "2026-12-15 13:47"
+  },
+  {
+   "titulo": "Skydive: nova IA da OpenAI consegue controlar seu PC por texto ou áudio",
+   "nicho": "IA",
+   "manchete": "OPENAI LANÇA SKYDIVE, RECURSO QUE PERMITE AO CHATGPT CONTROLAR O COMPUTADOR POR COMANDO DE VOZ OU TEXTO",
+   "fonte": "Canaltech",
+   "quando": "2026-12-15 14:02"
   }
  ]
 }
