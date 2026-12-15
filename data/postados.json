@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-   "nicho": "IA",
-   "manchete": "DATA CENTERS DE IA FICAM MAIS DIFÍCEIS DE CONSTRUIR E A DÍVIDA ESTÁ MAIS CARA",
-   "quando": "2026-11-25 18:19"
-  },
-  {
    "titulo": "O presidente Lula sancionou na terça-feira (24) a lei que estabelece novas regras de ajuste fiscal para as contas públicas a partir de 2027. A norma permite ao governo ampliar o bloqueio de despesas para cumprir as metas fiscais e reduz, de 2,5% para 2%,",
    "nicho": "POLÍTICA",
    "manchete": "LULA SANCIONA LEI QUE AMPLIA BLOQUEIO DE GASTOS PÚBLICOS A PARTIR DE 2027",
@@ -3493,6 +3487,13 @@
    "manchete": "DIÁLOGO CITA AVAL DE MORAES PARA VIVIANE ATUAR EM AÇÃO DE VORCARO, E FÁBIO FARIA DISSE TER DÚVIDAS SOBRE A AUTORIZAÇÃO",
    "fonte": "Poder360",
    "quando": "2026-12-15 15:32"
+  },
+  {
+   "titulo": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
+   "nicho": "ECONOMIA",
+   "manchete": "CNI PREVÊ QUEDA DE 1,7% NA INDÚSTRIA DE TRANSFORMAÇÃO EM 2027, O SEGUNDO TOMBO SEGUIDO DO SETOR",
+   "fonte": "g1",
+   "quando": "2026-12-15 15:47"
   }
  ]
 }
