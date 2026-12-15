@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Norse Atlantic suspends all flights as it faces potential collapse",
-   "nicho": "NEGÓCIOS",
-   "manchete": "AÉREA NORSE ATLANTIC SUSPENDE TODOS OS VOOS E PODE PEDIR FALÊNCIA",
-   "fonte": "BBC",
-   "quando": "2026-11-26 11:50"
-  },
-  {
    "titulo": "Chevrolet Spark EUV ganha desconto de até R$ 15.000 e sai a preço de Geely EX2",
    "nicho": "AUTOMOTIVO",
    "manchete": "CHEVROLET SPARK EUV GANHA DESCONTO DE ATÉ R$ 15 MIL E FICA NO PREÇO DO GEELY EX2",
@@ -3499,6 +3492,13 @@
    "manchete": "DOW JONES CAI 600 PONTOS APÓS NOVA TENTATIVA DE RECUPERAÇÃO FRACASSAR, E AÇÕES DA NVIDIA ATINGEM NOVA MÍNIMA DO ANO",
    "fonte": "CNBC",
    "quando": "2026-12-15 18:17"
+  },
+  {
+   "titulo": "Pé-de-Meia, Farmácia Popular, saúde indígena e PAC: onde o governo propôs reduzir orçamento em 2027",
+   "nicho": "EM ALTA",
+   "manchete": "GOVERNO LULA PROPÕE REDUZIR ORÇAMENTO DE 2027 EM PÉ-DE-MEIA, FARMÁCIA POPULAR, SAÚDE INDÍGENA E PAC",
+   "fonte": "Estadão",
+   "quando": "2026-12-15 18:32"
   }
  ]
 }
