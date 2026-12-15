@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Walt Disney (DIS) Lifts Dividend On Strong Earnings, Is The Stock Still Cheap?",
-   "nicho": "NEGÓCIOS",
-   "manchete": "DISNEY AUMENTA DIVIDENDO APÓS RESULTADOS FORTES: A AÇÃO AINDA ESTÁ BARATA?",
-   "fonte": "Yahoo Finance",
-   "quando": "2026-11-26 21:17"
-  },
-  {
    "titulo": "VW Tempest mal chegou ao mercado e já vendeu 2 mil unidades",
    "nicho": "AUTOMOTIVO",
    "manchete": "VW TEMPEST JÁ VENDEU 2 MIL UNIDADES E OCUPA O LUGAR DEIXADO PELA KOMBI",
@@ -3499,6 +3492,13 @@
    "manchete": "SENADO DEVE VOTAR NESTA SEMANA PEC QUE ACABA COM A REELEIÇÃO PARA O EXECUTIVO, SINALIZA ALCOLUMBRE",
    "fonte": "O GLOBO",
    "quando": "2026-12-15 22:47"
+  },
+  {
+   "titulo": "Senado aprova projeto que permite que lojas divulguem vídeos de furtos",
+   "nicho": "POLÍTICA",
+   "manchete": "SENADO APROVA PROJETO QUE PERMITE A LOJAS DIVULGAR VÍDEOS DE FURTOS E ASSALTOS, MAS TEXTO AINDA PRECISA DE NOVA VOTAÇÃO",
+   "fonte": "g1",
+   "quando": "2026-12-15 23:02"
   }
  ]
 }
