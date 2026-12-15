@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "US announces new tariffs on host of countries including China",
-   "nicho": "NEGÓCIOS",
-   "manchete": "EUA ANUNCIAM NOVAS TARIFAS SOBRE VÁRIOS PAÍSES, INCLUINDO CHINA E UNIÃO EUROPEIA",
-   "quando": "2026-11-25 15:18"
-  },
-  {
    "titulo": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
    "nicho": "AUTOMOTIVO",
    "manchete": "VOTAÇÃO NA UE SOBRE O 'FULL SELF-DRIVING' DA TESLA É ADIADA PARA 15 DE DEZEMBRO",
@@ -3490,6 +3484,13 @@
    "manchete": "REINO UNIDO OBRIGA WHATSAPP A PERMITIR AGENTES DE IA RIVAIS APÓS A META BLOQUEAR O INSTINCT",
    "fonte": "TechCrunch",
    "quando": "2026-12-15 14:17"
+  },
+  {
+   "titulo": "Pacote fiscal não freia dívida, que passará de 100% do PIB, diz estudo de consultoria da Câmara",
+   "nicho": "POLÍTICA",
+   "manchete": "PACOTE FISCAL NÃO FREIA DÍVIDA, QUE VAI PASSAR DE 100% DO PIB, DIZ ESTUDO DE CONSULTORIA DA CÂMARA",
+   "fonte": "Estadão",
+   "quando": "2026-12-15 14:47"
   }
  ]
 }
