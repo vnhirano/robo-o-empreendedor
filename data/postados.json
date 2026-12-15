@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "VW Tempest mal chegou ao mercado e já vendeu 2 mil unidades",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "VW TEMPEST JÁ VENDEU 2 MIL UNIDADES E OCUPA O LUGAR DEIXADO PELA KOMBI",
-   "fonte": "Motor1",
-   "quando": "2026-11-26 22:17"
-  },
-  {
    "titulo": "Google começa a mostrar anúncios nas respostas de IA da Busca no Brasil",
    "nicho": "IA",
    "manchete": "GOOGLE COMEÇA A MOSTRAR ANÚNCIOS DENTRO DAS RESPOSTAS DE IA DA BUSCA NO BRASIL",
@@ -3499,6 +3492,13 @@
    "manchete": "SENADO APROVA PROJETO QUE PERMITE A LOJAS DIVULGAR VÍDEOS DE FURTOS E ASSALTOS, MAS TEXTO AINDA PRECISA DE NOVA VOTAÇÃO",
    "fonte": "g1",
    "quando": "2026-12-15 23:02"
+  },
+  {
+   "titulo": "Lula escolhe Paulo Pimenta para o Ministério da Previdência",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA ESCOLHE PAULO PIMENTA PARA A PREVIDÊNCIA, PASTA DESGASTADA POR FRAUDES NO INSS NO 3º MANDATO",
+   "fonte": "Poder360",
+   "quando": "2026-12-15 23:17"
   }
  ]
 }
