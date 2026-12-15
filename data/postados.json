@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Macron volta a criticar carne brasileira, chama produto de ‘dopado’ e defende barrar proteína do Mercosul",
-   "nicho": "MERCADO",
-   "manchete": "MACRON CHAMA CARNE BRASILEIRA DE 'DOPADA' E DEFENDE BARRAR PROTEÍNA DO MERCOSUL NA EUROPA",
-   "fonte": "Money Times",
-   "quando": "2026-11-26 18:17"
-  },
-  {
    "titulo": "Renovação por 30 dias da subvenção de R$ 2,12 por litro de diesel deve ser publicada nesta sexta, diz Fazenda",
    "nicho": "ECONOMIA",
    "manchete": "GOVERNO RENOVA POR 30 DIAS SUBVENÇÃO DE R$ 2,12 POR LITRO DE DIESEL",
@@ -3499,6 +3492,13 @@
    "manchete": "G20 ADOTA 'DECLARAÇÃO DE DORAL' SEM O BRASIL, APÓS ATRITO COM OS EUA, E CHINA APOIA O TEXTO",
    "fonte": "South China Morning Post",
    "quando": "2026-12-15 20:48"
+  },
+  {
+   "titulo": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
+   "nicho": "ECONOMIA",
+   "manchete": "STF FORMA MAIORIA PARA MANTER REGRAS DA ESCALA 5X2 APROVADAS PELO CONGRESSO, E EMPRESAS TERÃO QUE SE ADAPTAR",
+   "fonte": "g1",
+   "quando": "2026-12-15 21:17"
   }
  ]
 }
