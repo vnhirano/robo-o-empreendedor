@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "O presidente Lula sancionou na terça-feira (24) a lei que estabelece novas regras de ajuste fiscal para as contas públicas a partir de 2027. A norma permite ao governo ampliar o bloqueio de despesas para cumprir as metas fiscais e reduz, de 2,5% para 2%,",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA SANCIONA LEI QUE AMPLIA BLOQUEIO DE GASTOS PÚBLICOS A PARTIR DE 2027",
-   "quando": "2026-11-25 19:19"
-  },
-  {
    "titulo": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
    "nicho": "CRIPTO",
    "manchete": "INFLAÇÃO DOS EUA SOBE PARA 3,8% E APOSTA EM ALTA DE JUROS PESA SOBRE O BITCOIN",
@@ -3494,6 +3488,13 @@
    "manchete": "CNI PREVÊ QUEDA DE 1,7% NA INDÚSTRIA DE TRANSFORMAÇÃO EM 2027, O SEGUNDO TOMBO SEGUIDO DO SETOR",
    "fonte": "g1",
    "quando": "2026-12-15 15:47"
+  },
+  {
+   "titulo": "Marcos Lisboa vê risco de recessão se governo não cortar gastos",
+   "nicho": "POLÍTICA",
+   "manchete": "MARCOS LISBOA ALERTA: SE O GOVERNO NÃO CORTAR GASTOS, O BRASIL CORRE RISCO DE RECESSÃO",
+   "fonte": "Band",
+   "quando": "2026-12-15 16:17"
   }
  ]
 }
