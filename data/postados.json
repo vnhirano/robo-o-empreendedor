@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin hoje: BTC sobe e recupera os US$ 60 mil, mas ETFs caminham para pior mês da história",
-   "nicho": "CRIPTO",
-   "manchete": "BITCOIN VOLTA A US$ 60 MIL, MAS ETFS CAMINHAM PARA O PIOR MÊS DA HISTÓRIA",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-11-26 16:17"
-  },
-  {
    "titulo": "Italy says two citizens killed in Iranian strike in Kuwait",
    "nicho": "GEOPOLÍTICA",
    "manchete": "ITÁLIA DIZ QUE DOIS CIDADÃOS MORRERAM EM ATAQUE IRANIANO NO KUWAIT",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP REJEITA REGIME GLOBALISTA PARA INTELIGÊNCIA ARTIFICIAL NO G20",
    "fonte": "Gazeta do Povo",
    "quando": "2026-12-15 19:47"
+  },
+  {
+   "titulo": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP VAI DEPOR SOB JURAMENTO A PARTIR DE 19 DE JANEIRO NA AÇÃO DE US$ 10 BI CONTRA A BBC POR DIFAMAÇÃO",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-15 20:17"
   }
  ]
 }
