@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Italy says two citizens killed in Iranian strike in Kuwait",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "ITÁLIA DIZ QUE DOIS CIDADÃOS MORRERAM EM ATAQUE IRANIANO NO KUWAIT",
-   "fonte": "BBC",
-   "quando": "2026-11-26 17:17"
-  },
-  {
    "titulo": "Macron volta a criticar carne brasileira, chama produto de ‘dopado’ e defende barrar proteína do Mercosul",
    "nicho": "MERCADO",
    "manchete": "MACRON CHAMA CARNE BRASILEIRA DE 'DOPADA' E DEFENDE BARRAR PROTEÍNA DO MERCOSUL NA EUROPA",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP VAI DEPOR SOB JURAMENTO A PARTIR DE 19 DE JANEIRO NA AÇÃO DE US$ 10 BI CONTRA A BBC POR DIFAMAÇÃO",
    "fonte": "Al Jazeera",
    "quando": "2026-12-15 20:17"
+  },
+  {
+   "titulo": "G20 adopts ‘Doral Declaration’ without Brazil as China backs text after US spat",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "G20 ADOTA 'DECLARAÇÃO DE DORAL' SEM O BRASIL, APÓS ATRITO COM OS EUA, E CHINA APOIA O TEXTO",
+   "fonte": "South China Morning Post",
+   "quando": "2026-12-15 20:48"
   }
  ]
 }
