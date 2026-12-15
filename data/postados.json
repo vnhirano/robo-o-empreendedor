@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Leapmotor chega a 2 milhões de carros produzidos, na China, apenas com modelos eletrificados",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "LEAPMOTOR CHEGA A 2 MILHÕES DE CARROS PRODUZIDOS, SÓ COM ELETRIFICADOS",
-   "fonte": "AutoPapo",
-   "quando": "2026-11-26 20:50"
-  },
-  {
    "titulo": "Walt Disney (DIS) Lifts Dividend On Strong Earnings, Is The Stock Still Cheap?",
    "nicho": "NEGÓCIOS",
    "manchete": "DISNEY AUMENTA DIVIDENDO APÓS RESULTADOS FORTES: A AÇÃO AINDA ESTÁ BARATA?",
@@ -3499,6 +3492,13 @@
    "manchete": "NATAL DE JANJA NO ALVORADA TEM R$ 8,9 MILHÕES DA LEI ROUANET, SENDO R$ 5 MILHÕES DA PETROBRAS",
    "fonte": "Poder360",
    "quando": "2026-12-15 22:18"
+  },
+  {
+   "titulo": "Alcolumbre sinaliza votação a toque de caixa da PEC do fim da reeleição e pede entendimento entre líderes",
+   "nicho": "PLANTÃO",
+   "manchete": "SENADO DEVE VOTAR NESTA SEMANA PEC QUE ACABA COM A REELEIÇÃO PARA O EXECUTIVO, SINALIZA ALCOLUMBRE",
+   "fonte": "O GLOBO",
+   "quando": "2026-12-15 22:47"
   }
  ]
 }
