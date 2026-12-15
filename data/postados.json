@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Chevrolet Spark EUV ganha desconto de até R$ 15.000 e sai a preço de Geely EX2",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "CHEVROLET SPARK EUV GANHA DESCONTO DE ATÉ R$ 15 MIL E FICA NO PREÇO DO GEELY EX2",
-   "fonte": "Quatro Rodas",
-   "quando": "2026-11-26 12:55"
-  },
-  {
    "titulo": "Nothing prepara fones de ouvido com IA que transcrevem ligações e reuniões",
    "nicho": "IA",
    "manchete": "NOTHING PREPARA FONE COM IA QUE TRANSCREVE LIGAÇÕES E REUNIÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA PROPÕE REDUZIR ORÇAMENTO DE 2027 EM PÉ-DE-MEIA, FARMÁCIA POPULAR, SAÚDE INDÍGENA E PAC",
    "fonte": "Estadão",
    "quando": "2026-12-15 18:32"
+  },
+  {
+   "titulo": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026; veja quem mais perdeu",
+   "nicho": "MERCADO",
+   "manchete": "EMPRESAS DA B3 PERDEM R$ 179 BI EM VALOR DE MERCADO EM 2026; VEJA QUEM MAIS PERDEU",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-15 18:47"
   }
  ]
 }
