@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Google começa a mostrar anúncios nas respostas de IA da Busca no Brasil",
-   "nicho": "IA",
-   "manchete": "GOOGLE COMEÇA A MOSTRAR ANÚNCIOS DENTRO DAS RESPOSTAS DE IA DA BUSCA NO BRASIL",
-   "fonte": "Canaltech",
-   "quando": "2026-11-26 23:17"
-  },
-  {
    "titulo": "Nvidia hits pause on chip shipments to Southeast Asia",
    "nicho": "IA",
    "manchete": "NVIDIA SUSPENDE ENVIO DE CHIPS DE IA PARA MALÁSIA, SINGAPURA, TAILÂNDIA E INDONÉSIA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA ESCOLHE PAULO PIMENTA PARA A PREVIDÊNCIA, PASTA DESGASTADA POR FRAUDES NO INSS NO 3º MANDATO",
    "fonte": "Poder360",
    "quando": "2026-12-15 23:17"
+  },
+  {
+   "titulo": "Hackers roubam quase US$ 9 bilhões em criptomoedas em 2026 e batem recorde histórico",
+   "nicho": "CRIPTO",
+   "manchete": "HACKERS ROUBAM QUASE US$ 9 BILHÕES EM CRIPTOMOEDAS EM 2026 E BATEM RECORDE HISTÓRICO, COM ALTA DE 210% SOBRE 2025",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2026-12-15 23:47"
   }
  ]
 }
