@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ibovespa fecha em alta e recupera os 166 mil pontos com PEC fiscal e expectativas sobre equipe econômica de Lula",
-   "nicho": "MERCADO",
-   "manchete": "IBOVESPA SOBE 1,58% E RECUPERA 166 MIL PONTOS COM PEC FISCAL E EXPECTATIVA SOBRE EQUIPE ECONÔMICA",
-   "quando": "2026-11-25 22:19"
-  },
-  {
    "titulo": "Cosan (CSAN3) negocia reduzir participação na Rumo, Compass e Moove, dizem fontes",
    "nicho": "MERCADO",
    "manchete": "COSAN NEGOCIA VENDER PARTICIPAÇÕES NA RUMO, COMPASS E MOOVE PARA REDUZIR DÍVIDA",
@@ -3496,6 +3490,13 @@
    "manchete": "STF JULGA AÇÃO DA PETROBRAS CONTRA COBRANÇA DE R$ 492,8 MILHÕES, EM DISPUTA SOBRE O ÍNDICE QUE CORRIGE A CONDENAÇÃO",
    "fonte": "Poder360",
    "quando": "2026-12-15 16:47"
+  },
+  {
+   "titulo": "Faltando menos de um dia para mudança na escala 6x1, quase metade dos acordos coletivos ainda não foi adaptada",
+   "nicho": "EM ALTA",
+   "manchete": "FALTANDO MENOS DE UM DIA PARA A MUDANÇA NA 6X1, QUASE METADE DOS ACORDOS COLETIVOS AINDA NÃO FOI ADAPTADA",
+   "fonte": "G1",
+   "quando": "2026-12-15 17:17"
   }
  ]
 }
