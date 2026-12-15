@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Kaszek capta US$ 650 milhões para novo fundo early stage",
-   "nicho": "EMPREENDEDORISMO",
-   "manchete": "KASZEK CAPTA US$ 650 MILHÕES PARA NOVO FUNDO EARLY STAGE",
-   "quando": "2026-11-25 04:01"
-  },
-  {
    "titulo": "China rebate EUA sobre ameaça de nova tarifa, vê manipulação e diz que guerra comercial não interessa",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CHINA REBATE EUA, FALA EM MANIPULAÇÃO E DIZ QUE GUERRA COMERCIAL NÃO LHE INTERESSA",
@@ -3486,6 +3480,13 @@
    "manchete": "NVIDIA DÁ À AMAZON 364 DIAS PARA PAGAR BILHÕES EM CHIPS DE IA, SEGUNDO RELATO, EM TESTE AO BOOM DA INTELIGÊNCIA ARTIFICIAL",
    "fonte": "MarketWatch",
    "quando": "2026-12-15 12:47"
+  },
+  {
+   "titulo": "Bitcoin (BTC) luta para sustentar US$ 45 mil com ‘selloff’ global e temor sobre liquidez; veja preços das criptomoedas hoje",
+   "nicho": "MERCADO",
+   "manchete": "BITCOIN CAI 3,93% E LUTA PARA SE SUSTENTAR EM US$ 45 MIL COM 'SELLOFF' GLOBAL; ETHEREUM RECUA 5,56%, PARA US$ 1.378,53",
+   "fonte": "Money Times",
+   "quando": "2026-12-15 13:17"
   }
  ]
 }
