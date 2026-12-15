@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Secretária de Agricultura de Trump defende novas tarifas e acusa Brasil de 'práticas desleais' contra agricultores dos EUA",
-   "nicho": "ECONOMIA",
-   "manchete": "EUA AVALIAM NOVAS TARIFAS CONTRA O BRASIL E MAIS 14 ECONOMIAS",
-   "quando": "2026-11-25 23:27"
-  },
-  {
    "titulo": "Ford terá Bronco de 1.200 km no Brasil com motor a gasolina que não move as rodas",
    "nicho": "AUTOMOTIVO",
    "manchete": "FORD VAI TRAZER AO BRASIL BRONCO DE 1.200 KM COM MOTOR QUE SÓ GERA ENERGIA",
@@ -3498,6 +3492,13 @@
    "manchete": "EXPORTAÇÕES DO AGRO BATEM RECORDE PARA NOVEMBRE: US$ 15,4 BI, ALTA DE 16,3% EM RELAÇÃO A 2025",
    "fonte": "g1",
    "quando": "2026-12-15 17:32"
+  },
+  {
+   "titulo": "Motiva (MOTV3): Governo de SP intervém na concessão das linhas 8 e 9 da ViaMobilidade; ações entram em leilão",
+   "nicho": "MERCADO",
+   "manchete": "GOVERNO DE SP DECRETA INTERVENÇÃO NAS LINHAS 8 E 9 DA VIAMOBILIDADE, E AÇÕES DA MOTIVA ENTRAM EM LEILÃO",
+   "fonte": "Money Times",
+   "quando": "2026-12-15 17:48"
   }
  ]
 }
