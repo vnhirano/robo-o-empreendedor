@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ford terá Bronco de 1.200 km no Brasil com motor a gasolina que não move as rodas",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "FORD VAI TRAZER AO BRASIL BRONCO DE 1.200 KM COM MOTOR QUE SÓ GERA ENERGIA",
-   "fonte": "Motor1",
-   "quando": "2026-11-26 02:19"
-  },
-  {
    "titulo": "Norse Atlantic suspends all flights as it faces potential collapse",
    "nicho": "NEGÓCIOS",
    "manchete": "AÉREA NORSE ATLANTIC SUSPENDE TODOS OS VOOS E PODE PEDIR FALÊNCIA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO DE SP DECRETA INTERVENÇÃO NAS LINHAS 8 E 9 DA VIAMOBILIDADE, E AÇÕES DA MOTIVA ENTRAM EM LEILÃO",
    "fonte": "Money Times",
    "quando": "2026-12-15 17:48"
+  },
+  {
+   "titulo": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+   "nicho": "PLANTÃO",
+   "manchete": "DOW JONES CAI 600 PONTOS APÓS NOVA TENTATIVA DE RECUPERAÇÃO FRACASSAR, E AÇÕES DA NVIDIA ATINGEM NOVA MÍNIMA DO ANO",
+   "fonte": "CNBC",
+   "quando": "2026-12-15 18:17"
   }
  ]
 }
