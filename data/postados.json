@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dólar cai 2% com PEC para conter despesas obrigatórias",
-   "nicho": "MERCADO",
-   "manchete": "DÓLAR CAI 2% COM PEC PARA CONTER DESPESAS OBRIGATÓRIAS",
-   "quando": "2026-11-25 03:54"
-  },
-  {
    "titulo": "Kaszek capta US$ 650 milhões para novo fundo early stage",
    "nicho": "EMPREENDEDORISMO",
    "manchete": "KASZEK CAPTA US$ 650 MILHÕES PARA NOVO FUNDO EARLY STAGE",
@@ -3485,6 +3479,13 @@
    "manchete": "JPMORGAN DIZ QUE O FED É O MAIOR RISCO PARA AS BOLSAS, QUE PODEM TER QUEDA POTENCIAL DE 20%",
    "fonte": "Yahoo Finance",
    "quando": "2026-12-15 12:17"
+  },
+  {
+   "titulo": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+   "nicho": "MERCADO",
+   "manchete": "NVIDIA DÁ À AMAZON 364 DIAS PARA PAGAR BILHÕES EM CHIPS DE IA, SEGUNDO RELATO, EM TESTE AO BOOM DA INTELIGÊNCIA ARTIFICIAL",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-15 12:47"
   }
  ]
 }
