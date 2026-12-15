@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Cosan (CSAN3) negocia reduzir participação na Rumo, Compass e Moove, dizem fontes",
-   "nicho": "MERCADO",
-   "manchete": "COSAN NEGOCIA VENDER PARTICIPAÇÕES NA RUMO, COMPASS E MOOVE PARA REDUZIR DÍVIDA",
-   "quando": "2026-11-25 22:28"
-  },
-  {
    "titulo": "Secretária de Agricultura de Trump defende novas tarifas e acusa Brasil de 'práticas desleais' contra agricultores dos EUA",
    "nicho": "ECONOMIA",
    "manchete": "EUA AVALIAM NOVAS TARIFAS CONTRA O BRASIL E MAIS 14 ECONOMIAS",
@@ -3497,6 +3491,13 @@
    "manchete": "FALTANDO MENOS DE UM DIA PARA A MUDANÇA NA 6X1, QUASE METADE DOS ACORDOS COLETIVOS AINDA NÃO FOI ADAPTADA",
    "fonte": "G1",
    "quando": "2026-12-15 17:17"
+  },
+  {
+   "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
+   "nicho": "ECONOMIA",
+   "manchete": "EXPORTAÇÕES DO AGRO BATEM RECORDE PARA NOVEMBRE: US$ 15,4 BI, ALTA DE 16,3% EM RELAÇÃO A 2025",
+   "fonte": "g1",
+   "quando": "2026-12-15 17:32"
   }
  ]
 }
