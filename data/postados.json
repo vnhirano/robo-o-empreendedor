@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "VOTAÇÃO NA UE SOBRE O 'FULL SELF-DRIVING' DA TESLA É ADIADA PARA 15 DE DEZEMBRO",
-   "quando": "2026-11-25 16:23"
-  },
-  {
    "titulo": "Itaú entra no Minha Casa, Minha Vida para rendas de até R$ 12 mil; veja o impacto e quem tem direito",
    "nicho": "IMOBILIÁRIO",
    "manchete": "ITAÚ ENTRA NO MINHA CASA, MINHA VIDA PARA RENDAS DE ATÉ R$ 12 MIL",
@@ -3491,6 +3485,13 @@
    "manchete": "PACOTE FISCAL NÃO FREIA DÍVIDA, QUE VAI PASSAR DE 100% DO PIB, DIZ ESTUDO DE CONSULTORIA DA CÂMARA",
    "fonte": "Estadão",
    "quando": "2026-12-15 14:47"
+  },
+  {
+   "titulo": "Enxurrada arrasta ônibus com cerca de 40 pessoas na BR-459, no Sul de Minas",
+   "nicho": "PLANTÃO",
+   "manchete": "ENXURRADA ARRASTA ÔNIBUS COM CERCA DE 40 PESSOAS NA BR-459, NO SUL DE MINAS",
+   "fonte": "Terra do Mandu",
+   "quando": "2026-12-15 15:17"
   }
  ]
 }
