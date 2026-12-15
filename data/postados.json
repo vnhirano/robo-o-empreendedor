@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "China rebate EUA sobre ameaça de nova tarifa, vê manipulação e diz que guerra comercial não interessa",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "CHINA REBATE EUA, FALA EM MANIPULAÇÃO E DIZ QUE GUERRA COMERCIAL NÃO LHE INTERESSA",
-   "quando": "2026-11-25 11:47"
-  },
-  {
    "titulo": "EUA propõem novas tarifas sobre produtos brasileiros, incluindo aeronaves",
    "nicho": "ECONOMIA",
    "manchete": "EUA PROPÕEM NOVAS TARIFAS SOBRE PRODUTOS BRASILEIROS, INCLUINDO AERONAVES",
@@ -3487,6 +3481,13 @@
    "manchete": "BITCOIN CAI 3,93% E LUTA PARA SE SUSTENTAR EM US$ 45 MIL COM 'SELLOFF' GLOBAL; ETHEREUM RECUA 5,56%, PARA US$ 1.378,53",
    "fonte": "Money Times",
    "quando": "2026-12-15 13:17"
+  },
+  {
+   "titulo": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says - ABC News",
+   "nicho": "PLANTÃO",
+   "manchete": "IRÃ ATACA VÁRIOS PETROLEIROS NO ESTREITO DE ORMUZ, SEGUNDO O UKMTO, E MÍSSIL HOUTHI É DERRUBADO PERTO DE RIAD",
+   "fonte": "ABC News - Breaking News, Latest News and Videos",
+   "quando": "2026-12-15 13:47"
   }
  ]
 }
