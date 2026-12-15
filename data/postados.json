@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Confederação Nacional da Indústria aciona STF contra regulamentação do fim da escala 6x1",
-   "nicho": "EMPREENDEDORISMO",
-   "manchete": "CNI VAI AO STF CONTRA A REGULAMENTAÇÃO DO FIM DA ESCALA 6X1",
-   "quando": "2026-11-25 14:19"
-  },
-  {
    "titulo": "US announces new tariffs on host of countries including China",
    "nicho": "NEGÓCIOS",
    "manchete": "EUA ANUNCIAM NOVAS TARIFAS SOBRE VÁRIOS PAÍSES, INCLUINDO CHINA E UNIÃO EUROPEIA",
@@ -3489,6 +3483,13 @@
    "manchete": "OPENAI LANÇA SKYDIVE, RECURSO QUE PERMITE AO CHATGPT CONTROLAR O COMPUTADOR POR COMANDO DE VOZ OU TEXTO",
    "fonte": "Canaltech",
    "quando": "2026-12-15 14:02"
+  },
+  {
+   "titulo": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "nicho": "IA",
+   "manchete": "REINO UNIDO OBRIGA WHATSAPP A PERMITIR AGENTES DE IA RIVAIS APÓS A META BLOQUEAR O INSTINCT",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-15 14:17"
   }
  ]
 }
