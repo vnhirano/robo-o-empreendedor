@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Até 20 milhões de clientes podem ter limite do cartão de crédito reduzido para conter endividamento, diz Banco Central",
-   "nicho": "POLÍTICA",
-   "manchete": "BANCO CENTRAL PODE REDUZIR LIMITE DO CARTÃO DE ATÉ 20 MILHÕES DE CLIENTES ENDIVIDADOS",
-   "fonte": "g1",
-   "quando": "2026-11-26 15:17"
-  },
-  {
    "titulo": "Bitcoin hoje: BTC sobe e recupera os US$ 60 mil, mas ETFs caminham para pior mês da história",
    "nicho": "CRIPTO",
    "manchete": "BITCOIN VOLTA A US$ 60 MIL, MAS ETFS CAMINHAM PARA O PIOR MÊS DA HISTÓRIA",
@@ -3499,6 +3492,13 @@
    "manchete": "TOFFOLI DIZ QUE STF É 'MODELO PARA O MUNDO' E QUE A CORTE É 'ESTUDADA COMO REFERÊNCIA' EM SESSÃO DA 2ª TURMA",
    "fonte": "Poder360",
    "quando": "2026-12-15 19:17"
+  },
+  {
+   "titulo": "Trump rejeita regime globalista para IA no G20",
+   "nicho": "EM ALTA",
+   "manchete": "TRUMP REJEITA REGIME GLOBALISTA PARA INTELIGÊNCIA ARTIFICIAL NO G20",
+   "fonte": "Gazeta do Povo",
+   "quando": "2026-12-15 19:47"
   }
  ]
 }
