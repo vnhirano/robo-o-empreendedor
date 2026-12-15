@@ -1,12 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Itaú entra no Minha Casa, Minha Vida para rendas de até R$ 12 mil; veja o impacto e quem tem direito",
-   "nicho": "IMOBILIÁRIO",
-   "manchete": "ITAÚ ENTRA NO MINHA CASA, MINHA VIDA PARA RENDAS DE ATÉ R$ 12 MIL",
-   "quando": "2026-11-25 17:18"
-  },
-  {
    "titulo": "AI data centers are becoming harder to build, and neoclouds are feeling it",
    "nicho": "IA",
    "manchete": "DATA CENTERS DE IA FICAM MAIS DIFÍCEIS DE CONSTRUIR E A DÍVIDA ESTÁ MAIS CARA",
@@ -3492,6 +3486,13 @@
    "manchete": "ENXURRADA ARRASTA ÔNIBUS COM CERCA DE 40 PESSOAS NA BR-459, NO SUL DE MINAS",
    "fonte": "Terra do Mandu",
    "quando": "2026-12-15 15:17"
+  },
+  {
+   "titulo": "Diálogo cita aval de Moraes para Viviane atuar em ação de Vorcaro",
+   "nicho": "POLÍTICA",
+   "manchete": "DIÁLOGO CITA AVAL DE MORAES PARA VIVIANE ATUAR EM AÇÃO DE VORCARO, E FÁBIO FARIA DISSE TER DÚVIDAS SOBRE A AUTORIZAÇÃO",
+   "fonte": "Poder360",
+   "quando": "2026-12-15 15:32"
   }
  ]
 }
