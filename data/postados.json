@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "nicho": "PLANTÃO",
-   "manchete": "TOKEN APOIADO POR TRUMP CAI MAIS DE 50% EM UMA NOITE, EMPRESA CULPA A BINANCE, E PÂNICO AMEAÇA O BITCOIN",
-   "fonte": "CNBC",
-   "quando": "2026-11-28 23:17"
-  },
-  {
    "titulo": "Caso Master: Ex-sócio de Vorcaro, Augusto Lima é preso pela PF",
    "nicho": "PLANTÃO",
    "manchete": "PF PRENDE AUGUSTO LIMA, EX-CEO DO BANCO MASTER, NA 11ª FASE DA OPERAÇÃO COMPLIANCE ZERO",
@@ -3499,6 +3492,13 @@
    "manchete": "HUGO MOTTA DIZ QUE REDUÇÃO DA MAIORIDADE PENAL NÃO SERÁ VOTADA EM 2026, E CRIMINALIZAÇÃO DA MISOGINIA TAMBÉM FICA DE FORA",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-16 21:17"
+  },
+  {
+   "titulo": "FMI libera US$ 900 milhões para a Argentina em revisão de programa de empréstimo",
+   "nicho": "MERCADO",
+   "manchete": "FMI LIBERA US$ 900 MILHÕES PARA A ARGENTINA APÓS A TERCEIRA REVISÃO DO PROGRAMA DE EMPRÉSTIMO",
+   "fonte": "Money Times",
+   "quando": "2026-12-16 21:32"
   }
  ]
 }
