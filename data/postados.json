@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "nicho": "IA",
-   "manchete": "ANTHROPIC NEGA QUE O CLAUDE SEJA TREINADO PARA SABOTAR TRABALHOS",
-   "fonte": "TechCrunch",
-   "quando": "2026-11-29 01:18"
-  },
-  {
    "titulo": "Bipa fecha parceria com Foxbit por regras do BC e encerra suporte à rede Lightning",
    "nicho": "CRIPTO",
    "manchete": "BIPA ENCERRA PAGAMENTOS VIA LIGHTNING APÓS REGRAS DO BC E FECHA PARCERIA COM FOXBIT; USUÁRIOS TÊM ATÉ DOMINGO PARA ACEITAR NOVOS TERMOS",
@@ -3499,6 +3492,13 @@
    "manchete": "S&P 500 ENCAMINHA-SE PARA PERDAS EM CADA UM DOS ÚLTIMOS QUATRO MESES DO ANO, PELA PRIMEIRA VEZ DESDE 1941",
    "fonte": "MarketWatch",
    "quando": "2026-12-16 21:47"
+  },
+  {
+   "titulo": "Muse, da Meta, vai conversar por voz em português e reagir em tempo real",
+   "nicho": "IA",
+   "manchete": "META LANÇA MUSE, ASSISTENTE DE IA QUE CONVERSA POR VOZ EM PORTUGUÊS, COM 19 VOZES DISPONÍVEIS",
+   "fonte": "Canaltech",
+   "quando": "2026-12-16 22:18"
   }
  ]
 }
