@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bradesco e Santander no Minha Casa, Minha Vida, dividendos da Petrobras (PETR4) e mais: as notícias mais lidas da semana",
-   "nicho": "MERCADO",
-   "manchete": "BRADESCO E SANTANDER PODEM ENTRAR NO MINHA CASA, MINHA VIDA, E A DISPUTA POR CRÉDITO IMOBILIÁRIO PODE ESQUENTAR",
-   "fonte": "Money Times",
-   "quando": "2026-11-28 20:17"
-  },
-  {
    "titulo": "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
    "nicho": "ECONOMIA",
    "manchete": "DEPOIS DA BLACK FRIDAY, 32 DE 74 PRODUTOS FICARAM MAIS CAROS (43%) E SÓ 36 SEGUEM COM DESCONTO (48%)",
@@ -3499,6 +3492,13 @@
    "manchete": "PT LEVA 3 CASOS CONTRA QUAQUÁ À COMISSÃO DE ÉTICA DO PARTIDO, POR FALAS SOBRE O CASO MARIELLE E FOTO COM PAZUELLO",
    "fonte": "Poder360",
    "quando": "2026-12-16 19:48"
+  },
+  {
+   "titulo": "T-Cross na cola da Strada e BYD Atto 2 perto do top 10: os mais vendidos na 1ª quinzena de dezembro",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "MERCADO AUTOMOTIVO CRESCE MAIS DE 40% NAS ÚLTIMAS SEMANAS E VW FICA À FRENTE DA FIAT; T-CROSS ESTÁ NA COLA DA STRADA",
+   "fonte": "Motor1",
+   "quando": "2026-12-16 20:18"
   }
  ]
 }
