@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula nomeia banqueiro privado como ministro das Finanças e anima bolsa brasileira",
-   "nicho": "ECONOMIA",
-   "manchete": "LULA NOMEIA BANQUEIRO PRIVADO COMO MINISTRO DA FAZENDA E BOLSA BRASILEIRA REAGE",
-   "fonte": "Euronews.com",
-   "quando": "2026-11-28 11:17"
-  },
-  {
    "titulo": "Vendas de carros elétricos disparam 80% na Alemanha; veja ranking",
    "nicho": "AUTOMOTIVO",
    "manchete": "VENDAS DE ELÉTRICOS DISPARAM 80% NA ALEMANHA; BYD E MG GANHAM ESPAÇO",
@@ -3499,6 +3492,13 @@
    "manchete": "DEFESA DE ANDERSON TORRES PEDE AO STF REDUZIR PENA DE 24 PARA 13 ANOS, APÓS DECISÃO SOBRE A LEI DA DOSIMETRIA",
    "fonte": "g1",
    "quando": "2026-12-16 15:47"
+  },
+  {
+   "titulo": "Bitcoin hoje: BTC cai abaixo de US$ 44 mil e mercado cripto enfrenta sequência de medo extremo",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN CAI ABAIXO DE US$ 44 MIL E MERCADO CRIPTO ENTRA EM SEQUÊNCIA DE MEDO EXTREMO",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2026-12-16 16:17"
   }
  ]
 }
