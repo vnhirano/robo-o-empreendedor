@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo Lula anuncia Luiz Trabuco para Ministério da Fazenda",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA ANUNCIA LUIZ CARLOS TRABUCO, DO BRADESCO, COMO NOVO MINISTRO DA FAZENDA",
-   "fonte": "g1",
-   "quando": "2026-11-27 01:18"
-  },
-  {
    "titulo": "Vencimento de US$ 7 bilhões em opções pode mexer com o Bitcoin nesta sexta; entenda",
    "nicho": "CRIPTO",
    "manchete": "US$ 7 BILHÕES EM OPÇÕES DE BITCOIN VENCEM NESTA SEXTA, COM APOSTAS CONCENTRADAS PERTO DE US$ 60 MIL",
@@ -3499,6 +3492,13 @@
    "manchete": "SEC DÁ ALÍVIO REGULATÓRIO À WISDOMTREE PARA AÇÕES TOKENIZADAS DE ETFS, EM UMA INDÚSTRIA DE US$ 16 TRILHÕES NOS EUA",
    "fonte": "Cointelegraph",
    "quando": "2026-12-16 00:17"
+  },
+  {
+   "titulo": "Ledger divulga detalhes técnicos sobre vulnerabilidade em carteiras Bitcoin e afirma que falha afeta outras 7 criptomoedas",
+   "nicho": "CRIPTO",
+   "manchete": "LEDGER DIVULGA DETALHES DE FALHA EM CARTEIRAS BITCOIN E AFIRMA QUE A VULNERABILIDADE TAMBÉM ATINGE OUTRAS 7 CRIPTOMOEDAS",
+   "fonte": "Livecoins",
+   "quando": "2026-12-16 00:47"
   }
  ]
 }
