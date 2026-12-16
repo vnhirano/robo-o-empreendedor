@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Rali no Tesouro Direto tira plataforma do ar após confirmação de Trabuco na Fazenda; juros caem para 13% ao ano",
-   "nicho": "MERCADO",
-   "manchete": "RALI NO TESOURO DIRETO: JUROS CAEM PARA 13% AO ANO APÓS CONFIRMAÇÃO DE TRABUCO NA FAZENDA",
-   "fonte": "Money Times",
-   "quando": "2026-11-27 14:17"
-  },
-  {
    "titulo": "A reação da imprensa internacional à indicação de Trabuco para o Ministério da Fazenda",
    "nicho": "ECONOMIA",
    "manchete": "TRABUCO, PRESIDENTE DO BRADESCO, VAI PARA A FAZENDA PARA ACALMAR O MERCADO COM A DÍVIDA",
@@ -3499,6 +3492,13 @@
    "manchete": "MEMBROS DO FED PROJETAM DUAS OU ATÉ TRÊS ALTAS DE JUROS EM 2027, MAS GOLDMAN SACHS APOSTA EM APENAS UMA",
    "fonte": "MarketWatch",
    "quando": "2026-12-16 10:17"
+  },
+  {
+   "titulo": "Desaprovação a Janja atinge 56% ante 31% de aprovação, diz pesquisa",
+   "nicho": "POLÍTICA",
+   "manchete": "DESAPROVAÇÃO A JANJA CHEGA A 56%, CONTRA 31% DE APROVAÇÃO, DIZ PESQUISA ATLASINTEL/BLOOMBERG",
+   "fonte": "Poder360",
+   "quando": "2026-12-16 10:47"
   }
  ]
 }
