@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Peugeot Expert cresce 157% em 2026 impulsionada pela expansão das entregas rápidas",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "PEUGEOT EXPERT CRESCE 157% EM 2026 E DISPARA COM AS ENTREGAS RÁPIDAS",
-   "fonte": "AutoPapo",
-   "quando": "2026-11-27 17:17"
-  },
-  {
    "titulo": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
    "nicho": "AUTOMOTIVO",
    "manchete": "CYBERTRUCK USADA SOBE 10% A 15% NO MÊS APÓS TESLA ANUNCIAR FIM DA PRODUÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO FEDERAL VETA INTEGRALMENTE PROJETO QUE PROIBIA ALTERAÇÕES NA BÍBLIA SAGRADA",
    "fonte": "g1",
    "quando": "2026-12-16 11:47"
+  },
+  {
+   "titulo": "ANÁLISE:divida",
+   "nicho": "ANÁLISE",
+   "manchete": "DÍVIDA BRUTA DO GOVERNO SOBE PARA 83,3% DO PIB EM OUT/2026, CONTRA 71,7% EM DEZ/2022, ANTES DO GOVERNO LULA 3: +11,6 PONTOS",
+   "fonte": "Banco Central",
+   "quando": "2026-12-16 12:11"
   }
  ]
 }
