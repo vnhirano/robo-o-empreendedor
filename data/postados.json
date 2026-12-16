@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Quando o rosto e a voz deixam de ser prova: Deepfakes e os novos desafios da identidade digital",
-   "nicho": "IA",
-   "manchete": "QUANDO O ROSTO E A VOZ DEIXAM DE SER PROVA, DEEPFAKES VIRAM NOVO DESAFIO PARA A IDENTIDADE DIGITAL",
-   "fonte": "Jovem Pan",
-   "quando": "2026-11-29 11:17"
-  },
-  {
    "titulo": "Comissão aprova desconto no IR para doações a entidades sociais",
    "nicho": "POLÍTICA",
    "manchete": "COMISSÃO APROVA DESCONTO NO IR PARA DOAÇÕES A ENTIDADES SOCIAIS, MAS PROÍBE EMPRESAS DE USAR O VALOR PARA ABATER LUCRO REAL OU A BASE DA CSLL",
@@ -3499,6 +3492,13 @@
    "manchete": "CNI ALERTA: ALTA DE IMPOSTOS E REDUÇÃO DA JORNADA AMEAÇAM EMPREGOS EM 2027",
    "fonte": "Band",
    "quando": "2026-12-16 23:17"
+  },
+  {
+   "titulo": "BREAKING: Raízen troca comando, encerrando um turnaround épico",
+   "nicho": "PLANTÃO",
+   "manchete": "RAÍZEN TROCA COMANDO APÓS HOMOLOGAR AUMENTO DE CAPITAL DE R$ 32,26 BILHÕES",
+   "fonte": "Brazil Journal",
+   "quando": "2026-12-16 23:47"
   }
  ]
 }
