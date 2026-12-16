@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "nicho": "IA",
-   "manchete": "NVIDIA SUSPENDE ENVIO DE CHIPS DE IA PARA MALÁSIA, SINGAPURA, TAILÂNDIA E INDONÉSIA",
-   "fonte": "TechCrunch",
-   "quando": "2026-11-27 00:17"
-  },
-  {
    "titulo": "Governo Lula anuncia Luiz Trabuco para Ministério da Fazenda",
    "nicho": "POLÍTICA",
    "manchete": "LULA ANUNCIA LUIZ CARLOS TRABUCO, DO BRADESCO, COMO NOVO MINISTRO DA FAZENDA",
@@ -3499,6 +3492,13 @@
    "manchete": "HACKERS ROUBAM QUASE US$ 9 BILHÕES EM CRIPTOMOEDAS EM 2026 E BATEM RECORDE HISTÓRICO, COM ALTA DE 210% SOBRE 2025",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-15 23:47"
+  },
+  {
+   "titulo": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "nicho": "CRIPTO",
+   "manchete": "SEC DÁ ALÍVIO REGULATÓRIO À WISDOMTREE PARA AÇÕES TOKENIZADAS DE ETFS, EM UMA INDÚSTRIA DE US$ 16 TRILHÕES NOS EUA",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-16 00:17"
   }
  ]
 }
