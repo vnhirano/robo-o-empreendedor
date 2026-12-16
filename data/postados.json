@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Li Auto Stuck in Red Despite Sales Growth",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "LI AUTO VENDE MAIS, MAS SEGUE NO VERMELHO: CRESCER EM VOLUME NÃO GARANTE LUCRO PARA MONTADORAS DE ELÉTRICOS",
-   "fonte": "WSJ",
-   "quando": "2026-11-28 22:17"
-  },
-  {
    "titulo": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "nicho": "PLANTÃO",
    "manchete": "TOKEN APOIADO POR TRUMP CAI MAIS DE 50% EM UMA NOITE, EMPRESA CULPA A BINANCE, E PÂNICO AMEAÇA O BITCOIN",
@@ -3499,6 +3492,13 @@
    "manchete": "PRODUÇÃO DE MOTOS VOLTA AO PATAMAR DE 2 MILHÕES NO ANO: FÁBRICAS DE MANAUS MONTARAM 2.010.978 UNIDADES ATÉ NOVEMBRO",
    "fonte": "AutoPapo",
    "quando": "2026-12-16 20:47"
+  },
+  {
+   "titulo": "Motta diz que redução da maioridade penal e criminalização da misoginia não serão votados em 2026",
+   "nicho": "EM ALTA",
+   "manchete": "HUGO MOTTA DIZ QUE REDUÇÃO DA MAIORIDADE PENAL NÃO SERÁ VOTADA EM 2026, E CRIMINALIZAÇÃO DA MISOGINIA TAMBÉM FICA DE FORA",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-16 21:17"
   }
  ]
 }
