@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula decide manter Bruno Moretti no Planejamento, após anunciar Trabuco na Fazenda",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA MANTÉM BRUNO MORETTI NO PLANEJAMENTO E ANUNCIA TRABUCO NA FAZENDA",
-   "fonte": "Estadão",
-   "quando": "2026-11-27 21:17"
-  },
-  {
    "titulo": "Itaú, Bradesco e mais 4 bancos se unem à B3 para criar stablecoin em reais",
    "nicho": "CRIPTO",
    "manchete": "ITAÚ, BRADESCO E MAIS 4 BANCOS SE UNEM À B3 PARA CRIAR STABLECOIN EM REAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "DINO SUSPENDE DIPLOMAÇÃO DO SENADOR ELEITO DELTAN DALLAGNOL",
    "fonte": "Gazeta do Povo",
    "quando": "2026-12-16 13:17"
+  },
+  {
+   "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+   "nicho": "PLANTÃO",
+   "manchete": "GOVERNO FEDERAL SANCIONA LEI QUE TAXA BIG TECHS, AUMENTA IMPOSTO SOBRE BANCOS E ACABA COM ISENÇÃO DE INVESTIMENTOS",
+   "fonte": "G1",
+   "quando": "2026-12-16 13:32"
   }
  ]
 }
