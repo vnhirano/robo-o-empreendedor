@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "BYD vende em 2026 tanto quanto nos quatro anos anteriores",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "BYD VENDE EM 2026 TANTO QUANTO NOS QUATRO ANOS ANTERIORES",
-   "fonte": "Motor1",
-   "quando": "2026-11-27 16:17"
-  },
-  {
    "titulo": "Peugeot Expert cresce 157% em 2026 impulsionada pela expansão das entregas rápidas",
    "nicho": "AUTOMOTIVO",
    "manchete": "PEUGEOT EXPERT CRESCE 157% EM 2026 E DISPARA COM AS ENTREGAS RÁPIDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "ACORDO COMERCIAL ENTRE UNIÃO EUROPEIA E ÍNDIA VAI BARATEAR CHOCOLATE E DIAMANTES",
    "fonte": "Al Jazeera",
    "quando": "2026-12-16 11:17"
+  },
+  {
+   "titulo": "Governo veta integralmente projeto que proibia alterações na Bíblia",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO FEDERAL VETA INTEGRALMENTE PROJETO QUE PROIBIA ALTERAÇÕES NA BÍBLIA SAGRADA",
+   "fonte": "g1",
+   "quando": "2026-12-16 11:47"
   }
  ]
 }
