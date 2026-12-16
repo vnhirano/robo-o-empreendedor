@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "CYBERTRUCK USADA SOBE 10% A 15% NO MÊS APÓS TESLA ANUNCIAR FIM DA PRODUÇÃO",
-   "fonte": "Electrek",
-   "quando": "2026-11-27 18:17"
-  },
-  {
    "titulo": "Durigan deixa agenda fiscal para 2027 com promessa de superávit e revisão de gastos",
    "nicho": "POLÍTICA",
    "manchete": "DURIGAN DEIXA AGENDA FISCAL PARA 2027 COM PROMESSA DE SUPERÁVIT E REVISÃO DE GASTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA BRUTA DO GOVERNO SOBE PARA 83,3% DO PIB EM OUT/2026, CONTRA 71,7% EM DEZ/2022, ANTES DO GOVERNO LULA 3: +11,6 PONTOS",
    "fonte": "Banco Central",
    "quando": "2026-12-16 12:11"
+  },
+  {
+   "titulo": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "REINO UNIDO ACUSA A RÚSSIA DE CIBERATAQUE CONTRA O SETOR DE ENERGIA E PROMETE RESPOSTA 'ROBUSTA'",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-16 12:17"
   }
  ]
 }
