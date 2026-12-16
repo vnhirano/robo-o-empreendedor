@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mubadala propõe OPA para ampliar participação na Kepler Weber (KEPL3) a até 45%",
-   "nicho": "NEGÓCIOS",
-   "manchete": "MUBADALA PROPÕE OPA PARA SUBIR PARTICIPAÇÃO NA KEPLER WEBER PARA ATÉ 45%",
-   "fonte": "Money Times",
-   "quando": "2026-11-28 13:17"
-  },
-  {
    "titulo": "Honda XRE 190 2027 fica R$ 1.468 mais cara, mas evolui em segurança",
    "nicho": "AUTOMOTIVO",
    "manchete": "HONDA XRE 190 2027 FICA R$ 1.468 MAIS CARA E GANHA ITENS DE SEGURANÇA, MAS MOTOR SEGUE O MESMO",
@@ -3499,6 +3492,13 @@
    "manchete": "CEO DA PERNAMBUCANAS RENUNCIA, E EMPRESA DEVE ABRIR CONVERSA COM CREDORES",
    "fonte": "Brazil Journal",
    "quando": "2026-12-16 16:48"
+  },
+  {
+   "titulo": "Reino Unido anuncia taxa de 150 libras por ano a todas as famílias para financiar a BBC",
+   "nicho": "ECONOMIA",
+   "manchete": "REINO UNIDO VAI COBRAR TAXA OBRIGATÓRIA DE 150 LIBRAS POR ANO DE TODAS AS FAMÍLIAS PARA FINANCIAR A BBC",
+   "fonte": "g1",
+   "quando": "2026-12-16 17:04"
   }
  ]
 }
