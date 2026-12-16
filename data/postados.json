@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bipa fecha parceria com Foxbit por regras do BC e encerra suporte à rede Lightning",
-   "nicho": "CRIPTO",
-   "manchete": "BIPA ENCERRA PAGAMENTOS VIA LIGHTNING APÓS REGRAS DO BC E FECHA PARCERIA COM FOXBIT; USUÁRIOS TÊM ATÉ DOMINGO PARA ACEITAR NOVOS TERMOS",
-   "fonte": "Livecoins",
-   "quando": "2026-11-29 02:17"
-  },
-  {
    "titulo": "Semana de quatro dias vira realidade com IA? O que isso muda para quem trabalha",
    "nicho": "IA",
    "manchete": "SEMANA DE QUATRO DIAS PODE VIRAR REALIDADE COM IA? A PERGUNTA É SE ISSO MUDA A JORNADA DE QUEM TRABALHA",
@@ -3499,6 +3492,13 @@
    "manchete": "META LANÇA MUSE, ASSISTENTE DE IA QUE CONVERSA POR VOZ EM PORTUGUÊS, COM 19 VOZES DISPONÍVEIS",
    "fonte": "Canaltech",
    "quando": "2026-12-16 22:18"
+  },
+  {
+   "titulo": "The unfolding Jensen Huang scandal: a timeline",
+   "nicho": "IA",
+   "manchete": "ESCÂNDALO NA NVIDIA: CEO JENSEN HUANG RENUNCIA E DEPOIS É REINTEGRADO, E A LINHA DO TEMPO JÁ TEM VÁRIOS DESDOBRAMENTOS",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-16 22:48"
   }
  ]
 }
