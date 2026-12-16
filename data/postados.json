@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA ESCOLHE TRABUCO, PRESIDENTE DO CONSELHO DO BRADESCO, PARA COMANDAR A FAZENDA",
-   "fonte": "g1",
-   "quando": "2026-11-28 16:17"
-  },
-  {
    "titulo": "Brasil tem maior carga tributária e juro real da América Latina",
    "nicho": "POLÍTICA",
    "manchete": "BRASIL TEM A MAIOR CARGA TRIBUTÁRIA E O MAIOR JURO REAL DA AMÉRICA LATINA",
@@ -3499,6 +3492,13 @@
    "manchete": "CADE APROVA COMPRA DA MEDLEY PELA DONA DA EMS, MAS EXIGE VENDA DE DOIS MEDICAMENTOS",
    "fonte": "g1",
    "quando": "2026-12-16 17:47"
+  },
+  {
+   "titulo": "Em balanço, Tarcísio diz que não vai se acomodar após reeleição",
+   "nicho": "POLÍTICA",
+   "manchete": "TARCÍSIO DIZ QUE NÃO VAI SE ACOMODAR APÓS REELEIÇÃO, DEFENDE PRIVATIZAÇÕES, ADMITE PROBLEMAS NOS SERVIÇOS PÚBLICOS E APRESENTA PRIORIDADES PARA 2027",
+   "fonte": "Poder360",
+   "quando": "2026-12-16 18:17"
   }
  ]
 }
