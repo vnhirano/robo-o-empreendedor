@@ -16,7 +16,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import tendencias, arte, config, noticias, publicar, redator
+from . import dados, grafico, tendencias, arte, config, noticias, publicar, redator
 
 PASTA_SAIDA = Path(__file__).resolve().parent.parent / "saida"
 
@@ -74,6 +74,15 @@ def rodada() -> None:
     escolha = None
     recentes = noticias.manchetes_recentes()
 
+    # 0) ANÁLISE COM GRÁFICO em horários fixos
+    if hora_de_analise(hora):
+        try:
+            if rodada_analise():
+                definir_ritmo(False)
+                return
+        except Exception as erro:
+            print("[ANÁLISE] falhou, seguindo o normal:", erro)
+
     # 1) PLANTÃO: acontecimento grande ainda não postado fura a fila
     plantao = None
     try:
@@ -128,14 +137,28 @@ def rodada() -> None:
         formato = sortear_formato()
         print("Formato:", formato)
         url = None
-        if formato == "video" and not shutil.which("ffmpeg"):
+        arquivo = None
+        chave = textos.get("grafico")
+        if chave in dados.SERIES and formato != "video":
+            try:   # notícia sobre um indicador: troca o card por um gráfico com dados oficiais
+                pontos = dados.serie(chave)
+                if len(pontos) > 12:
+                    titulo = f"{dados.SERIES[chave]['nome']}: {dados.fmt(chave, pontos[-1][1])}"
+                    arquivo = grafico.gerar(chave, pontos, titulo, PASTA_SAIDA)
+                    formato = "imagem"
+                    print(f"Gráfico anexado: {chave}")
+            except Exception as erro:
+                print("Gráfico falhou, segue sem:", erro)
+        if arquivo:
+            pass
+        elif formato == "video" and not shutil.which("ffmpeg"):
             formato = "imagem"   # sem ffmpeg nesta rodada: posta o card no lugar do vídeo
-        if formato == "video":
+        if arquivo:
+            pass
+        elif formato == "video":
             arquivo, _capa = arte.gerar_video(textos, noticia, PASTA_SAIDA)
         elif formato == "imagem":
             arquivo = arte.gerar_imagem(textos, noticia, PASTA_SAIDA)
-        else:
-            arquivo = None
         if arquivo:
             url = publicar.enviar_para_r2(arquivo)
             print("Mídia na nuvem:", url)
@@ -149,6 +172,42 @@ def rodada() -> None:
 
     print(f"Rodada concluída: {feitos} post(s).")
     definir_ritmo(quente)
+
+
+def hora_de_analise(hora: int) -> bool:
+    minuto = time.gmtime().tm_min
+    if os.getenv("FORMATO", "") == "analise":
+        return True
+    if hora not in config.HORAS_ANALISE or minuto >= 30:
+        return False
+    corte = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() - 3 * 3600))
+    return not any(h.get("nicho") == "ANÁLISE" and h.get("quando", "") >= corte
+                   for h in noticias.carregar_historico())
+
+
+def rodada_analise() -> bool:
+    """Post de análise: gráfico com dados oficiais + texto escrito só com esses números."""
+    usadas = [h["titulo"].split(":", 1)[1] for h in noticias.carregar_historico()
+              if h.get("nicho") == "ANÁLISE" and ":" in h.get("titulo", "")]
+    # primeiro as séries nunca usadas; depois as usadas há mais tempo
+    ultima_vez = {c: i for i, c in enumerate(usadas)}
+    ordem = sorted(dados.SERIES, key=lambda c: ultima_vez.get(c, -1))
+    for chave in ordem:
+        pontos = dados.serie(chave)
+        print(f"[ANÁLISE] {chave}: {len(pontos)} pontos")
+        if len(pontos) < 24:
+            continue
+        resumo = dados.resumo(chave, pontos)
+        textos = redator.escrever_analise(resumo, dados.SERIES[chave]["angulo"])
+        texto = redator.texto_do_post(textos, {})
+        print("Post:\n" + texto)
+        arquivo = grafico.gerar(chave, pontos, textos["titulo_grafico"], PASTA_SAIDA)
+        url = publicar.enviar_para_r2(arquivo)
+        id_post = publicar.postar_no_buffer(texto, url, "imagem")
+        print(f"Enviado ao Buffer ({config.MODO}, análise): {id_post}")
+        noticias.salvar_no_historico(f"ANÁLISE:{chave}", "ANÁLISE", textos["manchete"], "Banco Central")
+        return True
+    return False
 
 
 ESTADO = Path(__file__).resolve().parent.parent / "data" / "estado.json"

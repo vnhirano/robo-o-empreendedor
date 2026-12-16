@@ -90,6 +90,8 @@ Responda APENAS com um JSON válido, neste formato:
   "comentario": "<até 120 caracteres: fato complementar da própria notícia, sem opinião; ou \"\">",
   "linha_apoio": "<frase curta para o vídeo, até 80 caracteres, que dê contexto>",
   "busca_imagem": "<2 a 4 palavras EM INGLÊS para buscar uma foto genérica de banco de imagens; nunca nomes de pessoas ou marcas>",
+  "grafico": <"divida", "inflacao", "alimentos", "dolar" ou "selic" SE a notícia escolhida for sobre
+              esse indicador NO BRASIL e um gráfico histórico dele enriquecer o post; senão null>,
   "pular": <true se nenhuma notícia servir, senão false>
 }}"""
 
@@ -214,3 +216,32 @@ def escolher_tendencia(tendencias: list[str], recentes: list[str]) -> dict | Non
     dados = json.loads(bloco.group(0))
     print("Em alta:", dados)
     return dados if dados.get("assunto") and dados.get("busca") else None
+
+
+INSTRUCOES_ANALISE = f"""Você é o editor do perfil "{config.NOME_PERFIL}" no X (linha de direita,
+liberal na economia). Vai escrever um post de ANÁLISE COM GRÁFICO a partir de dados oficiais.
+Use SOMENTE os números recebidos em "DADOS" (não invente, não arredonde diferente, não calcule
+nada novo). Destaque o número que mais chama atenção, de preferência comparando com o início do
+governo Lula 3, com um ano antes ou com o maior/menor valor da série. Sem opinião escrita, sem
+ironia, sem hashtags, sem emojis: o dado fala por si.
+Responda APENAS com JSON:
+{{"manchete": "<CAIXA ALTA, até 150 caracteres, com os números>",
+  "comentario": "<até 160 caracteres: contexto com outros números dos DADOS>",
+  "titulo_grafico": "<até 60 caracteres, frase curta com o número principal>"}}"""
+
+
+def escrever_analise(resumo: dict, angulo: str) -> dict:
+    """Manchete, complemento e título do gráfico, só com os números calculados em dados.py."""
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        return {"manchete": f"{resumo['serie'].upper()}: {resumo['ultimo'].upper()}",
+                "comentario": f"Antes: {resumo['inicio_grafico']}.",
+                "titulo_grafico": resumo["ultimo"]}
+    texto = _chamar_ia(INSTRUCOES_ANALISE,
+                       f"Ângulo sugerido: {angulo}\n\nDADOS:\n"
+                       + "\n".join(f"- {k}: {v}" for k, v in resumo.items()))
+    bloco = re.search(r"\{.*\}", texto, re.S)
+    if not bloco:
+        raise RuntimeError(f"A IA não devolveu o JSON da análise: {texto[:300]!r}")
+    d = json.loads(bloco.group(0))
+    d["manchete"] = d["manchete"].upper()[:180]
+    return d

@@ -115,6 +115,10 @@ IDADE_MAXIMA_PLANTAO_HORAS = 3
 # Limite de rodadas rápidas seguidas (depois volta ao normal, mesmo que o assunto siga quente).
 RAPIDAS_MAX = 4
 
+# ANÁLISE COM GRÁFICO: nestes horários (Brasília) a primeira rodada da hora posta um gráfico
+# com dados oficiais do Banco Central (dívida, inflação, alimentos, dólar, Selic), em rodízio.
+HORAS_ANALISE = [10, 16]
+
 # Ordem do rodízio de temas (política e economia aparecem mais vezes: são as que mais engajam)
 RODIZIO = ["POLÍTICA", "ECONOMIA", "MERCADO", "POLÍTICA", "GEOPOLÍTICA", "ECONOMIA",
            "NEGÓCIOS", "POLÍTICA", "CRIPTO", "ECONOMIA", "IMOBILIÁRIO", "POLÍTICA",
