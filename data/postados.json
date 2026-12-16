@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan?",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "TRUMP ABRAÇOU XI E DEPOIS IMPÔS NOVAS TARIFAS À CHINA: QUAL É O PLANO?",
-   "fonte": "Al Jazeera",
-   "quando": "2026-11-27 13:17"
-  },
-  {
    "titulo": "Rali no Tesouro Direto tira plataforma do ar após confirmação de Trabuco na Fazenda; juros caem para 13% ao ano",
    "nicho": "MERCADO",
    "manchete": "RALI NO TESOURO DIRETO: JUROS CAEM PARA 13% AO ANO APÓS CONFIRMAÇÃO DE TRABUCO NA FAZENDA",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO PODE VOTAR PAUTAS-BOMBA SOBRE CONTAS PÚBLICAS E CONTA DE LUZ LOGO APÓS AJUSTE FISCAL",
    "fonte": "Terra",
    "quando": "2026-12-16 02:47"
+  },
+  {
+   "titulo": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "nicho": "MERCADO",
+   "manchete": "MEMBROS DO FED PROJETAM DUAS OU ATÉ TRÊS ALTAS DE JUROS EM 2027, MAS GOLDMAN SACHS APOSTA EM APENAS UMA",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-16 10:17"
   }
  ]
 }
