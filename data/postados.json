@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
-   "nicho": "ECONOMIA",
-   "manchete": "DEPOIS DA BLACK FRIDAY, 32 DE 74 PRODUTOS FICARAM MAIS CAROS (43%) E SÓ 36 SEGUEM COM DESCONTO (48%)",
-   "fonte": "g1",
-   "quando": "2026-11-28 21:17"
-  },
-  {
    "titulo": "Li Auto Stuck in Red Despite Sales Growth",
    "nicho": "AUTOMOTIVO",
    "manchete": "LI AUTO VENDE MAIS, MAS SEGUE NO VERMELHO: CRESCER EM VOLUME NÃO GARANTE LUCRO PARA MONTADORAS DE ELÉTRICOS",
@@ -3499,6 +3492,13 @@
    "manchete": "MERCADO AUTOMOTIVO CRESCE MAIS DE 40% NAS ÚLTIMAS SEMANAS E VW FICA À FRENTE DA FIAT; T-CROSS ESTÁ NA COLA DA STRADA",
    "fonte": "Motor1",
    "quando": "2026-12-16 20:18"
+  },
+  {
+   "titulo": "Produção de motos volta ao patamar de 2 milhões no ano",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "PRODUÇÃO DE MOTOS VOLTA AO PATAMAR DE 2 MILHÕES NO ANO: FÁBRICAS DE MANAUS MONTARAM 2.010.978 UNIDADES ATÉ NOVEMBRO",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-16 20:47"
   }
  ]
 }
