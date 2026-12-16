@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Vencimento de US$ 7 bilhões em opções pode mexer com o Bitcoin nesta sexta; entenda",
-   "nicho": "CRIPTO",
-   "manchete": "US$ 7 BILHÕES EM OPÇÕES DE BITCOIN VENCEM NESTA SEXTA, COM APOSTAS CONCENTRADAS PERTO DE US$ 60 MIL",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-11-27 02:17"
-  },
-  {
    "titulo": "EUA compraram mais da metade dos aviões exportados pelo Brasil em 2026",
    "nicho": "POLÍTICA",
    "manchete": "EUA COMPRARAM MAIS DA METADE DOS AVIÕES EXPORTADOS PELO BRASIL EM 2026",
@@ -3499,6 +3492,13 @@
    "manchete": "LEDGER DIVULGA DETALHES DE FALHA EM CARTEIRAS BITCOIN E AFIRMA QUE A VULNERABILIDADE TAMBÉM ATINGE OUTRAS 7 CRIPTOMOEDAS",
    "fonte": "Livecoins",
    "quando": "2026-12-16 00:47"
+  },
+  {
+   "titulo": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
+   "nicho": "ECONOMIA",
+   "manchete": "SENADO APROVA LEI QUE PERMITE AO GOVERNO RESTRINGIR CAPITAIS, CONTRATOS PÚBLICOS E CONCESSÕES DE PAÍSES QUE ADOTAREM MEDIDAS CONTRA O BRASIL",
+   "fonte": "g1",
+   "quando": "2026-12-16 01:17"
   }
  ]
 }
