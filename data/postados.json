@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Banco Central autoriza Binance Brasil a operar no mercado de câmbio",
-   "nicho": "CRIPTO",
-   "manchete": "BANCO CENTRAL AUTORIZA BINANCE BRASIL A OPERAR NO MERCADO DE CÂMBIO",
-   "fonte": "Livecoins",
-   "quando": "2026-11-28 18:17"
-  },
-  {
    "titulo": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
    "nicho": "PLANTÃO",
    "manchete": "DOIS ITALIANOS MORTOS EM ATAQUE A SITE NO KUWAIT; IRÃ NEGA ENVOLVIMENTO E GUERRA NO GOLFO SEGUE SEM FIM DEFINIDO",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA REJEITA URGÊNCIA PARA PROJETO QUE TURBINA O FUNDO PARTIDÁRIO, DINHEIRO PÚBLICO QUE SAI DO BOLSO DO CONTRIBUINTE",
    "fonte": "g1",
    "quando": "2026-12-16 18:48"
+  },
+  {
+   "titulo": "ANÁLISE:inflacao",
+   "nicho": "ANÁLISE",
+   "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ABAIXO DOS 5,79% DE DEZ/2022 E LONGE DOS 12,13% DE ABR/2022",
+   "fonte": "Banco Central",
+   "quando": "2026-12-16 19:17"
   }
  ]
 }
