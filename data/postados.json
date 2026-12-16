@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Itaú, Bradesco e mais 4 bancos se unem à B3 para criar stablecoin em reais",
-   "nicho": "CRIPTO",
-   "manchete": "ITAÚ, BRADESCO E MAIS 4 BANCOS SE UNEM À B3 PARA CRIAR STABLECOIN EM REAIS",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-11-27 22:17"
-  },
-  {
    "titulo": "New Tariffs on China Risk Undermining Trade Truce With U.S.",
    "nicho": "GEOPOLÍTICA",
    "manchete": "NOVAS TARIFAS DOS EUA SOBRE A CHINA AMEAÇAM TRÉGUA COMERCIAL ENTRE AS DUAS POTÊNCIAS",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO FEDERAL SANCIONA LEI QUE TAXA BIG TECHS, AUMENTA IMPOSTO SOBRE BANCOS E ACABA COM ISENÇÃO DE INVESTIMENTOS",
    "fonte": "G1",
    "quando": "2026-12-16 13:32"
+  },
+  {
+   "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
+   "nicho": "ECONOMIA",
+   "manchete": "GOVERNO LANÇA PLATAFORMA PARA EXPLICAR O FIM DA 6X1 E A ESCALA 5X2 QUE EMPRESAS TERÃO QUE CUMPRIR",
+   "fonte": "g1",
+   "quando": "2026-12-16 13:47"
   }
  ]
 }
