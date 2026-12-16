@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-   "nicho": "PLANTÃO",
-   "manchete": "DOIS ITALIANOS MORTOS EM ATAQUE A SITE NO KUWAIT; IRÃ NEGA ENVOLVIMENTO E GUERRA NO GOLFO SEGUE SEM FIM DEFINIDO",
-   "fonte": "Al Jazeera",
-   "quando": "2026-11-28 19:17"
-  },
-  {
    "titulo": "Bradesco e Santander no Minha Casa, Minha Vida, dividendos da Petrobras (PETR4) e mais: as notícias mais lidas da semana",
    "nicho": "MERCADO",
    "manchete": "BRADESCO E SANTANDER PODEM ENTRAR NO MINHA CASA, MINHA VIDA, E A DISPUTA POR CRÉDITO IMOBILIÁRIO PODE ESQUENTAR",
@@ -3499,6 +3492,13 @@
    "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ABAIXO DOS 5,79% DE DEZ/2022 E LONGE DOS 12,13% DE ABR/2022",
    "fonte": "Banco Central",
    "quando": "2026-12-16 19:17"
+  },
+  {
+   "titulo": "PT leva 3 casos contra Quaquá à Comissão de Ética do partido",
+   "nicho": "POLÍTICA",
+   "manchete": "PT LEVA 3 CASOS CONTRA QUAQUÁ À COMISSÃO DE ÉTICA DO PARTIDO, POR FALAS SOBRE O CASO MARIELLE E FOTO COM PAZUELLO",
+   "fonte": "Poder360",
+   "quando": "2026-12-16 19:48"
   }
  ]
 }
