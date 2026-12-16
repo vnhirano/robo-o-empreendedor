@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "IA causará perda de empregos e devemos pensar em dar dignidade ao povo, diz David Feffer, da Suzano",
-   "nicho": "IA",
-   "manchete": "IA VAI CAUSAR PERDA DE EMPREGOS, DIZ DAVID FEFFER, DA SUZANO",
-   "fonte": "Estadão",
-   "quando": "2026-11-28 15:17"
-  },
-  {
    "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
    "nicho": "POLÍTICA",
    "manchete": "LULA ESCOLHE TRABUCO, PRESIDENTE DO CONSELHO DO BRADESCO, PARA COMANDAR A FAZENDA",
@@ -3499,6 +3492,13 @@
    "manchete": "DADOS DE CHAVES PIX SÃO EXPOSTOS EM SISTEMA DO MINISTÉRIO PÚBLICO DO PARANÁ; BC DIZ QUE SENHAS E SALDOS NÃO FORAM AFETADOS",
    "fonte": "g1",
    "quando": "2026-12-16 17:17"
+  },
+  {
+   "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
+   "nicho": "ECONOMIA",
+   "manchete": "CADE APROVA COMPRA DA MEDLEY PELA DONA DA EMS, MAS EXIGE VENDA DE DOIS MEDICAMENTOS",
+   "fonte": "g1",
+   "quando": "2026-12-16 17:47"
   }
  ]
 }
