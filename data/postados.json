@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "A reação da imprensa internacional à indicação de Trabuco para o Ministério da Fazenda",
-   "nicho": "ECONOMIA",
-   "manchete": "TRABUCO, PRESIDENTE DO BRADESCO, VAI PARA A FAZENDA PARA ACALMAR O MERCADO COM A DÍVIDA",
-   "fonte": "g1",
-   "quando": "2026-11-27 15:17"
-  },
-  {
    "titulo": "BYD vende em 2026 tanto quanto nos quatro anos anteriores",
    "nicho": "AUTOMOTIVO",
    "manchete": "BYD VENDE EM 2026 TANTO QUANTO NOS QUATRO ANOS ANTERIORES",
@@ -3499,6 +3492,13 @@
    "manchete": "DESAPROVAÇÃO A JANJA CHEGA A 56%, CONTRA 31% DE APROVAÇÃO, DIZ PESQUISA ATLASINTEL/BLOOMBERG",
    "fonte": "Poder360",
    "quando": "2026-12-16 10:47"
+  },
+  {
+   "titulo": "How EU-India trade deal will make chocolate and diamonds cheaper",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "ACORDO COMERCIAL ENTRE UNIÃO EUROPEIA E ÍNDIA VAI BARATEAR CHOCOLATE E DIAMANTES",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-16 11:17"
   }
  ]
 }
