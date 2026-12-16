@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Brasil tem maior carga tributária e juro real da América Latina",
-   "nicho": "POLÍTICA",
-   "manchete": "BRASIL TEM A MAIOR CARGA TRIBUTÁRIA E O MAIOR JURO REAL DA AMÉRICA LATINA",
-   "fonte": "Poder360",
-   "quando": "2026-11-28 17:17"
-  },
-  {
    "titulo": "Banco Central autoriza Binance Brasil a operar no mercado de câmbio",
    "nicho": "CRIPTO",
    "manchete": "BANCO CENTRAL AUTORIZA BINANCE BRASIL A OPERAR NO MERCADO DE CÂMBIO",
@@ -3499,6 +3492,13 @@
    "manchete": "TARCÍSIO DIZ QUE NÃO VAI SE ACOMODAR APÓS REELEIÇÃO, DEFENDE PRIVATIZAÇÕES, ADMITE PROBLEMAS NOS SERVIÇOS PÚBLICOS E APRESENTA PRIORIDADES PARA 2027",
    "fonte": "Poder360",
    "quando": "2026-12-16 18:17"
+  },
+  {
+   "titulo": "Câmara rejeita urgência para projeto que abre caminho para turbinar Fundo Partidário",
+   "nicho": "POLÍTICA",
+   "manchete": "CÂMARA REJEITA URGÊNCIA PARA PROJETO QUE TURBINA O FUNDO PARTIDÁRIO, DINHEIRO PÚBLICO QUE SAI DO BOLSO DO CONTRIBUINTE",
+   "fonte": "g1",
+   "quando": "2026-12-16 18:48"
   }
  ]
 }
