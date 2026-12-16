@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Durigan deixa agenda fiscal para 2027 com promessa de superávit e revisão de gastos",
-   "nicho": "POLÍTICA",
-   "manchete": "DURIGAN DEIXA AGENDA FISCAL PARA 2027 COM PROMESSA DE SUPERÁVIT E REVISÃO DE GASTOS",
-   "fonte": "g1",
-   "quando": "2026-11-27 19:17"
-  },
-  {
    "titulo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini",
    "nicho": "IA",
    "manchete": "GOOGLE VAI DEIXAR O MODO IA DA BUSCA MAIS PARECIDO COM O GEMINI",
@@ -3499,6 +3492,13 @@
    "manchete": "REINO UNIDO ACUSA A RÚSSIA DE CIBERATAQUE CONTRA O SETOR DE ENERGIA E PROMETE RESPOSTA 'ROBUSTA'",
    "fonte": "Al Jazeera",
    "quando": "2026-12-16 12:17"
+  },
+  {
+   "titulo": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP ENCERRA CÚPULA DO G20 DIZENDO QUE PUTIN QUER ACORDO, MAS ZELENSKY NÃO",
+   "fonte": "BBC",
+   "quando": "2026-12-16 12:48"
   }
  ]
 }
