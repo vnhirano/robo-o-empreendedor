@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Honda XRE 190 2027 fica R$ 1.468 mais cara, mas evolui em segurança",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "HONDA XRE 190 2027 FICA R$ 1.468 MAIS CARA E GANHA ITENS DE SEGURANÇA, MAS MOTOR SEGUE O MESMO",
-   "fonte": "AutoPapo",
-   "quando": "2026-11-28 14:17"
-  },
-  {
    "titulo": "IA causará perda de empregos e devemos pensar em dar dignidade ao povo, diz David Feffer, da Suzano",
    "nicho": "IA",
    "manchete": "IA VAI CAUSAR PERDA DE EMPREGOS, DIZ DAVID FEFFER, DA SUZANO",
@@ -3499,6 +3492,13 @@
    "manchete": "REINO UNIDO VAI COBRAR TAXA OBRIGATÓRIA DE 150 LIBRAS POR ANO DE TODAS AS FAMÍLIAS PARA FINANCIAR A BBC",
    "fonte": "g1",
    "quando": "2026-12-16 17:04"
+  },
+  {
+   "titulo": "Dados de chaves PIX são expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
+   "nicho": "ECONOMIA",
+   "manchete": "DADOS DE CHAVES PIX SÃO EXPOSTOS EM SISTEMA DO MINISTÉRIO PÚBLICO DO PARANÁ; BC DIZ QUE SENHAS E SALDOS NÃO FORAM AFETADOS",
+   "fonte": "g1",
+   "quando": "2026-12-16 17:17"
   }
  ]
 }
