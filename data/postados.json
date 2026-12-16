@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "CEO do Mercado Bitcoin admite falha ao comunicar nova taxa e diz “vamos melhorar”",
-   "nicho": "CRIPTO",
-   "manchete": "MERCADO BITCOIN COBRA TAXA ANUAL DE R$ 46,80 E CEO ADMITE FALHA NA COMUNICAÇÃO",
-   "fonte": "Livecoins",
-   "quando": "2026-11-27 12:17"
-  },
-  {
    "titulo": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan?",
    "nicho": "GEOPOLÍTICA",
    "manchete": "TRUMP ABRAÇOU XI E DEPOIS IMPÔS NOVAS TARIFAS À CHINA: QUAL É O PLANO?",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA USA BRECHA NA PEC DO AJUSTE FISCAL PARA APROVAR PROJETO QUE AUMENTA GASTOS SEM COMPENSAÇÃO",
    "fonte": "Estadão",
    "quando": "2026-12-16 02:17"
+  },
+  {
+   "titulo": "Congresso pode votar 'pautas-bomba' sobre as contas públicas e conta de luz após ajuste fiscal",
+   "nicho": "POLÍTICA",
+   "manchete": "CONGRESSO PODE VOTAR PAUTAS-BOMBA SOBRE CONTAS PÚBLICAS E CONTA DE LUZ LOGO APÓS AJUSTE FISCAL",
+   "fonte": "Terra",
+   "quando": "2026-12-16 02:47"
   }
  ]
 }
