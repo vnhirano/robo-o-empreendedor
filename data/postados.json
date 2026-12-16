@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Semana de quatro dias vira realidade com IA? O que isso muda para quem trabalha",
-   "nicho": "IA",
-   "manchete": "SEMANA DE QUATRO DIAS PODE VIRAR REALIDADE COM IA? A PERGUNTA É SE ISSO MUDA A JORNADA DE QUEM TRABALHA",
-   "fonte": "Exame",
-   "quando": "2026-11-29 10:17"
-  },
-  {
    "titulo": "Quando o rosto e a voz deixam de ser prova: Deepfakes e os novos desafios da identidade digital",
    "nicho": "IA",
    "manchete": "QUANDO O ROSTO E A VOZ DEIXAM DE SER PROVA, DEEPFAKES VIRAM NOVO DESAFIO PARA A IDENTIDADE DIGITAL",
@@ -3499,6 +3492,13 @@
    "manchete": "ESCÂNDALO NA NVIDIA: CEO JENSEN HUANG RENUNCIA E DEPOIS É REINTEGRADO, E A LINHA DO TEMPO JÁ TEM VÁRIOS DESDOBRAMENTOS",
    "fonte": "TechCrunch",
    "quando": "2026-12-16 22:48"
+  },
+  {
+   "titulo": "Alta de impostos e redução da jornada ameaçam empregos em 2027, diz CNI",
+   "nicho": "POLÍTICA",
+   "manchete": "CNI ALERTA: ALTA DE IMPOSTOS E REDUÇÃO DA JORNADA AMEAÇAM EMPREGOS EM 2027",
+   "fonte": "Band",
+   "quando": "2026-12-16 23:17"
   }
  ]
 }
