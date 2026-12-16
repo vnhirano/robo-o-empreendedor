@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini",
-   "nicho": "IA",
-   "manchete": "GOOGLE VAI DEIXAR O MODO IA DA BUSCA MAIS PARECIDO COM O GEMINI",
-   "fonte": "Canaltech",
-   "quando": "2026-11-27 20:17"
-  },
-  {
    "titulo": "Lula decide manter Bruno Moretti no Planejamento, após anunciar Trabuco na Fazenda",
    "nicho": "POLÍTICA",
    "manchete": "LULA MANTÉM BRUNO MORETTI NO PLANEJAMENTO E ANUNCIA TRABUCO NA FAZENDA",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP ENCERRA CÚPULA DO G20 DIZENDO QUE PUTIN QUER ACORDO, MAS ZELENSKY NÃO",
    "fonte": "BBC",
    "quando": "2026-12-16 12:48"
+  },
+  {
+   "titulo": "Dino suspende diplomação de Deltan Dallagnol",
+   "nicho": "PLANTÃO",
+   "manchete": "DINO SUSPENDE DIPLOMAÇÃO DO SENADOR ELEITO DELTAN DALLAGNOL",
+   "fonte": "Gazeta do Povo",
+   "quando": "2026-12-16 13:17"
   }
  ]
 }
