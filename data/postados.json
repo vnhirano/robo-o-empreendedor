@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Com indicação de Luiz Carlos Trabuco para o Ministério da Fazenda, dólar tem a maior queda semanal desde 2008",
-   "nicho": "MERCADO",
-   "manchete": "COM INDICAÇÃO DE TRABUCO PARA A FAZENDA, DÓLAR TEM A MAIOR QUEDA SEMANAL DESDE 2008",
-   "fonte": "G1",
-   "quando": "2026-11-28 00:17"
-  },
-  {
    "titulo": "Dólar fecha em baixa de 4%, aos R$ 5,51, após anúncio de Trabuco para Fazenda",
    "nicho": "ECONOMIA",
    "manchete": "DÓLAR CAI 4% E FECHA A R$ 5,51 APÓS ANÚNCIO DE TRABUCO PARA A FAZENDA",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA ANALISA ELEVAR O FATURAMENTO DO MEI PARA R$ 140 MIL AO ANO, EM SESSÃO AO VIVO NO PLENÁRIO",
    "fonte": "Poder360",
    "quando": "2026-12-16 14:18"
+  },
+  {
+   "titulo": "Presidente da Anvisa diz que trabalha para 'preservar credibilidade' após denúncias sobre canetas emagrecedoras",
+   "nicho": "POLÍTICA",
+   "manchete": "ANVISA DEU AUTORIZAÇÕES A FARMÁCIA DE CANETAS EMAGRECEDORAS ANTES DE O LOCAL FICAR PRONTO, E AGÊNCIA ESTÁ SOB DENÚNCIAS",
+   "fonte": "g1",
+   "quando": "2026-12-16 14:48"
   }
  ]
 }
