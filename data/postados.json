@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros",
-   "nicho": "ECONOMIA",
-   "manchete": "LULA DESPEJA R$ 240 BI EM CRÉDITOS POR REELEIÇÃO, LIMITA BC CONTRA INFLAÇÃO E DIFICULTA QUEDA DE JUROS",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-11-30 02:17"
-  },
-  {
    "titulo": "Buda says hacker accessed 190K customers’ data by guessing a password",
    "nicho": "CRIPTO",
    "manchete": "BUDA CONFIRMA QUE HACKER ACESSOU DADOS DE 190 MIL CLIENTES AO ADIVINHAR UMA SENHA",
@@ -3499,6 +3492,13 @@
    "manchete": "RELATOR DO ORÇAMENTO 2027 APRESENTA PARECER COM R$ 68,9 BILHÕES EM EMENDAS PARLAMENTARES",
    "fonte": "Terra",
    "quando": "2026-12-17 11:47"
+  },
+  {
+   "titulo": "Senado dos EUA aprova proibição de importação de carros da China até 2042",
+   "nicho": "EM ALTA",
+   "manchete": "SENADO DOS EUA APROVA PROIBIÇÃO DE IMPORTAÇÃO DE CARROS DA CHINA ATÉ 2042",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-17 12:17"
   }
  ]
 }
