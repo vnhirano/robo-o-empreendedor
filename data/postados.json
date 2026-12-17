@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China",
-   "nicho": "IA",
-   "manchete": "ANTHROPIC ADIA POR PELO MENOS SEIS SEMANAS O TREINO DE SUA PRÓXIMA IA POR TEMOR DE ROUBO DE TECNOLOGIA PELA CHINA",
-   "fonte": "Canaltech",
-   "quando": "2026-12-01 02:17"
-  },
-  {
    "titulo": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
    "nicho": "NEGÓCIOS",
    "manchete": "SPACEX E TESLA SE APROXIMAM DE FUSÃO PARA CONSOLIDAR O IMPÉRIO DE MUSK",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR ESTÁ EM R$ 5,73 EM DEZ/2026, ACIMA DOS R$ 5,22 DE DEZ/2022, ANTES DO GOVERNO LULA 3",
    "fonte": "Banco Central",
    "quando": "2026-12-17 19:17"
+  },
+  {
+   "titulo": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
+   "nicho": "PLANTÃO",
+   "manchete": "BOLSA DOS EUA DISPARA: DOW SOBE 900 PONTOS, S&P 500 GANHA QUASE 3% E NASDAQ SOBE MAIS DE 3% COM ALTA DE TECNOLOGIA",
+   "fonte": "CNBC",
+   "quando": "2026-12-17 19:48"
   }
  ]
 }
