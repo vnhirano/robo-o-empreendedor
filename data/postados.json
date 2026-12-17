@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Serpro fará 2 data centers de R$ 3 bi para suportar a reforma tributária",
-   "nicho": "POLÍTICA",
-   "manchete": "SERPRO VAI INVESTIR R$ 3 BI EM 2 DATA CENTERS PARA SUPORTAR 110 BILHÕES DE TRANSAÇÕES POR ANO COM A REFORMA TRIBUTÁRIA",
-   "fonte": "Poder360",
-   "quando": "2026-11-29 22:17"
-  },
-  {
    "titulo": "IA está sugando o dinheiro das criptomoedas? Especialistas explicam fuga bilionária",
    "nicho": "CRIPTO",
    "manchete": "IA ESTÁ SUGANDO O DINHEIRO DAS CRIPTOMOEDAS? BITCOIN EM QUEDA E ETFS COM SAÍDAS RECORDES, COM INVESTIDORES INDO PARA AÇÕES DE TECNOLOGIA E TÍTULOS AMERICANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "NUNES MARQUES LEVA AO PLENÁRIO DO TSE NA QUINTA A VALIDADE DO REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, A PEDIDO DO PRESIDENTE DO STF",
    "fonte": "g1",
    "quando": "2026-12-17 02:47"
+  },
+  {
+   "titulo": "Flávio Dino abre caminho para cassar chapa de senador do Maranhão",
+   "nicho": "POLÍTICA",
+   "manchete": "DINO SUSPENDE DIPLOMAÇÃO DO 1º SUPLENTE DE SENADOR DO NOVO E ABRE CAMINHO PARA CASSAR CHAPA NO MARANHÃO",
+   "fonte": "Poder360",
+   "quando": "2026-12-17 10:17"
   }
  ]
 }
