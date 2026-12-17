@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump diz que EUA querem um fim duradouro para guerra com Irã",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "TRUMP DIZ QUE EUA QUEREM UM FIM DURADOURO PARA A GUERRA COM O IRÃ, E PETRÓLEO E DÓLAR PODEM REAGIR",
-   "fonte": "Terra",
-   "quando": "2026-12-01 17:17"
-  },
-  {
    "titulo": "EXCLUSIVE: Brazil's next finance minister did not receive USP philosophy degree reported in bank filings",
    "nicho": "PLANTÃO",
    "manchete": "NOVO MINISTRO DA FAZENDA É UM BANQUEIRO E PROMETE DISCIPLINA FISCAL PARA ACALMAR OS MERCADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "UE APLICA MULTA RECORDE DE US$ 2 BILHÕES AO TIKTOK",
    "fonte": "Semafor",
    "quando": "2026-12-17 22:48"
+  },
+  {
+   "titulo": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+   "nicho": "POLÍTICA",
+   "manchete": "CONGRESSO DERRUBA VETO DE LULA E 91% DOS MUNICÍPIOS PODEM RECEBER EMENDAS MESMO SEM PRESTAR CONTAS",
+   "fonte": "g1",
+   "quando": "2026-12-17 23:17"
   }
  ]
 }
