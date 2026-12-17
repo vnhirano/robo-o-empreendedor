@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "RD (RADL3): BBA aposta na resiliência da empresa e eleva para compra; ações sobem",
-   "nicho": "NEGÓCIOS",
-   "manchete": "BBA ELEVA RD (RADL3) PARA COMPRA E AÇÕES SOBEM: BANCO APOSTA NA RESILIÊNCIA DA EMPRESA NO VAREJO FARMACÊUTICO",
-   "fonte": "InfoMoney",
-   "quando": "2026-11-30 15:17"
-  },
-  {
    "titulo": "VW Tera surpreende e BYD coloca três carros entre os 20 mais vendidos de novembro",
    "nicho": "AUTOMOTIVO",
    "manchete": "BYD COLOCA TRÊS CARROS ENTRE OS 20 MAIS VENDIDOS DE NOVEMBRO, E VW TERA SURPREENDE NO RANKING",
@@ -3499,6 +3492,13 @@
    "manchete": "BRAGA NETTO E ANDERSON TORRES PEDEM REDUÇÃO DE PENA AO STF, UM DIA DEPOIS DE O TRIBUNAL VALIDAR A LEI DA DOSIMETRIA",
    "fonte": "Poder360",
    "quando": "2026-12-17 14:18"
+  },
+  {
+   "titulo": "Governo Lula torna permanente a Força Nacional do SUS",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA SANCIONA E TORNA PERMANENTE A FORÇA NACIONAL DO SUS, ESTRUTURA CRIADA EM 2011 POR DECRETO PRESIDENCIAL PARA UMA EMERGÊNCIA",
+   "fonte": "g1",
+   "quando": "2026-12-17 14:48"
   }
  ]
 }
