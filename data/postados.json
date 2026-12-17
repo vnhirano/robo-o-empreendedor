@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Comissão aprova desconto no IR para doações a entidades sociais",
-   "nicho": "POLÍTICA",
-   "manchete": "COMISSÃO APROVA DESCONTO NO IR PARA DOAÇÕES A ENTIDADES SOCIAIS, MAS PROÍBE EMPRESAS DE USAR O VALOR PARA ABATER LUCRO REAL OU A BASE DA CSLL",
-   "fonte": "Poder360",
-   "quando": "2026-11-29 12:17"
-  },
-  {
    "titulo": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
    "nicho": "CRIPTO",
    "manchete": "HACKERS DRENAM US$ 5,71 MILHÕES EM USDT DO POTS MONEY IBS NA BNB CHAIN, E O TOKEN IBS CAI 100%",
@@ -3499,6 +3492,13 @@
    "manchete": "RAÍZEN TROCA COMANDO APÓS HOMOLOGAR AUMENTO DE CAPITAL DE R$ 32,26 BILHÕES",
    "fonte": "Brazil Journal",
    "quando": "2026-12-16 23:47"
+  },
+  {
+   "titulo": "Na UTI, BRB busca solução política para salvar o banco da liquidação",
+   "nicho": "PLANTÃO",
+   "manchete": "GOVERNO LULA VÊ RISCOS EM AJUDA AO BRB, MAS AVALIA SOCORRO EM TROCA DE APOIO POLÍTICO, E FAZENDA BARRA FEDERALIZAÇÃO DO BANCO",
+   "fonte": "NeoFeed",
+   "quando": "2026-12-17 00:02"
   }
  ]
 }
