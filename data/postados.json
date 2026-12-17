@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump serious about Nvidia stake as White House monitors Huang",
-   "nicho": "PLANTÃO",
-   "manchete": "GOVERNO TRUMP AVALIA COMPRAR PARTICIPAÇÃO NA NVIDIA, SEGUNDO RELATOS, E CASA BRANCA ACOMPANHA O CEO JENSEN HUANG",
-   "fonte": "Semafor",
-   "quando": "2026-12-01 11:17"
-  },
-  {
    "titulo": "Ford abandona produção de carros na Alemanha e amplia crise do setor",
    "nicho": "AUTOMOTIVO",
    "manchete": "FORD ABANDONA PRODUÇÃO DE CARROS NA ALEMANHA E AMPLIA CRISE DO SETOR AUTOMOTIVO",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA DOS EUA APROVA PROIBIÇÃO DE CARROS CHINESES E MANDA O TEXTO PARA TRUMP",
    "fonte": "Al Jazeera",
    "quando": "2026-12-17 20:03"
+  },
+  {
+   "titulo": "UE sanciona empresário russo que pagou festa de casamento de Trump Jr.",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "UE SANCIONA EMPRESÁRIO RUSSO QUE PAGOU FESTA DE CASAMENTO DE TRUMP JR.",
+   "fonte": "CNN Portugal",
+   "quando": "2026-12-17 20:17"
   }
  ]
 }
