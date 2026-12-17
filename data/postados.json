@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Após operação do MP, administradora judicial pede falência da Fictor",
-   "nicho": "PLANTÃO",
-   "manchete": "APÓS OPERAÇÃO DO MP, ADMINISTRADORA JUDICIAL PEDE FALÊNCIA DA FICTOR E SUSPENDE ASSEMBLEIA DE CREDORES",
-   "fonte": "UOL Economia",
-   "quando": "2026-11-30 23:18"
-  },
-  {
    "titulo": "Transpetro diz estar pronta para incorporar operação da Logum, mas que decisão será da Petrobras",
    "nicho": "NEGÓCIOS",
    "manchete": "TRANSPETRO DIZ ESTAR PRONTA PARA INCORPORAR OPERAÇÃO DA LOGUM, MAS A DECISÃO FINAL É DA PETROBRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "GALÍPOLO DIZ QUE A CHEGADA DE TRABUCO AO MINISTÉRIO DA FAZENDA E OS ANÚNCIOS DE AJUSTE MELHORARAM A PERCEPÇÃO DO MERCADO SOBRE AS CONTAS PÚBLICAS",
    "fonte": "Money Times",
    "quando": "2026-12-17 17:48"
+  },
+  {
+   "titulo": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "COMISSÃO APROVA ORÇAMENTO DE R$ 7,5 TRI PARA 2027, MANTÉM GASTOS ACIMA DO LIMITE FISCAL DE 1,8% E R$ 57,4 BI EM EMENDAS",
+   "fonte": "Poder360",
+   "quando": "2026-12-17 18:18"
   }
  ]
 }
