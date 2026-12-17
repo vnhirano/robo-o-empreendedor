@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ministério da Justiça treina 40 delegados da Polícia Civil e PF em criptomoedas e IA",
-   "nicho": "CRIPTO",
-   "manchete": "MINISTÉRIO DA JUSTIÇA TREINA 40 DELEGADOS DA POLÍCIA CIVIL E DA PF EM CRIPTOMOEDAS E IA, EM CAPACITAÇÃO DE 12 DIAS NO RIO GRANDE DO NORTE",
-   "fonte": "Livecoins",
-   "quando": "2026-11-29 14:17"
-  },
-  {
    "titulo": "France slips into recession: What next for ailing economy as elections loom",
    "nicho": "GEOPOLÍTICA",
    "manchete": "FRANÇA ENTRA EM RECESSÃO: ECONOMIA ENCOLHE 0,2% E O PAÍS CHEGA ÀS ELEIÇÕES COM CRESCIMENTO NEGATIVO",
@@ -3499,6 +3492,13 @@
    "manchete": "GILMAR CRITICA \"GUERRA DE LIMINARES\" EM MEIO À ESCALADA DE CONFLITOS NO STF",
    "fonte": "Gazeta do Povo",
    "quando": "2026-12-17 00:17"
+  },
+  {
+   "titulo": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
+   "nicho": "POLÍTICA",
+   "manchete": "CÂMARA APROVA PROJETO QUE PROÍBE BANCOS DE RECUSAREM CONTA E CRÉDITO A POLÍTICOS, INCLUSIVE INVESTIGADOS",
+   "fonte": "g1",
+   "quando": "2026-12-17 00:33"
   }
  ]
 }
