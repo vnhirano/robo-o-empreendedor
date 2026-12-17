@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites",
-   "nicho": "PLANTÃO",
-   "manchete": "PETRÓLEO CAI 21% NO MÊS E WALL STREET FECHA EM ALTA: DOW, S&P 500 E NASDAQ SOBEM PARA ENCERRAR UM MÊS VOLÁTIL",
-   "fonte": "Yahoo Finance",
-   "quando": "2026-11-30 21:17"
-  },
-  {
    "titulo": "Gerdau (GGBR4) corta capex de 2026 para R$ 4,4 bilhões; 2027 terá R$ 4,2 bilhões em investimentos",
    "nicho": "MERCADO",
    "manchete": "GERDAU CORTA INVESTIMENTOS DE 2026 DE R$ 4,7 BI PARA R$ 4,4 BI, E 2027 FICA COM R$ 4,2 BI PREVISTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "TETO DO SIMPLES NACIONAL PODE CUSTAR ATÉ R$ 100 BILHÕES POR ANO ÀS CONTAS PÚBLICAS, ESTIMA DURIGAN",
    "fonte": "g1",
    "quando": "2026-12-17 17:03"
+  },
+  {
+   "titulo": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+   "nicho": "ECONOMIA",
+   "manchete": "GOVERNO DEVE FECHAR 2026 COM DÉFICIT DE R$ 50 BI A R$ 60 BI, ESTIMA DURIGAN, O EQUIVALENTE A 0,4%",
+   "fonte": "g1",
+   "quando": "2026-12-17 17:17"
   }
  ]
 }
