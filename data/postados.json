@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "France slips into recession: What next for ailing economy as elections loom",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "FRANÇA ENTRA EM RECESSÃO: ECONOMIA ENCOLHE 0,2% E O PAÍS CHEGA ÀS ELEIÇÕES COM CRESCIMENTO NEGATIVO",
-   "fonte": "Al Jazeera",
-   "quando": "2026-11-29 15:17"
-  },
-  {
    "titulo": "Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana. Embraer (EMBJ3) fica na lanterna – quais foram os destaques?",
    "nicho": "MERCADO",
    "manchete": "VAMO3 DISPARA 33% NESTA SEMANA, ENQUANTO EMBRAER (EMBJ3) FICA NA LANTERNA DA BOLSA",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA APROVA PROJETO QUE PROÍBE BANCOS DE RECUSAREM CONTA E CRÉDITO A POLÍTICOS, INCLUSIVE INVESTIGADOS",
    "fonte": "g1",
    "quando": "2026-12-17 00:33"
+  },
+  {
+   "titulo": "Lula sugere Quaest para definir territórios ucranianos; Kiev rebate",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA SUGERE CONSULTA DO QUAEST PARA DEFINIR TERRITÓRIOS DA UCRÂNIA; KIEV REBATE E LEMBRA REFERENDO DE 1991",
+   "fonte": "Poder360",
+   "quando": "2026-12-17 00:47"
   }
  ]
 }
