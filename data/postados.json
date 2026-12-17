@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PF pediu busca e apreensão contra Paulo Guedes, mas Justiça negou",
-   "nicho": "PLANTÃO",
-   "manchete": "PF PEDIU BUSCA E APREENSÃO CONTRA PAULO GUEDES EM OPERAÇÃO SOBRE PIRÂMIDE COM CRIPTOATIVOS, MAS JUSTIÇA NEGOU",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-01 15:22"
-  },
-  {
    "titulo": "Venezuelanos recorrem a dólares digitais, e transações com criptomoedas superam US$ 1 bi por mês",
    "nicho": "CRIPTO",
    "manchete": "VENEZUELANOS RECORREM A DÓLARES DIGITAIS, E TRANSAÇÕES COM CRIPTOMOEDAS SUPERAM US$ 1 BI POR MÊS",
@@ -3499,6 +3492,13 @@
    "manchete": "TSE SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL APÓS MAIORIA DOS MINISTROS VOTAR PARA REJEITAR SUA CANDIDATURA AO SENADO PELO PARANÁ",
    "fonte": "g1",
    "quando": "2026-12-17 21:48"
+  },
+  {
+   "titulo": "Coreia do Norte foi responsável por 86% das criptomoedas roubadas em 2026, diz Chainalysis",
+   "nicho": "CRIPTO",
+   "manchete": "COREIA DO NORTE FICA COM 86% DAS CRIPTOMOEDAS ROUBADAS EM 2026, MESMO SENDO RESPONSÁVEL POR SÓ 11% DOS ATAQUES",
+   "fonte": "Livecoins",
+   "quando": "2026-12-17 22:18"
   }
  ]
 }
