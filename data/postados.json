@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula mira taxa de investimento acima de 20% do PIB; hoje está em 16%, bem abaixo da média global",
-   "nicho": "ECONOMIA",
-   "manchete": "LULA MIRA TAXA DE INVESTIMENTO ACIMA DE 20% DO PIB, CONTRA OS 16% DE HOJE, BEM ABAIXO DA MÉDIA GLOBAL",
-   "fonte": "Estadão",
-   "quando": "2026-11-29 17:18"
-  },
-  {
    "titulo": "Na ‘guerra dos pneus’, importadores acusam fabricantes nacionais de baixa produtividade",
    "nicho": "AUTOMOTIVO",
    "manchete": "IMPOSTO DE IMPORTAÇÃO SOBE PARA 30% E A 'GUERRA DOS PNEUS' ESQUENTA: IMPORTADORES ACUSAM INDÚSTRIA NACIONAL DE BAIXA PRODUTIVIDADE",
@@ -3499,6 +3492,13 @@
    "manchete": "GDF PEDE A FUX SUSPENDER PROCESSO CONTRA A UNIÃO NO CASO DO BRB, EM MEIO À DISCUSSÃO SOBRE SOCORRO AO BANCO",
    "fonte": "Metrópoles",
    "quando": "2026-12-17 01:17"
+  },
+  {
+   "titulo": "Artur Rodrigues: Câmara de SP aprova novos penduricalhos para procuradores",
+   "nicho": "EM ALTA",
+   "manchete": "CÂMARA DE SP APROVA NOVOS PENDURICALHOS PARA PROCURADORES",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-17 01:32"
   }
  ]
 }
