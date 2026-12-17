@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Economistas veem inflação mais alta e PIB menor; confira o Focus desta segunda-feira (30)",
-   "nicho": "MERCADO",
-   "manchete": "RELATÓRIO FOCUS: ECONOMISTAS VEEM INFLAÇÃO MAIS ALTA E PIB MENOR EM 2027, UMA COMBINAÇÃO QUE COMPLICA A QUEDA DOS JUROS",
-   "fonte": "Money Times",
-   "quando": "2026-11-30 12:17"
-  },
-  {
    "titulo": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco",
    "nicho": "ECONOMIA",
    "manchete": "DÓLAR ABRE EM ALTA DE 0,80%, COTADO A R$ 5,5589, COM DADOS ECONÔMICOS E EXTERIOR NO FOCO NESTA SEGUNDA",
@@ -3499,6 +3492,13 @@
    "manchete": "ALIMENTOS E BEBIDAS SOBEM PARA 7,5% EM 12 MESES EM NOV/2026, ANTE 3,9% EM NOV/2025",
    "fonte": "Banco Central",
    "quando": "2026-12-17 13:17"
+  },
+  {
+   "titulo": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+   "nicho": "PLANTÃO",
+   "manchete": "BANCO CENTRAL DECRETA LIQUIDAÇÃO DO BK BANK, FINTECH INVESTIGADA POR SUSPEITA DE LAVAGEM DE DINHEIRO PARA O PCC",
+   "fonte": "G1",
+   "quando": "2026-12-17 13:47"
   }
  ]
 }
