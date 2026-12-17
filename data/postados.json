@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PGFN pode abrir novos editais de transação",
-   "nicho": "EMPREENDEDORISMO",
-   "manchete": "PGFN PODE ABRIR NOVOS EDITAIS DE TRANSAÇÃO PARA NEGOCIAR DÍVIDAS COM A UNIÃO",
-   "fonte": "Valor Econômico",
-   "quando": "2026-11-30 14:17"
-  },
-  {
    "titulo": "RD (RADL3): BBA aposta na resiliência da empresa e eleva para compra; ações sobem",
    "nicho": "NEGÓCIOS",
    "manchete": "BBA ELEVA RD (RADL3) PARA COMPRA E AÇÕES SOBEM: BANCO APOSTA NA RESILIÊNCIA DA EMPRESA NO VAREJO FARMACÊUTICO",
@@ -3499,6 +3492,13 @@
    "manchete": "ADOBE LIBERA CONFIGURAÇÃO PARA DESATIVAR TODOS OS RECURSOS DE IA GENERATIVA NO PHOTOSHOP E NO LIGHTROOM",
    "fonte": "Canaltech",
    "quando": "2026-12-17 14:03"
+  },
+  {
+   "titulo": "Braga Netto e Anderson Torres pedem redução de pena ao STF",
+   "nicho": "POLÍTICA",
+   "manchete": "BRAGA NETTO E ANDERSON TORRES PEDEM REDUÇÃO DE PENA AO STF, UM DIA DEPOIS DE O TRIBUNAL VALIDAR A LEI DA DOSIMETRIA",
+   "fonte": "Poder360",
+   "quando": "2026-12-17 14:18"
   }
  ]
 }
