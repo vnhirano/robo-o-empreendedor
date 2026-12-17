@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mercado Bitcoin retoma negociações e diz que saída de recursos ficou abaixo de 2%",
-   "nicho": "CRIPTO",
-   "manchete": "MERCADO BITCOIN RETOMA NEGOCIAÇÕES, PREVÊ LIBERAR MAIS DE 95% DOS ATIVOS EM CUSTÓDIA ATÉ SEXTA (4) E DIZ QUE SAÍDA DE RECURSOS FICOU ABAIXO DE 2%",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-11-30 20:17"
-  },
-  {
    "titulo": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites",
    "nicho": "PLANTÃO",
    "manchete": "PETRÓLEO CAI 21% NO MÊS E WALL STREET FECHA EM ALTA: DOW, S&P 500 E NASDAQ SOBEM PARA ENCERRAR UM MÊS VOLÁTIL",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ ATINGE PELO MENOS OITO PETROLEIROS EM UM ÚNICO DIA E AMPLIA ATAQUES A NAVIOS, QUE AGORA TAMBÉM LEVAM ALVOS DE GÁS E ATÉ CABRAS",
    "fonte": "Reuters",
    "quando": "2026-12-17 16:47"
+  },
+  {
+   "titulo": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
+   "nicho": "ECONOMIA",
+   "manchete": "TETO DO SIMPLES NACIONAL PODE CUSTAR ATÉ R$ 100 BILHÕES POR ANO ÀS CONTAS PÚBLICAS, ESTIMA DURIGAN",
+   "fonte": "g1",
+   "quando": "2026-12-17 17:03"
   }
  ]
 }
