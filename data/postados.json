@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EXCLUSIVE: Brazil's next finance minister did not receive USP philosophy degree reported in bank filings",
-   "nicho": "PLANTÃO",
-   "manchete": "NOVO MINISTRO DA FAZENDA É UM BANQUEIRO E PROMETE DISCIPLINA FISCAL PARA ACALMAR OS MERCADOS",
-   "fonte": "Reuters",
-   "quando": "2026-12-01 18:22"
-  },
-  {
    "titulo": "El Niño pode gerar perda de até R$ 143 bilhões, diz estudo",
    "nicho": "ECONOMIA",
    "manchete": "EL NIÑO PODE CAUSAR PERDA DE ATÉ R$ 143 BILHÕES, SEGUNDO ESTUDO DIVULGADO PELO PODER360",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO DERRUBA VETO DE LULA E 91% DOS MUNICÍPIOS PODEM RECEBER EMENDAS MESMO SEM PRESTAR CONTAS",
    "fonte": "g1",
    "quando": "2026-12-17 23:17"
+  },
+  {
+   "titulo": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
+   "nicho": "POLÍTICA",
+   "manchete": "COM AVAL DO GOVERNO LULA, CONGRESSO DERRUBA VETOS E LIBERA DUAS PARCELAS DE 8% PARA SERVIDORES DO JUDICIÁRIO, SEIS DIAS DEPOIS DE APROVAR AJUSTE FISCAL",
+   "fonte": "O GLOBO",
+   "quando": "2026-12-17 23:47"
   }
  ]
 }
