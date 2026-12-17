@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Á CNN, Irã ameaça criar a maior crise econômica do século se EUA atacarem",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "IRÃ AMEAÇA CRIAR 'A MAIOR CRISE ECONÔMICA DO SÉCULO' SE OS EUA ATACAREM, E MERCADOS DE PETRÓLEO E CÂMBIO FICAM EM ALERTA",
-   "fonte": "CNN Brasil",
-   "quando": "2026-11-30 11:18"
-  },
-  {
    "titulo": "Economistas veem inflação mais alta e PIB menor; confira o Focus desta segunda-feira (30)",
    "nicho": "MERCADO",
    "manchete": "RELATÓRIO FOCUS: ECONOMISTAS VEEM INFLAÇÃO MAIS ALTA E PIB MENOR EM 2027, UMA COMBINAÇÃO QUE COMPLICA A QUEDA DOS JUROS",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR CAI PARA R$ 5,723 E ACOMPANHA QUEDA DA MOEDA NO EXTERIOR",
    "fonte": "ISTOÉ DINHEIRO",
    "quando": "2026-12-17 12:48"
+  },
+  {
+   "titulo": "ANÁLISE:alimentos",
+   "nicho": "ANÁLISE",
+   "manchete": "ALIMENTOS E BEBIDAS SOBEM PARA 7,5% EM 12 MESES EM NOV/2026, ANTE 3,9% EM NOV/2025",
+   "fonte": "Banco Central",
+   "quando": "2026-12-17 13:17"
   }
  ]
 }
