@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trabuco diz que juros altos travam redução do Custo Brasil",
-   "nicho": "POLÍTICA",
-   "manchete": "TRABUCO DIZ QUE JUROS ALTOS TRAVAM REDUÇÃO DO CUSTO BRASIL, QUE ESTIMA EM R$ 3,5 TRILHÕES OS ENTRAVES",
-   "fonte": "Poder360",
-   "quando": "2026-11-29 19:18"
-  },
-  {
    "titulo": "GAC acelera sua expansão internacional, com vendas no exterior crescendo seis vezes em três anos",
    "nicho": "AUTOMOTIVO",
    "manchete": "GAC ACELERA EXPANSÃO INTERNACIONAL: VENDAS NO EXTERIOR CRESCEM SEIS VEZES EM TRÊS ANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "SENADO APROVA DESENROLA 3.0 COM R$ 15 BI PARA RENEGOCIAR DÍVIDAS, COM MUDANÇAS, E MP VOLTA À CÂMARA",
    "fonte": "UOL Economia",
    "quando": "2026-12-17 01:47"
+  },
+  {
+   "titulo": "Motiva (MOTV3) anuncia R$ 279 milhões em JCP",
+   "nicho": "MERCADO",
+   "manchete": "MOTIVA (MOTV3) APROVA R$ 279 MILHÕES EM JCP EM MEIO À TURBULÊNCIA NA CONCESSÃO DAS LINHAS 8-DIAMANTE E 9-ESMERALDA DE TRENS EM SÃO PAULO",
+   "fonte": "Money Times",
+   "quando": "2026-12-17 02:02"
   }
  ]
 }
