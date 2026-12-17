@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EXCLUSIVE: Iraq considers suspending OPEC membership amid capacity clash, sources say",
-   "nicho": "PLANTÃO",
-   "manchete": "IRAQUE AVALIA SUSPENDER PARTICIPAÇÃO NA OPEP EM MEIO A CONFLITO DE CAPACIDADE DE PRODUÇÃO, DIZEM FONTES",
-   "fonte": "Reuters",
-   "quando": "2026-11-30 17:19"
-  },
-  {
    "titulo": "Google backtracks on controversial AI training policy",
    "nicho": "IA",
    "manchete": "GOOGLE RECUA DE POLÍTICA POLÊMICA DE TREINAMENTO DE IA APÓS CRÍTICAS DE DEFENSORES DO CONSUMIDOR E INVESTIGAÇÃO DE ESCRITÓRIO DE ADVOCACIA",
@@ -3499,6 +3492,13 @@
    "manchete": "BANCO CENTRAL NÃO DESCARTA RECESSÃO NO FIM DE 2026 OU INÍCIO DE 2027 E PREVÊ, NO MÍNIMO, DESACELERAÇÃO \"BASTANTE GRANDE\" DA ECONOMIA",
    "fonte": "g1",
    "quando": "2026-12-17 15:18"
+  },
+  {
+   "titulo": "Durigan diz que governo demorou a cortar gastos",
+   "nicho": "POLÍTICA",
+   "manchete": "DURIGAN ADMITE QUE GOVERNO DEMOROU A CORTAR GASTOS, E A PREVIDÊNCIA ESTÁ ENTRE AS MEDIDAS ESTRUTURAIS QUE NÃO SAÍRAM DO PAPEL",
+   "fonte": "Poder360",
+   "quando": "2026-12-17 15:48"
   }
  ]
 }
