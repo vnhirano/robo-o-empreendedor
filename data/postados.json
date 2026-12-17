@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Faria Lima vai fazer as pazes com o Lula? Rogério Xavier, da SPX, diz o que pode reprecificar os ativos brasileiros",
-   "nicho": "POLÍTICA",
-   "manchete": "FARIA LIMA PODE FAZER AS PAZES COM LULA? SPX DIZ O QUE PODE REPRECIFICAR OS ATIVOS BRASILEIROS",
-   "fonte": "Seu Dinheiro",
-   "quando": "2026-11-29 21:18"
-  },
-  {
    "titulo": "Serpro fará 2 data centers de R$ 3 bi para suportar a reforma tributária",
    "nicho": "POLÍTICA",
    "manchete": "SERPRO VAI INVESTIR R$ 3 BI EM 2 DATA CENTERS PARA SUPORTAR 110 BILHÕES DE TRANSAÇÕES POR ANO COM A REFORMA TRIBUTÁRIA",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA MUDA TEXTO APÓS PRESSÃO DO GOVERNO E CITA TAXAÇÃO DE BIG TECHS PARA COMPENSAR BENEFÍCIOS",
    "fonte": "Estadão",
    "quando": "2026-12-17 02:18"
+  },
+  {
+   "titulo": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
+   "nicho": "POLÍTICA",
+   "manchete": "NUNES MARQUES LEVA AO PLENÁRIO DO TSE NA QUINTA A VALIDADE DO REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, A PEDIDO DO PRESIDENTE DO STF",
+   "fonte": "g1",
+   "quando": "2026-12-17 02:47"
   }
  ]
 }
