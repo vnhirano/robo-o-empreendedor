@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content - ABC News",
-   "nicho": "IA",
-   "manchete": "'SLOPAGANDA' É A PALAVRA DO ANO DO OXFORD, E REFLETE PREOCUPAÇÃO COM A ENXURRADA DE CONTEÚDO GERADO POR IA",
-   "fonte": "ABC News - Breaking News, Latest News and Videos",
-   "quando": "2026-12-01 13:23"
-  },
-  {
    "titulo": "Gemini ultrapassa Claude e ChatGPT para ser a nova IA \"queridinha\" dos devs",
    "nicho": "IA",
    "manchete": "GEMINI ULTRAPASSA CLAUDE E CHATGPT ENTRE DESENVOLVEDORES E GOOGLE SUPERA ANTHROPIC E OPENAI EM GASTOS COM MODELOS DE IA NO OPENROUTER",
@@ -3499,6 +3492,13 @@
    "manchete": "DELTAN É DIPLOMADO SENADOR PELO PARANÁ ENQUANTO O JULGAMENTO DO SEU REGISTRO NO TSE SEGUE SUSPENSO APÓS PEDIDO DE VISTA",
    "fonte": "g1",
    "quando": "2026-12-17 20:48"
+  },
+  {
+   "titulo": "Defesa de Maduro pede que Justiça dos EUA rejeite acusações",
+   "nicho": "POLÍTICA",
+   "manchete": "DEFESA DE MADURO PEDE QUE JUSTIÇA DOS EUA REJEITE ACUSAÇÕES DE NARCOTERRORISMO CONTRA O EX-PRESIDENTE VENEZUELANO",
+   "fonte": "Poder360",
+   "quando": "2026-12-17 21:18"
   }
  ]
 }
