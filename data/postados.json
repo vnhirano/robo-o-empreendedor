@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-   "nicho": "NEGÓCIOS",
-   "manchete": "SPACEX E TESLA SE APROXIMAM DE FUSÃO PARA CONSOLIDAR O IMPÉRIO DE MUSK",
-   "fonte": "WSJ",
-   "quando": "2026-12-01 10:20"
-  },
-  {
    "titulo": "Trump serious about Nvidia stake as White House monitors Huang",
    "nicho": "PLANTÃO",
    "manchete": "GOVERNO TRUMP AVALIA COMPRAR PARTICIPAÇÃO NA NVIDIA, SEGUNDO RELATOS, E CASA BRANCA ACOMPANHA O CEO JENSEN HUANG",
@@ -3499,6 +3492,13 @@
    "manchete": "BOLSA DOS EUA DISPARA: DOW SOBE 900 PONTOS, S&P 500 GANHA QUASE 3% E NASDAQ SOBE MAIS DE 3% COM ALTA DE TECNOLOGIA",
    "fonte": "CNBC",
    "quando": "2026-12-17 19:48"
+  },
+  {
+   "titulo": "US House votes to approve Chinese car ban, sends to Trump",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "CÂMARA DOS EUA APROVA PROIBIÇÃO DE CARROS CHINESES E MANDA O TEXTO PARA TRUMP",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-17 20:03"
   }
  ]
 }
