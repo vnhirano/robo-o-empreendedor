@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Gemini ultrapassa Claude e ChatGPT para ser a nova IA \"queridinha\" dos devs",
-   "nicho": "IA",
-   "manchete": "GEMINI ULTRAPASSA CLAUDE E CHATGPT ENTRE DESENVOLVEDORES E GOOGLE SUPERA ANTHROPIC E OPENAI EM GASTOS COM MODELOS DE IA NO OPENROUTER",
-   "fonte": "Canaltech",
-   "quando": "2026-12-01 14:18"
-  },
-  {
    "titulo": "PF pediu busca e apreensão contra Paulo Guedes, mas Justiça negou",
    "nicho": "PLANTÃO",
    "manchete": "PF PEDIU BUSCA E APREENSÃO CONTRA PAULO GUEDES EM OPERAÇÃO SOBRE PIRÂMIDE COM CRIPTOATIVOS, MAS JUSTIÇA NEGOU",
@@ -3499,6 +3492,13 @@
    "manchete": "DEFESA DE MADURO PEDE QUE JUSTIÇA DOS EUA REJEITE ACUSAÇÕES DE NARCOTERRORISMO CONTRA O EX-PRESIDENTE VENEZUELANO",
    "fonte": "Poder360",
    "quando": "2026-12-17 21:18"
+  },
+  {
+   "titulo": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
+   "nicho": "POLÍTICA",
+   "manchete": "TSE SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL APÓS MAIORIA DOS MINISTROS VOTAR PARA REJEITAR SUA CANDIDATURA AO SENADO PELO PARANÁ",
+   "fonte": "g1",
+   "quando": "2026-12-17 21:48"
   }
  ]
 }
