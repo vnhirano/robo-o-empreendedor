@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "GAC acelera sua expansão internacional, com vendas no exterior crescendo seis vezes em três anos",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "GAC ACELERA EXPANSÃO INTERNACIONAL: VENDAS NO EXTERIOR CRESCEM SEIS VEZES EM TRÊS ANOS",
-   "fonte": "Estadão Blue Studio",
-   "quando": "2026-11-29 20:17"
-  },
-  {
    "titulo": "Faria Lima vai fazer as pazes com o Lula? Rogério Xavier, da SPX, diz o que pode reprecificar os ativos brasileiros",
    "nicho": "POLÍTICA",
    "manchete": "FARIA LIMA PODE FAZER AS PAZES COM LULA? SPX DIZ O QUE PODE REPRECIFICAR OS ATIVOS BRASILEIROS",
@@ -3499,6 +3492,13 @@
    "manchete": "MOTIVA (MOTV3) APROVA R$ 279 MILHÕES EM JCP EM MEIO À TURBULÊNCIA NA CONCESSÃO DAS LINHAS 8-DIAMANTE E 9-ESMERALDA DE TRENS EM SÃO PAULO",
    "fonte": "Money Times",
    "quando": "2026-12-17 02:02"
+  },
+  {
+   "titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
+   "nicho": "POLÍTICA",
+   "manchete": "CÂMARA MUDA TEXTO APÓS PRESSÃO DO GOVERNO E CITA TAXAÇÃO DE BIG TECHS PARA COMPENSAR BENEFÍCIOS",
+   "fonte": "Estadão",
+   "quando": "2026-12-17 02:18"
   }
  ]
 }
