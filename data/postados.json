@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Venezuelanos recorrem a dólares digitais, e transações com criptomoedas superam US$ 1 bi por mês",
-   "nicho": "CRIPTO",
-   "manchete": "VENEZUELANOS RECORREM A DÓLARES DIGITAIS, E TRANSAÇÕES COM CRIPTOMOEDAS SUPERAM US$ 1 BI POR MÊS",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-01 16:22"
-  },
-  {
    "titulo": "Trump diz que EUA querem um fim duradouro para guerra com Irã",
    "nicho": "GEOPOLÍTICA",
    "manchete": "TRUMP DIZ QUE EUA QUEREM UM FIM DURADOURO PARA A GUERRA COM O IRÃ, E PETRÓLEO E DÓLAR PODEM REAGIR",
@@ -3499,6 +3492,13 @@
    "manchete": "COREIA DO NORTE FICA COM 86% DAS CRIPTOMOEDAS ROUBADAS EM 2026, MESMO SENDO RESPONSÁVEL POR SÓ 11% DOS ATAQUES",
    "fonte": "Livecoins",
    "quando": "2026-12-17 22:18"
+  },
+  {
+   "titulo": "TikTok faces record $2 billion EU fine",
+   "nicho": "NEGÓCIOS",
+   "manchete": "UE APLICA MULTA RECORDE DE US$ 2 BILHÕES AO TIKTOK",
+   "fonte": "Semafor",
+   "quando": "2026-12-17 22:48"
   }
  ]
 }
