@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula se reúne hoje com presidente do BB, após forte queda de lucro do banco",
-   "nicho": "PLANTÃO",
-   "manchete": "BANCO DO BRASIL DESABA 40% EM UM MÊS, E LULA SE REÚNE HOJE COM O PRESIDENTE DO BB APÓS FORTE QUEDA DE LUCRO",
-   "fonte": "UOL Economia",
-   "quando": "2026-11-30 19:18"
-  },
-  {
    "titulo": "Mercado Bitcoin retoma negociações e diz que saída de recursos ficou abaixo de 2%",
    "nicho": "CRIPTO",
    "manchete": "MERCADO BITCOIN RETOMA NEGOCIAÇÕES, PREVÊ LIBERAR MAIS DE 95% DOS ATIVOS EM CUSTÓDIA ATÉ SEXTA (4) E DIZ QUE SAÍDA DE RECURSOS FICOU ABAIXO DE 2%",
@@ -3499,6 +3492,13 @@
    "manchete": "SEM SUBSÍDIO A COMBUSTÍVEIS, CONTAS DO GOVERNO FICARIAM NO AZUL, DIZ DURIGAN",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-17 16:17"
+  },
+  {
+   "titulo": "Iran hits at least eight oil tankers in a day, sources say",
+   "nicho": "PLANTÃO",
+   "manchete": "IRÃ ATINGE PELO MENOS OITO PETROLEIROS EM UM ÚNICO DIA E AMPLIA ATAQUES A NAVIOS, QUE AGORA TAMBÉM LEVAM ALVOS DE GÁS E ATÉ CABRAS",
+   "fonte": "Reuters",
+   "quando": "2026-12-17 16:47"
   }
  ]
 }
