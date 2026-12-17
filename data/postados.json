@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Transpetro diz estar pronta para incorporar operação da Logum, mas que decisão será da Petrobras",
-   "nicho": "NEGÓCIOS",
-   "manchete": "TRANSPETRO DIZ ESTAR PRONTA PARA INCORPORAR OPERAÇÃO DA LOGUM, MAS A DECISÃO FINAL É DA PETROBRAS",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-01 00:18"
-  },
-  {
    "titulo": "DFM confirma produção nacional e mira fábricas da Nissan ou Stellantis no Rio de Janeiro",
    "nicho": "AUTOMOTIVO",
    "manchete": "DFM CONFIRMA PRODUÇÃO NACIONAL E MIRA FÁBRICAS DA NISSAN OU STELLANTIS NO RIO DE JANEIRO",
@@ -3499,6 +3492,13 @@
    "manchete": "COMISSÃO APROVA ORÇAMENTO DE R$ 7,5 TRI PARA 2027, MANTÉM GASTOS ACIMA DO LIMITE FISCAL DE 1,8% E R$ 57,4 BI EM EMENDAS",
    "fonte": "Poder360",
    "quando": "2026-12-17 18:18"
+  },
+  {
+   "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
+   "nicho": "POLÍTICA",
+   "manchete": "QUATRO MINISTROS DO TSE VOTAM CONTRA O REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, MAS JULGAMENTO É SUSPENSO POR PEDIDO DE VISTA",
+   "fonte": "g1",
+   "quando": "2026-12-17 18:48"
   }
  ]
 }
