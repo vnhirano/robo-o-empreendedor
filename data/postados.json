@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "DFM confirma produção nacional e mira fábricas da Nissan ou Stellantis no Rio de Janeiro",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "DFM CONFIRMA PRODUÇÃO NACIONAL E MIRA FÁBRICAS DA NISSAN OU STELLANTIS NO RIO DE JANEIRO",
-   "fonte": "Quatro Rodas",
-   "quando": "2026-12-01 01:18"
-  },
-  {
    "titulo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China",
    "nicho": "IA",
    "manchete": "ANTHROPIC ADIA POR PELO MENOS SEIS SEMANAS O TREINO DE SUA PRÓXIMA IA POR TEMOR DE ROUBO DE TECNOLOGIA PELA CHINA",
@@ -3499,6 +3492,13 @@
    "manchete": "QUATRO MINISTROS DO TSE VOTAM CONTRA O REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, MAS JULGAMENTO É SUSPENSO POR PEDIDO DE VISTA",
    "fonte": "g1",
    "quando": "2026-12-17 18:48"
+  },
+  {
+   "titulo": "ANÁLISE:dolar",
+   "nicho": "ANÁLISE",
+   "manchete": "DÓLAR ESTÁ EM R$ 5,73 EM DEZ/2026, ACIMA DOS R$ 5,22 DE DEZ/2022, ANTES DO GOVERNO LULA 3",
+   "fonte": "Banco Central",
+   "quando": "2026-12-17 19:17"
   }
  ]
 }
