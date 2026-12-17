@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ford abandona produção de carros na Alemanha e amplia crise do setor",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "FORD ABANDONA PRODUÇÃO DE CARROS NA ALEMANHA E AMPLIA CRISE DO SETOR AUTOMOTIVO",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-01 12:17"
-  },
-  {
    "titulo": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content - ABC News",
    "nicho": "IA",
    "manchete": "'SLOPAGANDA' É A PALAVRA DO ANO DO OXFORD, E REFLETE PREOCUPAÇÃO COM A ENXURRADA DE CONTEÚDO GERADO POR IA",
@@ -3499,6 +3492,13 @@
    "manchete": "UE SANCIONA EMPRESÁRIO RUSSO QUE PAGOU FESTA DE CASAMENTO DE TRUMP JR.",
    "fonte": "CNN Portugal",
    "quando": "2026-12-17 20:17"
+  },
+  {
+   "titulo": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
+   "nicho": "POLÍTICA",
+   "manchete": "DELTAN É DIPLOMADO SENADOR PELO PARANÁ ENQUANTO O JULGAMENTO DO SEU REGISTRO NO TSE SEGUE SUSPENSO APÓS PEDIDO DE VISTA",
+   "fonte": "g1",
+   "quando": "2026-12-17 20:48"
   }
  ]
 }
