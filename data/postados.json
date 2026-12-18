@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "nicho": "IA",
-   "manchete": "INSTAGRAM VAI EXIGIR AVISO PARA CONTEÚDO REALISTA GERADO POR IA QUE PODE SER CONFUNDIDO COM FOTO AUTÊNTICA",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-02 17:19"
-  },
-  {
    "titulo": "Rodar com veículo em nome de quem não tem CNH gera ‘nova’ multa",
    "nicho": "AUTOMOTIVO",
    "manchete": "RODAR COM VEÍCULO EM NOME DE QUEM NÃO TEM CNH PODE GERAR NOVA MULTA, PORQUE ÓRGÃOS PASSAM A COBRAR O PROPRIETÁRIO QUE NÃO INDICOU O CONDUTOR",
@@ -3499,6 +3492,13 @@
    "manchete": "BANCO CENTRAL DO JAPÃO SOBE JUROS PARA 1,5%, MAIOR NÍVEL EM 31 ANOS, E É A TERCEIRA ALTA DO ANO",
    "fonte": "g1",
    "quando": "2026-12-18 13:47"
+  },
+  {
+   "titulo": "Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil",
+   "nicho": "PLANTÃO",
+   "manchete": "ESTRANGEIROS RETIRAM R$ 25,5 BI DA BOLSA APÓS AS ELEIÇÕES, E JPMORGAN VÊ 2027 DIFÍCIL",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-18 14:17"
   }
  ]
 }
