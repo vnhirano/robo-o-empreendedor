@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Amazon encomenda 120 lançamentos à Blue Origin para acelerar projeto de internet via satélite",
-   "nicho": "ECONOMIA",
-   "manchete": "AMAZON ENCOMENDA 120 LANÇAMENTOS À BLUE ORIGIN PARA ACELERAR SEU PROJETO DE INTERNET VIA SATÉLITE",
-   "fonte": "g1",
-   "quando": "2026-12-03 21:17"
-  },
-  {
    "titulo": "Tesla and SpaceX could merge by Christmas: Report",
    "nicho": "PLANTÃO",
    "manchete": "TESLA E SPACEX PODEM SE FUNDIR ATÉ O NATAL, SEGUNDO RELATÓRIO, MAS O ACORDO AINDA NÃO TEM GARANTIA",
@@ -3499,6 +3492,13 @@
    "manchete": "EFF PEDE QUE GOOGLE PERMITA DESLIGAR A IA NA BUSCA E LANÇA EXTENSÃO GRATUITA QUE REMOVE RESUMOS DE IA DO GOOGLE E DO BING",
    "fonte": "TechCrunch",
    "quando": "2026-12-18 22:48"
+  },
+  {
+   "titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
+   "nicho": "PLANTÃO",
+   "manchete": "TRABUCO DEIXA PRESIDÊNCIA DO CONSELHO DO BRADESCO PARA ASSUMIR O MINISTÉRIO DA FAZENDA",
+   "fonte": "UOL Economia",
+   "quando": "2026-12-18 23:17"
   }
  ]
 }
