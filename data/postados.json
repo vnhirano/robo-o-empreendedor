@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
-   "nicho": "PLANTÃO",
-   "manchete": "IRÃ DIZ QUE MAIS NAVIOS-TANQUE ATINGIRAM MINAS MARÍTIMAS NO ESTREITO DE ORMUZ, MESMO COM PROTEÇÃO MILITAR DOS EUA",
-   "fonte": "CBS News",
-   "quando": "2026-12-03 13:18"
-  },
-  {
    "titulo": "Vendas na Argentina em novembro: Renault Kardian já emplaca mais que o Volkswagen Polo",
    "nicho": "AUTOMOTIVO",
    "manchete": "VENDAS DE CARROS NA ARGENTINA CRESCEM EM NOVEMBRO PELA PRIMEIRA VEZ EM SETE MESES, E RENAULT KARDIAN JÁ EMPLACA MAIS QUE O VW POLO",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL CHEGA A 83,3% DO PIB EM OUT/2026, CONTRA 71,7% ANTES DO GOVERNO LULA 3 (DEZ/2022), ALTA DE 11,6 PONTOS",
    "fonte": "Banco Central",
    "quando": "2026-12-18 19:18"
+  },
+  {
+   "titulo": "Restaurantes em SP planejam aumentar preços com fim da 6 X 1, diz estudo",
+   "nicho": "POLÍTICA",
+   "manchete": "RESTAURANTES EM SP PLANEJAM AUMENTAR PREÇOS COM FIM DA 6X1, E 25% DOS EMPRESÁRIOS OUVIDOS PENSAM EM FECHAR OS NEGÓCIOS",
+   "fonte": "Poder360",
+   "quando": "2026-12-18 19:47"
   }
  ]
 }
