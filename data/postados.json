@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Acionistas do Magazine Luiza (MGLU3) aprovam retirada de “poison pill” de estatuto",
-   "nicho": "MERCADO",
-   "manchete": "ACIONISTAS DA MAGAZINE LUIZA APROVAM RETIRADA DA 'POISON PILL' DO ESTATUTO, QUE OBRIGAVA OFERTA PÚBLICA DE AÇÕES EM CASO DE PARTICIPAÇÃO RELEVANTE",
-   "fonte": "Money Times",
-   "quando": "2026-12-03 00:18"
-  },
-  {
    "titulo": "Investigação da Arábia Saudita sobre frango brasileiro não restringe importações, diz governo",
    "nicho": "ECONOMIA",
    "manchete": "ARÁBIA SAUDITA ABRE INVESTIGAÇÃO ANTIDUMPING SOBRE FRANGO CONGELADO DO BRASIL, MAS GOVERNO DIZ QUE IMPORTAÇÕES NÃO FICAM RESTRITAS",
@@ -3499,6 +3492,13 @@
    "manchete": "FBI REVELA QUE HACKERS DA COREIA DO NORTE USARAM EMPRESA FICTÍCIA PARA OFERECER VAGAS FALSAS E ROUBAR CRIPTOMOEDAS",
    "fonte": "Livecoins",
    "quando": "2026-12-18 16:17"
+  },
+  {
+   "titulo": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+   "nicho": "CRIPTO",
+   "manchete": "AAVE AVALIA ALOCAR US$ 53 MILHÕES DO SEU TESOURO PARA QUITAR DÍVIDA DA KELP NA ETHEREUM, APÓS RECEITA DE LIQUIDAÇÕES EM DEZEMBRO",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-18 16:47"
   }
  ]
 }
