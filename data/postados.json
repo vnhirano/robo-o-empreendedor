@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Investigação da Arábia Saudita sobre frango brasileiro não restringe importações, diz governo",
-   "nicho": "ECONOMIA",
-   "manchete": "ARÁBIA SAUDITA ABRE INVESTIGAÇÃO ANTIDUMPING SOBRE FRANGO CONGELADO DO BRASIL, MAS GOVERNO DIZ QUE IMPORTAÇÕES NÃO FICAM RESTRITAS",
-   "fonte": "g1",
-   "quando": "2026-12-03 01:36"
-  },
-  {
    "titulo": "Volkswagen T-Roc é o nome do primeiro SUV híbrido flex nacional da marca",
    "nicho": "AUTOMOTIVO",
    "manchete": "VW ANUNCIA T-ROC, PRIMEIRO SUV HÍBRIDO FLEX NACIONAL DA MARCA, COM PRODUÇÃO EM ANCHIETA (SP) E CHEGADA NO 2º SEMESTRE DE 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "AAVE AVALIA ALOCAR US$ 53 MILHÕES DO SEU TESOURO PARA QUITAR DÍVIDA DA KELP NA ETHEREUM, APÓS RECEITA DE LIQUIDAÇÕES EM DEZEMBRO",
    "fonte": "Cointelegraph",
    "quando": "2026-12-18 16:47"
+  },
+  {
+   "titulo": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
+   "nicho": "ECONOMIA",
+   "manchete": "RAÍZEN CONCLUI RECUPERAÇÃO EXTRAJUDICIAL DE DÍVIDAS DE R$ 61,4 BI, O MAIOR PROCESSO DO TIPO JÁ REGISTRADO NO BRASIL",
+   "fonte": "g1",
+   "quando": "2026-12-18 17:17"
   }
  ]
 }
