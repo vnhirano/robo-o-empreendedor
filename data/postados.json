@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Magalu, Shopee, Natura e mais: quais serviços já estão integrados ao Meta Muse?",
-   "nicho": "IA",
-   "manchete": "META LANÇA NO BRASIL O AGENTE DE IA MUSE, JÁ INTEGRADO A MAGALU, SHOPEE E NATURA, PARA FACILITAR COMPRAS E ORGANIZAR A ROTINA",
-   "fonte": "Canaltech",
-   "quando": "2026-12-03 15:19"
-  },
-  {
    "titulo": "Futuro do Trabalho: IA e funções analíticas devem guiar criação de empregos",
    "nicho": "IA",
    "manchete": "FUTURO DO TRABALHO: IA E FUNÇÕES ANALÍTICAS DEVEM GUIAR A CRIAÇÃO DE EMPREGOS NOS PRÓXIMOS ANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "UNIÃO FECHA ACORDO PARA SALVAR O BRB COM EMPRÉSTIMO DE R$ 3 BI DA CAIXA, E FUX HOMOLOGA O NOVO ACORDO COM O DF",
    "fonte": "O GLOBO",
    "quando": "2026-12-18 20:17"
+  },
+  {
+   "titulo": "Congresso dos EUA aprova bloqueio a carros chineses por 15 anos",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "CONGRESSO DOS EUA APROVA BLOQUEIO DE 15 ANOS A CARROS CHINESES, E PROJETO VAI PARA TRUMP",
+   "fonte": "Motor1",
+   "quando": "2026-12-18 20:32"
   }
  ]
 }
