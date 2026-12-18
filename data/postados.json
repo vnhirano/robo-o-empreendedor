@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais nesta sexta-feira",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO LULA APRESENTA NESTA SEXTA A SEGUNDA ETAPA DE MEDIDAS FISCAIS, ACERTADA EM REUNIÃO COM OS PRESIDENTES DO SENADO E DA CÂMARA",
-   "fonte": "g1",
-   "quando": "2026-12-03 17:17"
-  },
-  {
    "titulo": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "nicho": "CRIPTO",
    "manchete": "BITCOIN CAI PARA US$ 50,7 MIL, NÍVEL MAIS BAIXO EM 28 MESES, E SE RECUPERA 8% PARA US$ 55 MIL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRATORES CHINESES PODEM ABOCANHAR QUASE 20% DO MERCADO BRASILEIRO EM MEIO À RETRAÇÃO DAS VENDAS DAS MONTADORAS TRADICIONAIS",
    "fonte": "Money Times",
    "quando": "2026-12-18 20:47"
+  },
+  {
+   "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "nicho": "IA",
+   "manchete": "WALL STREET PROJETA RECEITAS DE TRILHÕES DE DÓLARES PARA A ANTHROPIC, ENQUANTO PESQUISADORES E LEGISLADORES PEDEM FREIO NO RITMO DA IA",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-18 21:17"
   }
  ]
 }
