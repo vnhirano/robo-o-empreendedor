@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos",
-   "nicho": "PLANTÃO",
-   "manchete": "WARREN BUFFETT, MEGAINVESTIDOR E UM DOS MAIORES NOMES DO MERCADO FINANCEIRO, MORRE AOS 96 ANOS",
-   "fonte": "G1",
-   "quando": "2026-12-02 00:17"
-  },
-  {
    "titulo": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
    "nicho": "CRIPTO",
    "manchete": "FED ALERTA QUE REGRAS DE STABLECOINS PODEM NÃO FICAR PRONTAS ATÉ 18 DE JANEIRO, DATA EM QUE A LEI GENIUS COMEÇA A VALER",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO APROVA ORÇAMENTO DE 2027 COM RECORDE DE R$ 69 BILHÕES EM EMENDAS PARLAMENTARES",
    "fonte": "Estadão",
    "quando": "2026-12-18 02:18"
+  },
+  {
+   "titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
+   "nicho": "EM ALTA",
+   "manchete": "CONGRESSO BLINDA FUNDO PARTIDÁRIO, GARANTE EMENDAS PARA DERROTADOS E FLEXIBILIZA AJUSTE FISCAL NA LDO",
+   "fonte": "Terra",
+   "quando": "2026-12-18 02:47"
   }
  ]
 }
