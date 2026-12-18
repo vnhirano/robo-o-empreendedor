@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "BYD confirma Mako e Dolphin híbridos flex nacionais; serão lançados já em 2027",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "BYD CONFIRMA MAKO E DOLPHIN HÍBRIDOS FLEX PRODUZIDOS NA BAHIA PARA 2027 E FALA EM POTENCIAL DE 500 MIL VENDAS",
-   "fonte": "Motor1",
-   "quando": "2026-12-02 16:18"
-  },
-  {
    "titulo": "Instagram cracks down on undisclosed realistic AI-generated content",
    "nicho": "IA",
    "manchete": "INSTAGRAM VAI EXIGIR AVISO PARA CONTEÚDO REALISTA GERADO POR IA QUE PODE SER CONFUNDIDO COM FOTO AUTÊNTICA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO CONFIRMA SALÁRIO MÍNIMO DE R$ 1.743 EM 2027, SUBINDO DE R$ 1.621 PARA R$ 1.743, UMA ALTA DE 7,52% OU R$ 122",
    "fonte": "g1",
    "quando": "2026-12-18 13:17"
+  },
+  {
+   "titulo": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos",
+   "nicho": "ECONOMIA",
+   "manchete": "BANCO CENTRAL DO JAPÃO SOBE JUROS PARA 1,5%, MAIOR NÍVEL EM 31 ANOS, E É A TERCEIRA ALTA DO ANO",
+   "fonte": "g1",
+   "quando": "2026-12-18 13:47"
   }
  ]
 }
