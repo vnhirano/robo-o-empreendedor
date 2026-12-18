@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PIB cai 0,4% no 3º trimestre, na primeira queda desde 2021",
-   "nicho": "PLANTÃO",
-   "manchete": "PIB DO BRASIL CAI 0,4% NO 3º TRIMESTRE, PRIMEIRA QUEDA DESDE 2021, SEGUNDO O IBGE",
-   "fonte": "G1",
-   "quando": "2026-12-02 13:17"
-  },
-  {
    "titulo": "Clientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar",
    "nicho": "MERCADO",
    "manchete": "CLIENTES DA CAIXA ENCONTRAM VALORES ESQUECIDOS DE CENTAVOS A MAIS DE R$ 7 MIL AO ACESSAR O NOVO APLICATIVO DO BANCO",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA ESTÃO PREPARANDO UMA OPERAÇÃO MILITAR EM CUBA, MAS NÃO SE SABE QUANDO NEM COMO",
    "fonte": "CNN Portugal",
    "quando": "2026-12-18 12:17"
+  },
+  {
+   "titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
+   "nicho": "PLANTÃO",
+   "manchete": "BANCO CENTRAL PIORA PROJEÇÕES E DIZ QUE INFLAÇÃO DEVE SE DISTANCIAR \"AINDA MAIS\" DA META, COM CUMPRIMENTO SÓ EM 2028",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-18 12:47"
   }
  ]
 }
