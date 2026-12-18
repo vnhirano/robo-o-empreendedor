@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
-   "nicho": "PLANTÃO",
-   "manchete": "RUBIO ALERTA QUE GUERRA NA UCRÂNIA PODE SE ESPALHAR PARA OUTROS PAÍSES, E EUA PEDEM CAUTELA À OTAN",
-   "fonte": "The Washington Post",
-   "quando": "2026-12-02 21:18"
-  },
-  {
    "titulo": "NSA pede segurança resistente à computação quântica após descobertas de IA",
    "nicho": "CRIPTO",
    "manchete": "NSA PEDE SEGURANÇA RESISTENTE À COMPUTAÇÃO QUÂNTICA DE FORMA IMEDIATA, APÓS DESCOBERTAS DE IA SOBRE CRIPTOGRAFIA",
@@ -3499,6 +3492,13 @@
    "manchete": "RELATOR DO ORÇAMENTO CRIA AÇÃO PARA A MESA DA CÂMARA DESTINAR R$ 40 MILHÕES PARA REFORMA DE ANEXO, DENTRO DO ORÇAMENTO DE 2027",
    "fonte": "g1",
    "quando": "2026-12-18 15:03"
+  },
+  {
+   "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
+   "nicho": "POLÍTICA",
+   "manchete": "IFI ALERTA: DÍVIDA PÚBLICA PODE CHEGAR A 172% DO PIB E O AJUSTE FISCAL NECESSÁRIO AUMENTA",
+   "fonte": "Money Times",
+   "quando": "2026-12-18 15:17"
   }
  ]
 }
