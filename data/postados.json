@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Canada taking Trump's threat of new tariffs seriously, negotiator says",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "CANADÁ LEVA A SÉRIO NOVA AMEAÇA DE TARIFAS DE TRUMP, SEGUNDO NEGOCIADOR DO PAÍS",
-   "fonte": "Reuters",
-   "quando": "2026-12-02 23:17"
-  },
-  {
    "titulo": "Acionistas do Magazine Luiza (MGLU3) aprovam retirada de “poison pill” de estatuto",
    "nicho": "MERCADO",
    "manchete": "ACIONISTAS DA MAGAZINE LUIZA APROVAM RETIRADA DA 'POISON PILL' DO ESTATUTO, QUE OBRIGAVA OFERTA PÚBLICA DE AÇÕES EM CASO DE PARTICIPAÇÃO RELEVANTE",
@@ -3499,6 +3492,13 @@
    "manchete": "QUATRO CARTEIRAS DE BITCOIN PARADAS HÁ MAIS DE 10 ANOS DESPERTAM E MOVIMENTAM US$ 92 MILHÕES",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-18 15:48"
+  },
+  {
+   "titulo": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
+   "nicho": "CRIPTO",
+   "manchete": "FBI REVELA QUE HACKERS DA COREIA DO NORTE USARAM EMPRESA FICTÍCIA PARA OFERECER VAGAS FALSAS E ROUBAR CRIPTOMOEDAS",
+   "fonte": "Livecoins",
+   "quando": "2026-12-18 16:17"
   }
  ]
 }
