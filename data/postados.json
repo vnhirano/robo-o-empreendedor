@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mariana Sanches: Brasil planeja barrar terras raras e quebrar patentes contra taxa dos EUA",
-   "nicho": "PLANTÃO",
-   "manchete": "BRASIL PLANEJA BARRAR TERRAS RARAS E QUEBRAR PATENTES EM RESPOSTA À NOVA TAXA DOS EUA, E WASHINGTON QUER TAXAR JATO DA EMBRAER QUE É MAIS DE 40% AMERICANO",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-02 10:18"
-  },
-  {
    "titulo": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "nicho": "PLANTÃO",
    "manchete": "JENSEN HUANG ADMITE QUE CHIPS DA NVIDIA FORAM DESVIADOS PARA A CHINA, SEGUNDO PARLAMENTARES DOS EUA, E EMPRESA DEVE REVISAR CONTROLES DE EXPORTAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "NIKE REGISTRA NOVA QUEDA DE RECEITA E A PACIÊNCIA DE WALL STREET É TESTADA POR UMA VIRADA QUE ESTÁ LEVANDO ANOS PARA APARECER",
    "fonte": "MarketWatch",
    "quando": "2026-12-18 10:47"
+  },
+  {
+   "titulo": "Câmara dos Deputados aprova criação de bancada cristã",
+   "nicho": "POLÍTICA",
+   "manchete": "CÂMARA APROVA CRIAÇÃO DE BANCADA CRISTÃ COM DIREITO A VOZ E VOTO NAS REUNIÕES DE LÍDERES CONVOCADAS PELO PRESIDENTE DA CASA",
+   "fonte": "Poder360",
+   "quando": "2026-12-18 11:18"
   }
  ]
 }
