@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Kraft Heinz foi um raro erro de Warren Buffet com os brasileiros da 3G Capital",
-   "nicho": "NEGÓCIOS",
-   "manchete": "KRAFT HEINZ FOI UM RARO ERRO DE WARREN BUFFETT COM OS BRASILEIROS DA 3G CAPITAL",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-02 15:21"
-  },
-  {
    "titulo": "BYD confirma Mako e Dolphin híbridos flex nacionais; serão lançados já em 2027",
    "nicho": "AUTOMOTIVO",
    "manchete": "BYD CONFIRMA MAKO E DOLPHIN HÍBRIDOS FLEX PRODUZIDOS NA BAHIA PARA 2027 E FALA EM POTENCIAL DE 500 MIL VENDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "SELIC A 13,75% AO ANO EM DEZ/2026, CONTRA 7,00% EM JAN/2018 E 2,00% NO MENOR NÍVEL DA SÉRIE (AGO/2020)",
    "fonte": "Banco Central",
    "quando": "2026-12-18 13:02"
+  },
+  {
+   "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+   "nicho": "ECONOMIA",
+   "manchete": "GOVERNO CONFIRMA SALÁRIO MÍNIMO DE R$ 1.743 EM 2027, SUBINDO DE R$ 1.621 PARA R$ 1.743, UMA ALTA DE 7,52% OU R$ 122",
+   "fonte": "g1",
+   "quando": "2026-12-18 13:17"
   }
  ]
 }
