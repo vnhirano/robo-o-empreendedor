@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Volkswagen T-Roc é o nome do primeiro SUV híbrido flex nacional da marca",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "VW ANUNCIA T-ROC, PRIMEIRO SUV HÍBRIDO FLEX NACIONAL DA MARCA, COM PRODUÇÃO EM ANCHIETA (SP) E CHEGADA NO 2º SEMESTRE DE 2027",
-   "fonte": "Motor1",
-   "quando": "2026-12-03 02:17"
-  },
-  {
    "titulo": "Por indícios de insolvência do Grupo Fictor, B3 suspende negociações da FASA (FASA3) na bolsa",
    "nicho": "MERCADO",
    "manchete": "B3 SUSPENDE NEGOCIAÇÕES DA FASA (FASA3) POR INDÍCIOS DE INSOLVÊNCIA DO GRUPO FICTOR, QUE TAMBÉM ESTÁ EM RECUPERAÇÃO JUDICIAL",
@@ -3499,6 +3492,13 @@
    "manchete": "RAÍZEN CONCLUI RECUPERAÇÃO EXTRAJUDICIAL DE DÍVIDAS DE R$ 61,4 BI, O MAIOR PROCESSO DO TIPO JÁ REGISTRADO NO BRASIL",
    "fonte": "g1",
    "quando": "2026-12-18 17:17"
+  },
+  {
+   "titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+   "nicho": "ECONOMIA",
+   "manchete": "LULA DIZ QUE NINGUÉM PODE GASTAR MAIS DO QUE GANHA E QUE, SE ERRAR NO CÁLCULO, 'QUEM PAGA É O POVO BRASILEIRO'",
+   "fonte": "g1",
+   "quando": "2026-12-18 17:48"
   }
  ]
 }
