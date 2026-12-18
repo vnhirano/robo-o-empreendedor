@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Clientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar",
-   "nicho": "MERCADO",
-   "manchete": "CLIENTES DA CAIXA ENCONTRAM VALORES ESQUECIDOS DE CENTAVOS A MAIS DE R$ 7 MIL AO ACESSAR O NOVO APLICATIVO DO BANCO",
-   "fonte": "Money Times",
-   "quando": "2026-12-02 14:17"
-  },
-  {
    "titulo": "Kraft Heinz foi um raro erro de Warren Buffet com os brasileiros da 3G Capital",
    "nicho": "NEGÓCIOS",
    "manchete": "KRAFT HEINZ FOI UM RARO ERRO DE WARREN BUFFETT COM OS BRASILEIROS DA 3G CAPITAL",
@@ -3499,6 +3492,13 @@
    "manchete": "BANCO CENTRAL PIORA PROJEÇÕES E DIZ QUE INFLAÇÃO DEVE SE DISTANCIAR \"AINDA MAIS\" DA META, COM CUMPRIMENTO SÓ EM 2028",
    "fonte": "CNN Brasil",
    "quando": "2026-12-18 12:47"
+  },
+  {
+   "titulo": "ANÁLISE:selic",
+   "nicho": "ANÁLISE",
+   "manchete": "SELIC A 13,75% AO ANO EM DEZ/2026, CONTRA 7,00% EM JAN/2018 E 2,00% NO MENOR NÍVEL DA SÉRIE (AGO/2020)",
+   "fonte": "Banco Central",
+   "quando": "2026-12-18 13:02"
   }
  ]
 }
