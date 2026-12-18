@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "nicho": "IA",
-   "manchete": "HACKER AUTÔNOMO COM IA TENTA ROUBAR TOKENS DA PERPLEXITY EM CIBERATAQUE",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-02 20:17"
-  },
-  {
    "titulo": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
    "nicho": "PLANTÃO",
    "manchete": "RUBIO ALERTA QUE GUERRA NA UCRÂNIA PODE SE ESPALHAR PARA OUTROS PAÍSES, E EUA PEDEM CAUTELA À OTAN",
@@ -3499,6 +3492,13 @@
    "manchete": "ARRECADAÇÃO FEDERAL BATE RECORDE EM NOVEMBRO, COM R$ 253,9 BI, E JÁ SUPERA TODO O ANO DE 2025",
    "fonte": "UOL Economia",
    "quando": "2026-12-18 14:47"
+  },
+  {
+   "titulo": "Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara",
+   "nicho": "POLÍTICA",
+   "manchete": "RELATOR DO ORÇAMENTO CRIA AÇÃO PARA A MESA DA CÂMARA DESTINAR R$ 40 MILHÕES PARA REFORMA DE ANEXO, DENTRO DO ORÇAMENTO DE 2027",
+   "fonte": "g1",
+   "quando": "2026-12-18 15:03"
   }
  ]
 }
