@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "El Niño pode gerar perda de até R$ 143 bilhões, diz estudo",
-   "nicho": "ECONOMIA",
-   "manchete": "EL NIÑO PODE CAUSAR PERDA DE ATÉ R$ 143 BILHÕES, SEGUNDO ESTUDO DIVULGADO PELO PODER360",
-   "fonte": "Poder360",
-   "quando": "2026-12-01 19:22"
-  },
-  {
    "titulo": "Varejo tem vendas 17% maiores em novembro, diz Itaú",
    "nicho": "NEGÓCIOS",
    "manchete": "VENDAS DO VAREJO SOBEM 17% EM NOVEMBRO, SEGUNDO O ITAÚ, E O FIM DE ANO COMEÇA AQUECIDO PARA O COMÉRCIO",
@@ -3499,6 +3492,13 @@
    "manchete": "COM AVAL DO GOVERNO LULA, CONGRESSO DERRUBA VETOS E LIBERA DUAS PARCELAS DE 8% PARA SERVIDORES DO JUDICIÁRIO, SEIS DIAS DEPOIS DE APROVAR AJUSTE FISCAL",
    "fonte": "O GLOBO",
    "quando": "2026-12-17 23:47"
+  },
+  {
+   "titulo": "Fux reverte decisão do TSE e restabelece diplomação de Deltan Dallagnol",
+   "nicho": "EM ALTA",
+   "manchete": "FUX REVERTE DECISÃO DO TSE E RESTABELECE A DIPLOMAÇÃO DE DELTAN DALLAGNOL COMO SENADOR PELO PARANÁ",
+   "fonte": "VEJA",
+   "quando": "2026-12-18 00:17"
   }
  ]
 }
