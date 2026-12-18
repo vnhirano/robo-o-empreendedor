@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Salesforce’s Benioff Is on a Buying Binge for AI",
-   "nicho": "NEGÓCIOS",
-   "manchete": "BENIOFF, CEO DA SALESFORCE, ESTÁ EM UMA ONDA DE COMPRAS PARA REFORÇAR A APOSTA EM INTELIGÊNCIA ARTIFICIAL",
-   "fonte": "Bloomberg.com",
-   "quando": "2026-12-01 21:17"
-  },
-  {
    "titulo": "Micro-carros elétricos chineses prometem preço baixo, mas esbarram na lei no Brasil",
    "nicho": "AUTOMOTIVO",
    "manchete": "MICRO-CARROS ELÉTRICOS CHINESES PROMETEM PREÇO BAIXO, MAS ESBARRAM NA LEGISLAÇÃO BRASILEIRA PARA CARRO DE PASSEIO",
@@ -3499,6 +3492,13 @@
    "manchete": "BLOCK, DONA DO CASH APP, ACEITA PAGAR MULTA DE US$ 964 MILHÕES POR FALHAS CONTRA LAVAGEM DE DINHEIRO ENVOLVENDO BITCOIN",
    "fonte": "Cointelegraph",
    "quando": "2026-12-18 00:47"
+  },
+  {
+   "titulo": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
+   "nicho": "ECONOMIA",
+   "manchete": "INFRAMERICA É A ÚNICA A DAR LANCE E VENCE LEILÃO PARA MANTER A ADMINISTRAÇÃO DO AEROPORTO DE BRASÍLIA",
+   "fonte": "g1",
+   "quando": "2026-12-18 01:17"
   }
  ]
 }
