@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Vendas na Argentina em novembro: Renault Kardian já emplaca mais que o Volkswagen Polo",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "VENDAS DE CARROS NA ARGENTINA CRESCEM EM NOVEMBRO PELA PRIMEIRA VEZ EM SETE MESES, E RENAULT KARDIAN JÁ EMPLACA MAIS QUE O VW POLO",
-   "fonte": "Motor1",
-   "quando": "2026-12-03 14:18"
-  },
-  {
    "titulo": "Magalu, Shopee, Natura e mais: quais serviços já estão integrados ao Meta Muse?",
    "nicho": "IA",
    "manchete": "META LANÇA NO BRASIL O AGENTE DE IA MUSE, JÁ INTEGRADO A MAGALU, SHOPEE E NATURA, PARA FACILITAR COMPRAS E ORGANIZAR A ROTINA",
@@ -3499,6 +3492,13 @@
    "manchete": "RESTAURANTES EM SP PLANEJAM AUMENTAR PREÇOS COM FIM DA 6X1, E 25% DOS EMPRESÁRIOS OUVIDOS PENSAM EM FECHAR OS NEGÓCIOS",
    "fonte": "Poder360",
    "quando": "2026-12-18 19:47"
+  },
+  {
+   "titulo": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
+   "nicho": "PLANTÃO",
+   "manchete": "UNIÃO FECHA ACORDO PARA SALVAR O BRB COM EMPRÉSTIMO DE R$ 3 BI DA CAIXA, E FUX HOMOLOGA O NOVO ACORDO COM O DF",
+   "fonte": "O GLOBO",
+   "quando": "2026-12-18 20:17"
   }
  ]
 }
