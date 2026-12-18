@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Futuro do Trabalho: IA e funções analíticas devem guiar criação de empregos",
-   "nicho": "IA",
-   "manchete": "FUTURO DO TRABALHO: IA E FUNÇÕES ANALÍTICAS DEVEM GUIAR A CRIAÇÃO DE EMPREGOS NOS PRÓXIMOS ANOS",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-03 16:18"
-  },
-  {
    "titulo": "Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais nesta sexta-feira",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO LULA APRESENTA NESTA SEXTA A SEGUNDA ETAPA DE MEDIDAS FISCAIS, ACERTADA EM REUNIÃO COM OS PRESIDENTES DO SENADO E DA CÂMARA",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO DOS EUA APROVA BLOQUEIO DE 15 ANOS A CARROS CHINESES, E PROJETO VAI PARA TRUMP",
    "fonte": "Motor1",
    "quando": "2026-12-18 20:32"
+  },
+  {
+   "titulo": "Tratores chineses podem abocanhar quase 20% do mercado brasileiro, aponta Cogo Inteligência",
+   "nicho": "MERCADO",
+   "manchete": "TRATORES CHINESES PODEM ABOCANHAR QUASE 20% DO MERCADO BRASILEIRO EM MEIO À RETRAÇÃO DAS VENDAS DAS MONTADORAS TRADICIONAIS",
+   "fonte": "Money Times",
+   "quando": "2026-12-18 20:47"
   }
  ]
 }
