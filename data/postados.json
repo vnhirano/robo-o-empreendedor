@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Varejo tem vendas 17% maiores em novembro, diz Itaú",
-   "nicho": "NEGÓCIOS",
-   "manchete": "VENDAS DO VAREJO SOBEM 17% EM NOVEMBRO, SEGUNDO O ITAÚ, E O FIM DE ANO COMEÇA AQUECIDO PARA O COMÉRCIO",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-01 20:17"
-  },
-  {
    "titulo": "Salesforce’s Benioff Is on a Buying Binge for AI",
    "nicho": "NEGÓCIOS",
    "manchete": "BENIOFF, CEO DA SALESFORCE, ESTÁ EM UMA ONDA DE COMPRAS PARA REFORÇAR A APOSTA EM INTELIGÊNCIA ARTIFICIAL",
@@ -3499,6 +3492,13 @@
    "manchete": "FUX REVERTE DECISÃO DO TSE E RESTABELECE A DIPLOMAÇÃO DE DELTAN DALLAGNOL COMO SENADOR PELO PARANÁ",
    "fonte": "VEJA",
    "quando": "2026-12-18 00:17"
+  },
+  {
+   "titulo": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "nicho": "CRIPTO",
+   "manchete": "BLOCK, DONA DO CASH APP, ACEITA PAGAR MULTA DE US$ 964 MILHÕES POR FALHAS CONTRA LAVAGEM DE DINHEIRO ENVOLVENDO BITCOIN",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-18 00:47"
   }
  ]
 }
