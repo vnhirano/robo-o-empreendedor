@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Picapes mais vendidas de novembro: segmento retrai durante o mês",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "PICAPES RETRAEM EM NOVEMBRO E SEGMENTO FECHA O PENÚLTIMO MÊS DO ANO COM VENDAS NEGATIVAS NO BRASIL",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-03 12:17"
-  },
-  {
    "titulo": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
    "nicho": "PLANTÃO",
    "manchete": "IRÃ DIZ QUE MAIS NAVIOS-TANQUE ATINGIRAM MINAS MARÍTIMAS NO ESTREITO DE ORMUZ, MESMO COM PROTEÇÃO MILITAR DOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "GM COMPRA FÁBRICA NO CEARÁ E VAI INVESTIR MAIS R$ 1,4 BILHÃO NO BRASIL",
    "fonte": "Motor1",
    "quando": "2026-12-18 18:47"
+  },
+  {
+   "titulo": "ANÁLISE:divida",
+   "nicho": "ANÁLISE",
+   "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL CHEGA A 83,3% DO PIB EM OUT/2026, CONTRA 71,7% ANTES DO GOVERNO LULA 3 (DEZ/2022), ALTA DE 11,6 PONTOS",
+   "fonte": "Banco Central",
+   "quando": "2026-12-18 19:18"
   }
  ]
 }
