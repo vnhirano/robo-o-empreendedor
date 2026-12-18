@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Justiça manda administradores da Brasil Bitcoin fazer prova de reservas e parar concorrência com Brasil 8",
-   "nicho": "CRIPTO",
-   "manchete": "JUSTIÇA MANDA ADMINISTRADORES DA BRASIL BITCOIN FAZER PROVA DE RESERVAS E PARAR CONCORRÊNCIA COM BRASIL 8",
-   "fonte": "Livecoins",
-   "quando": "2026-12-02 02:18"
-  },
-  {
    "titulo": "Mariana Sanches: Brasil planeja barrar terras raras e quebrar patentes contra taxa dos EUA",
    "nicho": "PLANTÃO",
    "manchete": "BRASIL PLANEJA BARRAR TERRAS RARAS E QUEBRAR PATENTES EM RESPOSTA À NOVA TAXA DOS EUA, E WASHINGTON QUER TAXAR JATO DA EMBRAER QUE É MAIS DE 40% AMERICANO",
@@ -3499,6 +3492,13 @@
    "manchete": "GOL CONTRATA GARANTIA BANCÁRIA PARA FINANCIAMENTO DE ATÉ R$ 2,7 BI COM O BNDES, BANCO DE FOMENTO ESTATAL",
    "fonte": "Money Times",
    "quando": "2026-12-18 10:18"
+  },
+  {
+   "titulo": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "nicho": "MERCADO",
+   "manchete": "NIKE REGISTRA NOVA QUEDA DE RECEITA E A PACIÊNCIA DE WALL STREET É TESTADA POR UMA VIRADA QUE ESTÁ LEVANDO ANOS PARA APARECER",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-18 10:47"
   }
  ]
 }
