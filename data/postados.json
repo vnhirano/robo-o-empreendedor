@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dots do ChatGPT chegam para mais usuários no Brasil",
-   "nicho": "IA",
-   "manchete": "OPENAI LIBERA OS DOTS, AGENTES DE IA QUE EXECUTAM TAREFAS DE FORMA AUTÔNOMA, PARA ASSINANTES DO CHATGPT PLUS NO BRASIL",
-   "fonte": "Canaltech",
-   "quando": "2026-12-02 19:18"
-  },
-  {
    "titulo": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "nicho": "IA",
    "manchete": "HACKER AUTÔNOMO COM IA TENTA ROUBAR TOKENS DA PERPLEXITY EM CIBERATAQUE",
@@ -3499,6 +3492,13 @@
    "manchete": "IFI PROJETA DÍVIDA PÚBLICA SUBINDO 26,9 PONTOS DO PIB EM 11 ANOS E CHEGANDO A 109,7% DO PIB EM 2037",
    "fonte": "Poder360",
    "quando": "2026-12-18 14:32"
+  },
+  {
+   "titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
+   "nicho": "PLANTÃO",
+   "manchete": "ARRECADAÇÃO FEDERAL BATE RECORDE EM NOVEMBRO, COM R$ 253,9 BI, E JÁ SUPERA TODO O ANO DE 2025",
+   "fonte": "UOL Economia",
+   "quando": "2026-12-18 14:47"
   }
  ]
 }
