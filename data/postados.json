@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Casas Bahia (BHIA3) adia divulgação do balanço do 3T26 em meio à recuperação judicial",
-   "nicho": "MERCADO",
-   "manchete": "CASAS BAHIA ADIA DIVULGAÇÃO DO BALANÇO DO 3T26 ENQUANTO SEGUE EM RECUPERAÇÃO JUDICIAL E DEIXA INVESTIDORES SEM NÚMEROS ATUALIZADOS",
-   "fonte": "Money Times",
-   "quando": "2026-12-05 02:18"
-  },
-  {
    "titulo": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "nicho": "CRIPTO",
    "manchete": "TRUMP MEDIA TRANSFERE US$ 25 MI PARA COBRIR CHAMADA DE MARGEM EM EMPRÉSTIMO LASTREADO EM BITCOIN, DEPOIS DE TOMAR US$ 450 MI EM DOIS EMPRÉSTIMOS",
@@ -3499,6 +3492,13 @@
    "manchete": "FIM DA 6X1 PÕE CONTA BILIONÁRIA NA MESA DO VAREJO ÀS VÉSPERAS DO NATAL, COM TRANSIÇÃO PARA A ESCALA 5X2 A PARTIR DE QUARTA, 16",
    "fonte": "Money Times",
    "quando": "2026-12-19 15:48"
+  },
+  {
+   "titulo": "Deltan é vítima de infame perseguição, diz Everardo Maciel",
+   "nicho": "POLÍTICA",
+   "manchete": "EX-SECRETÁRIO DA RECEITA, EVERARDO MACIEL, DIZ QUE ARGUMENTOS PARA IMPEDIR A DIPLOMAÇÃO DE DELTAN SÃO \"PÍFIOS\"",
+   "fonte": "Poder360",
+   "quando": "2026-12-19 16:17"
   }
  ]
 }
