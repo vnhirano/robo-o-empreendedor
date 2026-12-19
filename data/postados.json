@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Com gatilho para isenções, teto em precatórios e sem Previdência, novo pacote fiscal mira R$ 80 bilhões",
-   "nicho": "POLÍTICA",
-   "manchete": "PACOTE FISCAL DO GOVERNO MIRA R$ 80 BI, COM GATILHO PARA ISENÇÕES E TETO EM PRECATÓRIOS, E DEIXA A PREVIDÊNCIA DE FORA",
-   "fonte": "NeoFeed",
-   "quando": "2026-12-04 23:17"
-  },
-  {
    "titulo": "Bitcoin desaba para US$ 42 mil e perde mais de 18% em 24h; entenda",
    "nicho": "CRIPTO",
    "manchete": "BITCOIN DESABA MAIS DE 18% EM 24 HORAS E CHEGA A US$ 42 MIL, MENOR NÍVEL DESDE 2024, EM MEIO A LIQUIDAÇÕES DE TRADERS ALAVANCADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "IFI PREVÊ MELHORA DE R$ 21,6 BI NO RESULTADO PRIMÁRIO EM 2027, MAS MINISTRO DO PLANEJAMENTO VÊ CHANCE DE SUPERÁVIT DE R$ 80 BI",
    "fonte": "Money Times",
    "quando": "2026-12-19 14:18"
+  },
+  {
+   "titulo": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
+   "nicho": "POLÍTICA",
+   "manchete": "STF CONDENA TAGLIAFERRO, EX-ASSESSOR DE MORAES, A 11 ANOS DE PRISÃO",
+   "fonte": "Poder360",
+   "quando": "2026-12-19 14:47"
   }
  ]
 }
