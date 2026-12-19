@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "FGC afasta presidente após reportagem sobre diálogos com Vorcaro",
-   "nicho": "PLANTÃO",
-   "manchete": "PRESIDENTE DO FGC É AFASTADO DO CARGO APÓS REPORTAGEM SOBRE SUAS CONVERSAS COM DANIEL VORCARO, DO MASTER",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-04 13:18"
-  },
-  {
    "titulo": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
    "nicho": "PLANTÃO",
    "manchete": "EUA PERDEM 6 MIL EMPREGOS EM NOVEMBRO, CONTRARIANDO EXPECTATIVAS, E DESEMPREGO FICA EM 4%",
@@ -3499,6 +3492,13 @@
    "manchete": "ANTHROPIC ENTRA EM ZONA RARA COM VALOR DE MERCADO ACIMA DE US$ 2 TRILHÕES APÓS DISPARADA DAS AÇÕES",
    "fonte": "MarketWatch",
    "quando": "2026-12-19 02:17"
+  },
+  {
+   "titulo": "Bradesco (BBDC4): Trabuco já tem um sucessor; veja quem assume",
+   "nicho": "MERCADO",
+   "manchete": "BRADESCO ELEGE ALEXANDRE GLÜHER PARA PRESIDIR O CONSELHO NO LUGAR DE TRABUCO, QUE VAI COMANDAR O MINISTÉRIO DA FAZENDA A PARTIR DE 2027",
+   "fonte": "Money Times",
+   "quando": "2026-12-19 02:47"
   }
  ]
 }
