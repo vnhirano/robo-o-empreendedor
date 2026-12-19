@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off: Live updates",
-   "nicho": "PLANTÃO",
-   "manchete": "DOW JONES CAI QUASE 400 PONTOS E NASDAQ PERDE 2% EM VENDA DE TECNOLOGIAS PUXADA PELA NVIDIA",
-   "fonte": "CNBC",
-   "quando": "2026-12-04 21:18"
-  },
-  {
    "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
    "nicho": "IA",
    "manchete": "TSMC VAI SOMAR MAIS US$ 100 BI À SUA NOVA FÁBRICA DE CHIPS NO ARIZONA, EM MEIO À FORTE DEMANDA POR SEMICONDUTORES PARA IA",
@@ -3499,6 +3492,13 @@
    "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ANTES 4,46% EM NOV/2025 E 12,13% NO PICO DE ABR/2022",
    "fonte": "Banco Central",
    "quando": "2026-12-19 13:17"
+  },
+  {
+   "titulo": "Jair Renan é diplomado e mostra foto de Flávio com faixa presidencial",
+   "nicho": "POLÍTICA",
+   "manchete": "JAIR RENAN É DIPLOMADO DEPUTADO FEDERAL POR SC E PUBLICA FOTO DE FLÁVIO COM FAIXA PRESIDENCIAL",
+   "fonte": "Poder360",
+   "quando": "2026-12-19 13:48"
   }
  ]
 }
