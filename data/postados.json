@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "CAÇA AMERICANO CAI NO ESTREITO DE ORMUZ, PILOTO É RESGATADO, E O RISCO NA ROTA DO PETRÓLEO VOLTA AO RADAR",
-   "fonte": "BBC",
-   "quando": "2026-12-05 11:18"
-  },
-  {
    "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
    "nicho": "MERCADO",
    "manchete": "IBOVESPA CAI 3,56% NA PRIMEIRA SEMANA DE DEZEMBRO E SÓ SEIS AÇÕES FECHAM COM SALDO POSITIVO",
@@ -3499,6 +3492,13 @@
    "manchete": "MORAES ASSINA REDUÇÃO DE PENA DE MAIS 40 CONDENADOS COM A LEI DA DOSIMETRIA, E SOBE PARA 107 O NÚMERO DE BENEFICIADOS",
    "fonte": "g1",
    "quando": "2026-12-19 16:47"
+  },
+  {
+   "titulo": "TRE-PR diz só ter sido notificado sobre Dallagnol após início da diplomação",
+   "nicho": "MERCADO",
+   "manchete": "TRE-PR DIZ QUE SÓ FOI NOTIFICADO SOBRE DALLAGNOL APÓS O INÍCIO DA DIPLOMAÇÃO E EXPLICA A FLÁVIO DINO POR QUE DIPLOMOU O SENADOR ELEITO",
+   "fonte": "Money Times",
+   "quando": "2026-12-19 17:18"
   }
  ]
 }
