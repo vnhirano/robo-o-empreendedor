@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dólar vai a R$ 5,68 com dúvidas sobre ajuste fiscal; Bolsa recua 1,1%",
-   "nicho": "PLANTÃO",
-   "manchete": "DÓLAR DISPARA 1,77% E FECHA A R$ 5,68 EM DIA DE TENSÃO FISCAL, ENQUANTO A BOLSA RECUA 1,1%",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-04 00:17"
-  },
-  {
    "titulo": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "nicho": "IA",
    "manchete": "CEO DA NVIDIA, JENSEN HUANG, É CRITICADO POR SENADORES DE AMBOS OS PARTIDOS SOBRE CONTRABANDO DE CHIPS PARA A CHINA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA PROMETE PRÓTESE DENTÁRIA A CATADORA E ELA RESPONDE: \"EM 2005, O SENHOR FALOU A MESMA COISA\"",
    "fonte": "Poder360",
    "quando": "2026-12-18 23:48"
+  },
+  {
+   "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+   "nicho": "ECONOMIA",
+   "manchete": "DEMORA NA REGULAMENTAÇÃO DO REDATA AMEAÇA US$ 15 BI EM DATA CENTERS, E BRASIL JÁ PERDEU US$ 5 BI EM SEIS MESES",
+   "fonte": "g1",
+   "quando": "2026-12-19 00:18"
   }
  ]
 }
