@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "'Manda tirar a grana': as mensagens do dono do BMP, banco liquidado pelo BC",
-   "nicho": "PLANTÃO",
-   "manchete": "BC LIQUIDA O BMP APÓS INVESTIGAÇÕES QUE APONTAM CONTAS ESCONDIDAS DA JUSTIÇA; PF INDICIA SETE DA CÚPULA POR GESTÃO FRAUDULENTA E LAVAGEM DE DINHEIRO",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-05 13:17"
-  },
-  {
    "titulo": "BYD fica a apenas 130 carros de superar VW no varejo em novembro",
    "nicho": "AUTOMOTIVO",
    "manchete": "BYD FICA A APENAS 130 CARROS DE SUPERAR A VW NO VAREJO EM NOVEMBRO, COM DOLPHIN MINI LIDERANDO PELO 8º MÊS SEGUIDO",
@@ -3499,6 +3492,13 @@
    "manchete": "ROMÊNIA ACUSA RÚSSIA DE ATACAR TRÊS NAVIOS CARGUEIROS EM ÁGUAS DA OTAN",
    "fonte": "BBC",
    "quando": "2026-12-19 17:48"
+  },
+  {
+   "titulo": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
+   "nicho": "POLÍTICA",
+   "manchete": "CONGRESSO DA COLÔMBIA APROVA LEI FISCAL, MAS ELA É INSUFICIENTE PARA EQUILIBRAR AS CONTAS PÚBLICAS",
+   "fonte": "Valor Econômico",
+   "quando": "2026-12-19 18:18"
   }
  ]
 }
