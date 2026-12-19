@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Vendas de carros 0km em novembro: BYD e GWM dobram vendas e VW cola na Fiat; veja o ranking",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "MERCADO BRASILEIRO DE CARROS 0KM CRESCE QUASE 16% EM NOVEMBRO, COM BYD E GWM DOBRANDO VENDAS E VW DISPUTANDO COM A FIAT",
-   "fonte": "Motor1",
-   "quando": "2026-12-04 18:18"
-  },
-  {
    "titulo": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
    "nicho": "AUTOMOTIVO",
    "manchete": "ELON MUSK ADMITE FALHA DE HARDWARE EM CERCA DE 4 MILHÕES DE TESLAS: CHIP DO SISTEMA DE DIREÇÃO AUTÔNOMA TEM MEMÓRIA EFETIVA DE UM OITAVO DA VERSÃO AI4",
@@ -3499,6 +3492,13 @@
    "manchete": "FACHIN COBRA MINISTROS DO STF APÓS DECISÕES DIVERGENTES SOBRE MASTER, DELTAN E NOSSA SENHORA",
    "fonte": "InfoMoney",
    "quando": "2026-12-19 11:47"
+  },
+  {
+   "titulo": "Tem, mas acabou? Honda ZR-V não vende e pode estar se despedindo do Brasil",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "HONDA ZR-V EMPLACA APENAS UMA UNIDADE EM CINCO MESES E PODE ESTAR SE DESPEDINDO DO BRASIL",
+   "fonte": "Motor1",
+   "quando": "2026-12-19 12:17"
   }
  ]
 }
