@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Justiça mantém bloqueio de bens de ex-presidente e ex-diretores do BRB",
-   "nicho": "MERCADO",
-   "manchete": "JUSTIÇA MANTÉM BLOQUEIO PARCIAL DE BENS DO EX-PRESIDENTE DO BRB E DE DOIS EX-DIRETORES, E DÁ PRAZO DE 15 DIAS",
-   "fonte": "Money Times",
-   "quando": "2026-12-05 18:17"
-  },
-  {
    "titulo": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
    "nicho": "GEOPOLÍTICA",
    "manchete": "PEDRAS SÃO ATIRADAS CONTRA COMBOIO DE MACHADO, LÍDER DA OPOSIÇÃO VENEZUELANA, NA PRIMEIRA AMEAÇA REGISTRADA DESDE SEU RETORNO EM OUTUBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "PRESIDENTE DE CUBA DIZ QUE VAI TRANSFORMAR O PAÍS EM 'INFERNO NA TERRA' PARA EVENTUAIS INVASORES",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-19 20:48"
+  },
+  {
+   "titulo": "Após queda, Custo Brasil volta a subir na gestão Lula e chega a R$ 3,5 trilhões",
+   "nicho": "ECONOMIA",
+   "manchete": "CUSTO BRASIL VOLTA A SUBIR NA GESTÃO LULA E CHEGA A R$ 3,5 TRILHÕES, DEPOIS DE QUEDA",
+   "fonte": "Gazeta do Povo",
+   "quando": "2026-12-19 21:17"
   }
  ]
 }
