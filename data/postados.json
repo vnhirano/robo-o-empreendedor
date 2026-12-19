@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo publica lista de 27 minerais críticos e estratégicos",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO PUBLICA LISTA DE 27 MINERAIS CRÍTICOS E ESTRATÉGICOS, COM JUSTIFICATIVAS PARA CADA INCLUSÃO E ANÁLISE DAS VULNERABILIDADES DO BRASIL",
-   "fonte": "Poder360",
-   "quando": "2026-12-04 11:17"
-  },
-  {
    "titulo": "iPhone 18 atrasa por causa de novo CEO e componente mais caro, diz vazamento",
    "nicho": "IA",
    "manchete": "IPHONE 18 PODE ATRASAR DE NOVO POR CAUSA DE MEMÓRIAS MAIS CARAS E DECISÕES DO NOVO CEO DA APPLE, JOHN TERNUS, SEGUNDO VAZAMENTO",
@@ -3499,6 +3492,13 @@
    "manchete": "CASAS BAHIA (BHIA3) TROCA DIRETOR FINANCEIRO E MUDA CONSELHO DE ADMINISTRAÇÃO EM MEIO À RECUPERAÇÃO JUDICIAL",
    "fonte": "Money Times",
    "quando": "2026-12-19 01:32"
+  },
+  {
+   "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+   "nicho": "ECONOMIA",
+   "manchete": "DÍVIDA PÚBLICA DO MÉXICO SOBE PARA 57,4% DO PIB EM OUTUBRO, NO MAIOR NÍVEL EM 35 ANOS, E É COMPARADA À DO BRASIL",
+   "fonte": "g1",
+   "quando": "2026-12-19 01:47"
   }
  ]
 }
