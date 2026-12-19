@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Em dois anos, emissões de títulos por empresas de inteligência artificial (IA) cresceram mais de 620%, diz BIS",
-   "nicho": "MERCADO",
-   "manchete": "EMPRESAS DE IA AUMENTAM EMISSÕES DE TÍTULOS EM MOEDA ESTRANGEIRA EM MAIS DE 620% EM DOIS ANOS, DIZ BIS",
-   "fonte": "Money Times",
-   "quando": "2026-12-04 16:19"
-  },
-  {
    "titulo": "Reajustes do salário mínimo devem perder força com esfriamento da economia",
    "nicho": "ECONOMIA",
    "manchete": "REAJUSTES DO SALÁRIO MÍNIMO DEVEM PERDER FORÇA COM O ESFRIAMENTO DA ECONOMIA",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR PODE IR DE R$ 5,50 A R$ 6 EM 2027, COM FISCAL E JUROS DOS EUA COMO PRINCIPAIS FATORES DO CÂMBIO",
    "fonte": "InfoMoney",
    "quando": "2026-12-19 10:47"
+  },
+  {
+   "titulo": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses",
+   "nicho": "POLÍTICA",
+   "manchete": "MORAES REDUZ EM 4 ANOS E 6 MESES A PENA DE DÉBORA DO BATOM, QUE CAI PARA 9 ANOS E 6 MESES",
+   "fonte": "Poder360",
+   "quando": "2026-12-19 11:17"
   }
  ]
 }
