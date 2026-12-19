@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "nicho": "IA",
-   "manchete": "CEO DA NVIDIA, JENSEN HUANG, É CRITICADO POR SENADORES DE AMBOS OS PARTIDOS SOBRE CONTRABANDO DE CHIPS PARA A CHINA",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-04 01:29"
-  },
-  {
    "titulo": "Anvisa deu autorizações a farmácia de canetas emagrecedoras antes de local ficar pronto; empresa é de sócio do irmão de diretor da agência",
    "nicho": "POLÍTICA",
    "manchete": "ANVISA CONCEDEU AUTORIZAÇÕES A FARMÁCIA DE CANETAS EMAGRECEDORAS ANTES DE O LOCAL FICAR PRONTO; EMPRESA É DE SÓCIO DO IRMÃO DE DIRETOR DA AGÊNCIA",
@@ -3499,6 +3492,13 @@
    "manchete": "DEMORA NA REGULAMENTAÇÃO DO REDATA AMEAÇA US$ 15 BI EM DATA CENTERS, E BRASIL JÁ PERDEU US$ 5 BI EM SEIS MESES",
    "fonte": "g1",
    "quando": "2026-12-19 00:18"
+  },
+  {
+   "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA DIZ QUE O VALOR DAS EMENDAS PARLAMENTARES NO ORÇAMENTO DE 2027 É \"QUASE UM ASSALTO\"",
+   "fonte": "g1",
+   "quando": "2026-12-19 00:48"
   }
  ]
 }
