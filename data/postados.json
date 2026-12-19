@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Reajustes do salário mínimo devem perder força com esfriamento da economia",
-   "nicho": "ECONOMIA",
-   "manchete": "REAJUSTES DO SALÁRIO MÍNIMO DEVEM PERDER FORÇA COM O ESFRIAMENTO DA ECONOMIA",
-   "fonte": "VEJA",
-   "quando": "2026-12-04 17:17"
-  },
-  {
    "titulo": "Vendas de carros 0km em novembro: BYD e GWM dobram vendas e VW cola na Fiat; veja o ranking",
    "nicho": "AUTOMOTIVO",
    "manchete": "MERCADO BRASILEIRO DE CARROS 0KM CRESCE QUASE 16% EM NOVEMBRO, COM BYD E GWM DOBRANDO VENDAS E VW DISPUTANDO COM A FIAT",
@@ -3499,6 +3492,13 @@
    "manchete": "MORAES REDUZ EM 4 ANOS E 6 MESES A PENA DE DÉBORA DO BATOM, QUE CAI PARA 9 ANOS E 6 MESES",
    "fonte": "Poder360",
    "quando": "2026-12-19 11:17"
+  },
+  {
+   "titulo": "Master, Deltan e Nossa Senhora: decisões divergentes levam Fachin a cobrar ministros",
+   "nicho": "EM ALTA",
+   "manchete": "FACHIN COBRA MINISTROS DO STF APÓS DECISÕES DIVERGENTES SOBRE MASTER, DELTAN E NOSSA SENHORA",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-19 11:47"
   }
  ]
 }
