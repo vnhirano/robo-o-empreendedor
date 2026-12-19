@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin desaba para US$ 42 mil e perde mais de 18% em 24h; entenda",
-   "nicho": "CRIPTO",
-   "manchete": "BITCOIN DESABA MAIS DE 18% EM 24 HORAS E CHEGA A US$ 42 MIL, MENOR NÍVEL DESDE 2024, EM MEIO A LIQUIDAÇÕES DE TRADERS ALAVANCADOS",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-05 00:17"
-  },
-  {
    "titulo": "Trabuco é aconselhado a acelerar formação de equipe na Fazenda e recebe indicações; veja nomes",
    "nicho": "PLANTÃO",
    "manchete": "TRABUCO É ACONSELHADO A ACELERAR FORMAÇÃO DE EQUIPE NA FAZENDA E RECEBE INDICAÇÕES DE NOMES",
@@ -3499,6 +3492,13 @@
    "manchete": "STF CONDENA TAGLIAFERRO, EX-ASSESSOR DE MORAES, A 11 ANOS DE PRISÃO",
    "fonte": "Poder360",
    "quando": "2026-12-19 14:47"
+  },
+  {
+   "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+   "nicho": "ECONOMIA",
+   "manchete": "GASTOS DE TURISTAS ESTRANGEIROS NO BRASIL BATEM RECORDE DO PERÍODO E CHEGAM A US$ 10,1 BILHÕES ENTRE JANEIRO E NOVEMBRO",
+   "fonte": "G1",
+   "quando": "2026-12-19 15:18"
   }
  ]
 }
