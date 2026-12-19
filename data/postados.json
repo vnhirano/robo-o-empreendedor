@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Amid US-China business risk clash, companies on ground point to a calmer reality",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "EM MEIO AO CONFRONTO DE RISCOS DE NEGÓCIOS ENTRE EUA E CHINA, EMPRESAS QUE ATUAM NO PAÍS APONTAM UMA REALIDADE MAIS CALMA",
-   "fonte": "South China Morning Post",
-   "quando": "2026-12-04 15:18"
-  },
-  {
    "titulo": "Em dois anos, emissões de títulos por empresas de inteligência artificial (IA) cresceram mais de 620%, diz BIS",
    "nicho": "MERCADO",
    "manchete": "EMPRESAS DE IA AUMENTAM EMISSÕES DE TÍTULOS EM MOEDA ESTRANGEIRA EM MAIS DE 620% EM DOIS ANOS, DIZ BIS",
@@ -3499,6 +3492,13 @@
    "manchete": "MOODY'S DIZ QUE BRASIL PRECISA DE AJUSTE FISCAL DE 4% DO PIB PARA AS CONTAS PÚBLICAS",
    "fonte": "UOL Economia",
    "quando": "2026-12-19 10:17"
+  },
+  {
+   "titulo": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
+   "nicho": "POLÍTICA",
+   "manchete": "DÓLAR PODE IR DE R$ 5,50 A R$ 6 EM 2027, COM FISCAL E JUROS DOS EUA COMO PRINCIPAIS FATORES DO CÂMBIO",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-19 10:47"
   }
  ]
 }
