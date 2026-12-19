@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Choques de preços em série devem levar inflação a pico em quatro anos",
-   "nicho": "MERCADO",
-   "manchete": "CHOQUES DE PREÇOS EM SÉRIE DEVEM LEVAR A INFLAÇÃO A PICO EM QUATRO ANOS, COM ALIMENTOS E ENERGIA SOFRENDO OS EFEITOS MAIS INTENSOS",
-   "fonte": "Money Times",
-   "quando": "2026-12-05 17:10"
-  },
-  {
    "titulo": "Entidades judaicas criticam show de Roger Waters na posse de Lula",
    "nicho": "POLÍTICA",
    "manchete": "ENTIDADES JUDAICAS CRITICAM SHOW DE ROGER WATERS NA POSSE DE LULA, MARCADO PARA 5 DE JANEIRO DE 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO ACEITA PEDIDO DE CONFEDERAÇÕES E PROPÕE AO STF ADIAR PARA MARÇO DE 2027 NOVO TRIBUTO FEDERAL SOBRE CONSUMO E IMPOSTO DO PECADO",
    "fonte": "g1",
    "quando": "2026-12-19 19:17"
+  },
+  {
+   "titulo": "Receita Federal recupera R$ 30 bilhões em negociações tributárias",
+   "nicho": "POLÍTICA",
+   "manchete": "RECEITA FEDERAL DIZ TER RECUPERADO R$ 30 BILHÕES EM NEGOCIAÇÕES TRIBUTÁRIAS, COM ACORDOS COM AMERICANAS E RAÍZEN",
+   "fonte": "Poder360",
+   "quando": "2026-12-19 19:47"
   }
  ]
 }
