@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
-   "nicho": "POLÍTICA",
-   "manchete": "PREFEITURA DE SP AFASTA FISCAIS DE CONTRATOS DA DECORAÇÃO DE NATAL E OS SUBSTITUI POR AUDITORES DA PRÓPRIA CGM",
-   "fonte": "Poder360",
-   "quando": "2026-12-05 19:47"
-  },
-  {
    "titulo": "Trump renames California forest after film star John Wayne",
    "nicho": "GEOPOLÍTICA",
    "manchete": "TRUMP RENOMEIA FLORESTA NACIONAL DA CALIFÓRNIA EM HOMENAGEM A JOHN WAYNE, DEPOIS QUE O NOME DO ATOR FOI RETIRADO DE UM AEROPORTO PRÓXIMO",
@@ -3499,6 +3492,13 @@
    "manchete": "JUSTIÇA MANDA GOVERNO LULA DETALHAR SHOW DE ROGER WATERS NA POSSE E DÁ ATÉ 28 DE DEZEMBRO PARA EXPLICAR A APRESENTAÇÃO",
    "fonte": "Poder360",
    "quando": "2026-12-19 22:17"
+  },
+  {
+   "titulo": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA PUBLICA MP QUE AUTORIZA CRÉDITO DE R$ 3 BILHÕES AO BRB, BANCO ENVOLVIDO NO ROMBO DO MASTER",
+   "fonte": "Poder360",
+   "quando": "2026-12-19 22:47"
   }
  ]
 }
