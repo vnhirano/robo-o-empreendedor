@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-   "nicho": "PLANTÃO",
-   "manchete": "FUTUROS DO NASDAQ CAEM 2,5% APÓS RELATO DE QUE OPENAI TEM DIFICULDADE PARA BATER METAS DE RECEITA",
-   "fonte": "CNBC",
-   "quando": "2026-12-04 10:18"
-  },
-  {
    "titulo": "Governo publica lista de 27 minerais críticos e estratégicos",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO PUBLICA LISTA DE 27 MINERAIS CRÍTICOS E ESTRATÉGICOS, COM JUSTIFICATIVAS PARA CADA INCLUSÃO E ANÁLISE DAS VULNERABILIDADES DO BRASIL",
@@ -3499,6 +3492,13 @@
    "manchete": "PREÇO DO TOMATE DISPARA 651,5% EM 12 MESES E SOBE 46,8% SÓ EM NOVEMBRO NAS CEASAS",
    "fonte": "CNN Brasil",
    "quando": "2026-12-19 01:17"
+  },
+  {
+   "titulo": "Casas Bahia (BHIA3) troca diretor financeiro e anuncia mudanças no conselho de administração",
+   "nicho": "MERCADO",
+   "manchete": "CASAS BAHIA (BHIA3) TROCA DIRETOR FINANCEIRO E MUDA CONSELHO DE ADMINISTRAÇÃO EM MEIO À RECUPERAÇÃO JUDICIAL",
+   "fonte": "Money Times",
+   "quando": "2026-12-19 01:32"
   }
  ]
 }
