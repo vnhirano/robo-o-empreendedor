@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Anvisa deu autorizações a farmácia de canetas emagrecedoras antes de local ficar pronto; empresa é de sócio do irmão de diretor da agência",
-   "nicho": "POLÍTICA",
-   "manchete": "ANVISA CONCEDEU AUTORIZAÇÕES A FARMÁCIA DE CANETAS EMAGRECEDORAS ANTES DE O LOCAL FICAR PRONTO; EMPRESA É DE SÓCIO DO IRMÃO DE DIRETOR DA AGÊNCIA",
-   "fonte": "g1",
-   "quando": "2026-12-04 02:18"
-  },
-  {
    "titulo": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
    "nicho": "PLANTÃO",
    "manchete": "FUTUROS DO NASDAQ CAEM 2,5% APÓS RELATO DE QUE OPENAI TEM DIFICULDADE PARA BATER METAS DE RECEITA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA DIZ QUE O VALOR DAS EMENDAS PARLAMENTARES NO ORÇAMENTO DE 2027 É \"QUASE UM ASSALTO\"",
    "fonte": "g1",
    "quando": "2026-12-19 00:48"
+  },
+  {
+   "titulo": "Preço do tomate registra alta de 651,5% em doze meses",
+   "nicho": "PLANTÃO",
+   "manchete": "PREÇO DO TOMATE DISPARA 651,5% EM 12 MESES E SOBE 46,8% SÓ EM NOVEMBRO NAS CEASAS",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-19 01:17"
   }
  ]
 }
