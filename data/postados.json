@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump renames California forest after film star John Wayne",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "TRUMP RENOMEIA FLORESTA NACIONAL DA CALIFÓRNIA EM HOMENAGEM A JOHN WAYNE, DEPOIS QUE O NOME DO ATOR FOI RETIRADO DE UM AEROPORTO PRÓXIMO",
-   "fonte": "BBC",
-   "quando": "2026-12-05 20:17"
-  },
-  {
    "titulo": "Irã afirma que cinco petroleiros se incendiaram no Estreito de Ormuz",
    "nicho": "GEOPOLÍTICA",
    "manchete": "IRÃ AFIRMA QUE CINCO PETROLEIROS SE INCENDIARAM NO ESTREITO DE ORMUZ, EM MEIO À TENSÃO NA ROTA DO PETRÓLEO",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA PUBLICA MP QUE AUTORIZA CRÉDITO DE R$ 3 BILHÕES AO BRB, BANCO ENVOLVIDO NO ROMBO DO MASTER",
    "fonte": "Poder360",
    "quando": "2026-12-19 22:47"
+  },
+  {
+   "titulo": "Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade",
+   "nicho": "CRIPTO",
+   "manchete": "JUSTIÇA DÁ 30 DIAS PARA ESPOSA VENEZUELANA DO FARAÓ DOS BITCOINS ENTREGAR SENHAS DE CRIPTOMOEDAS EM TROCA DA LIBERDADE",
+   "fonte": "Livecoins",
+   "quando": "2026-12-19 23:18"
   }
  ]
 }
