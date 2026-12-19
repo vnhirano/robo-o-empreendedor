@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Robotaxi da Tesla completa 16 milhões de quilômetros em viagens autônomas",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "TESLA ROBOTAXI COMPLETA 16 MILHÕES DE QUILÔMETROS EM VIAGENS AUTÔNOMAS EM POUCO MAIS DE UM ANO; WAYMO LEVOU UMA DÉCADA PARA CHEGAR A 10 MILHÕES",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-05 15:17"
-  },
-  {
    "titulo": "Favorita na Secom, Gleisi pode dar novo perfil à comunicação de Lula",
    "nicho": "POLÍTICA",
    "manchete": "GLEISI PODE ASSUMIR A SECOM E DAR NOVO PERFIL À COMUNICAÇÃO DE LULA, COM APOIO DE SIDÔNIO E POSSE PREVISTA PARA FEVEREIRO",
@@ -3499,6 +3492,13 @@
    "manchete": "STF HOMOLOGA ACORDO ENTRE UNIÃO E DF PARA SOCORRER O BRB, EM CRISE APÓS AS OPERAÇÕES FRAUDULENTAS COM O MASTER, E JOSIAS DE SOUZA DIZ QUE O CONTRIBUINTE VAI PAGAR A CONTA",
    "fonte": "UOL Notícias",
    "quando": "2026-12-19 18:47"
+  },
+  {
+   "titulo": "ANÁLISE:alimentos",
+   "nicho": "ANÁLISE",
+   "manchete": "ALIMENTOS E BEBIDAS SOBEM 7,5% EM 12 MESES ATÉ NOV/2026, ANTES 3,9% EM NOV/2025",
+   "fonte": "Banco Central",
+   "quando": "2026-12-19 19:02"
   }
  ]
 }
