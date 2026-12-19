@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-   "nicho": "CRIPTO",
-   "manchete": "TRUMP MEDIA TRANSFERE US$ 25 MI PARA COBRIR CHAMADA DE MARGEM EM EMPRÉSTIMO LASTREADO EM BITCOIN, DEPOIS DE TOMAR US$ 450 MI EM DOIS EMPRÉSTIMOS",
-   "fonte": "Cointelegraph",
-   "quando": "2026-12-05 10:17"
-  },
-  {
    "titulo": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CAÇA AMERICANO CAI NO ESTREITO DE ORMUZ, PILOTO É RESGATADO, E O RISCO NA ROTA DO PETRÓLEO VOLTA AO RADAR",
@@ -3499,6 +3492,13 @@
    "manchete": "EX-SECRETÁRIO DA RECEITA, EVERARDO MACIEL, DIZ QUE ARGUMENTOS PARA IMPEDIR A DIPLOMAÇÃO DE DELTAN SÃO \"PÍFIOS\"",
    "fonte": "Poder360",
    "quando": "2026-12-19 16:17"
+  },
+  {
+   "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
+   "nicho": "POLÍTICA",
+   "manchete": "MORAES ASSINA REDUÇÃO DE PENA DE MAIS 40 CONDENADOS COM A LEI DA DOSIMETRIA, E SOBE PARA 107 O NÚMERO DE BENEFICIADOS",
+   "fonte": "g1",
+   "quando": "2026-12-19 16:47"
   }
  ]
 }
