@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Favorita na Secom, Gleisi pode dar novo perfil à comunicação de Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "GLEISI PODE ASSUMIR A SECOM E DAR NOVO PERFIL À COMUNICAÇÃO DE LULA, COM APOIO DE SIDÔNIO E POSSE PREVISTA PARA FEVEREIRO",
-   "fonte": "Poder360",
-   "quando": "2026-12-05 16:15"
-  },
-  {
    "titulo": "Choques de preços em série devem levar inflação a pico em quatro anos",
    "nicho": "MERCADO",
    "manchete": "CHOQUES DE PREÇOS EM SÉRIE DEVEM LEVAR A INFLAÇÃO A PICO EM QUATRO ANOS, COM ALIMENTOS E ENERGIA SOFRENDO OS EFEITOS MAIS INTENSOS",
@@ -3499,6 +3492,13 @@
    "manchete": "ALIMENTOS E BEBIDAS SOBEM 7,5% EM 12 MESES ATÉ NOV/2026, ANTES 3,9% EM NOV/2025",
    "fonte": "Banco Central",
    "quando": "2026-12-19 19:02"
+  },
+  {
+   "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO ACEITA PEDIDO DE CONFEDERAÇÕES E PROPÕE AO STF ADIAR PARA MARÇO DE 2027 NOVO TRIBUTO FEDERAL SOBRE CONSUMO E IMPOSTO DO PECADO",
+   "fonte": "g1",
+   "quando": "2026-12-19 19:17"
   }
  ]
 }
