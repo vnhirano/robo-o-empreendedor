@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "nicho": "IA",
-   "manchete": "TSMC VAI SOMAR MAIS US$ 100 BI À SUA NOVA FÁBRICA DE CHIPS NO ARIZONA, EM MEIO À FORTE DEMANDA POR SEMICONDUTORES PARA IA",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-04 22:17"
-  },
-  {
    "titulo": "Com gatilho para isenções, teto em precatórios e sem Previdência, novo pacote fiscal mira R$ 80 bilhões",
    "nicho": "POLÍTICA",
    "manchete": "PACOTE FISCAL DO GOVERNO MIRA R$ 80 BI, COM GATILHO PARA ISENÇÕES E TETO EM PRECATÓRIOS, E DEIXA A PREVIDÊNCIA DE FORA",
@@ -3499,6 +3492,13 @@
    "manchete": "JAIR RENAN É DIPLOMADO DEPUTADO FEDERAL POR SC E PUBLICA FOTO DE FLÁVIO COM FAIXA PRESIDENCIAL",
    "fonte": "Poder360",
    "quando": "2026-12-19 13:48"
+  },
+  {
+   "titulo": "Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027",
+   "nicho": "MERCADO",
+   "manchete": "IFI PREVÊ MELHORA DE R$ 21,6 BI NO RESULTADO PRIMÁRIO EM 2027, MAS MINISTRO DO PLANEJAMENTO VÊ CHANCE DE SUPERÁVIT DE R$ 80 BI",
+   "fonte": "Money Times",
+   "quando": "2026-12-19 14:18"
   }
  ]
 }
