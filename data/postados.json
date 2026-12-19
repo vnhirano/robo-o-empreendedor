@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Entidades judaicas criticam show de Roger Waters na posse de Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "ENTIDADES JUDAICAS CRITICAM SHOW DE ROGER WATERS NA POSSE DE LULA, MARCADO PARA 5 DE JANEIRO DE 2027",
-   "fonte": "Poder360",
-   "quando": "2026-12-05 17:18"
-  },
-  {
    "titulo": "Isnaldo Bulhões perde força na SRI e PT resiste entregar o posto",
    "nicho": "POLÍTICA",
    "manchete": "ISNALDO BULHÕES PERDE FORÇA NA SRI E PT RESISTE A ENTREGAR O POSTO, COM RESISTÊNCIA DE LULA E INDICAÇÃO FEITA SEM CONSULTA À BANCADA",
@@ -3499,6 +3492,13 @@
    "manchete": "RECEITA FEDERAL DIZ TER RECUPERADO R$ 30 BILHÕES EM NEGOCIAÇÕES TRIBUTÁRIAS, COM ACORDOS COM AMERICANAS E RAÍZEN",
    "fonte": "Poder360",
    "quando": "2026-12-19 19:47"
+  },
+  {
+   "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "IRÃ AMPLIA ATAQUES PARA ALÉM DO ESTREITO DE ORMUZ E AMEAÇA SUFOCAR FORNECIMENTO DE PETRÓLEO",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-19 20:17"
   }
  ]
 }
