@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "iPhone 18 atrasa por causa de novo CEO e componente mais caro, diz vazamento",
-   "nicho": "IA",
-   "manchete": "IPHONE 18 PODE ATRASAR DE NOVO POR CAUSA DE MEMÓRIAS MAIS CARAS E DECISÕES DO NOVO CEO DA APPLE, JOHN TERNUS, SEGUNDO VAZAMENTO",
-   "fonte": "Canaltech",
-   "quando": "2026-12-04 12:18"
-  },
-  {
    "titulo": "FGC afasta presidente após reportagem sobre diálogos com Vorcaro",
    "nicho": "PLANTÃO",
    "manchete": "PRESIDENTE DO FGC É AFASTADO DO CARGO APÓS REPORTAGEM SOBRE SUAS CONVERSAS COM DANIEL VORCARO, DO MASTER",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA PÚBLICA DO MÉXICO SOBE PARA 57,4% DO PIB EM OUTUBRO, NO MAIOR NÍVEL EM 35 ANOS, E É COMPARADA À DO BRASIL",
    "fonte": "g1",
    "quando": "2026-12-19 01:47"
+  },
+  {
+   "titulo": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "nicho": "MERCADO",
+   "manchete": "ANTHROPIC ENTRA EM ZONA RARA COM VALOR DE MERCADO ACIMA DE US$ 2 TRILHÕES APÓS DISPARADA DAS AÇÕES",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-19 02:17"
   }
  ]
 }
