@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "BYD fica a apenas 130 carros de superar VW no varejo em novembro",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "BYD FICA A APENAS 130 CARROS DE SUPERAR A VW NO VAREJO EM NOVEMBRO, COM DOLPHIN MINI LIDERANDO PELO 8º MÊS SEGUIDO",
-   "fonte": "Motor1",
-   "quando": "2026-12-05 14:18"
-  },
-  {
    "titulo": "Robotaxi da Tesla completa 16 milhões de quilômetros em viagens autônomas",
    "nicho": "AUTOMOTIVO",
    "manchete": "TESLA ROBOTAXI COMPLETA 16 MILHÕES DE QUILÔMETROS EM VIAGENS AUTÔNOMAS EM POUCO MAIS DE UM ANO; WAYMO LEVOU UMA DÉCADA PARA CHEGAR A 10 MILHÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO DA COLÔMBIA APROVA LEI FISCAL, MAS ELA É INSUFICIENTE PARA EQUILIBRAR AS CONTAS PÚBLICAS",
    "fonte": "Valor Econômico",
    "quando": "2026-12-19 18:18"
+  },
+  {
+   "titulo": "Josias de Souza: Primeiro condenado do caso Master-BRB é o contribuinte",
+   "nicho": "PLANTÃO",
+   "manchete": "STF HOMOLOGA ACORDO ENTRE UNIÃO E DF PARA SOCORRER O BRB, EM CRISE APÓS AS OPERAÇÕES FRAUDULENTAS COM O MASTER, E JOSIAS DE SOUZA DIZ QUE O CONTRIBUINTE VAI PAGAR A CONTA",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-19 18:47"
   }
  ]
 }
