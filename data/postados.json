@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Opinião - Roberto Campos Neto: O endividamento das famílias: diagnóstico e saídas",
-   "nicho": "ECONOMIA",
-   "manchete": "ROBERTO CAMPOS NETO, EX-PRESIDENTE DO BC, PUBLICA ARTIGO NA FOLHA COM DIAGNÓSTICO E SAÍDAS PARA O ENDIVIDAMENTO DAS FAMÍLIAS BRASILEIRAS",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-06 02:18"
-  },
-  {
    "titulo": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
    "nicho": "MERCADO",
    "manchete": "JENSEN HUANG, UMA VEZ VISTO COMO REI DA IA, APARECE 'CINZENTO, COMUM E HUMILHADO' EM AUDIÊNCIA NO SENADO DOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "DALLAGNOL, JÁ DIPLOMADO, TEM MAIORIA NO TSE PARA SER CASSADO; JULGAMENTO É SUSPENSO APÓS PEDIDO DE VISTA DE MENDONÇA",
    "fonte": "g1",
    "quando": "2026-12-20 11:17"
+  },
+  {
+   "titulo": "Brasil perdeu US$ 5 bi em investimentos em data centers, diz Brasscom",
+   "nicho": "POLÍTICA",
+   "manchete": "BRASIL PERDE US$ 5 BI EM INVESTIMENTOS EM DATA CENTERS, E BRASSCOM ESTIMA QUE OUTROS US$ 10 BI POSSAM MIGRAR PARA O EXTERIOR",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 11:47"
   }
  ]
 }
