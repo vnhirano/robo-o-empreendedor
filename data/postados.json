@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
-   "nicho": "PLANTÃO",
-   "manchete": "TRUMP PEDE CORTE 'GIGANTE' NOS JUROS DO FED DIAS ANTES DE UMA ALTA ESPERADA: 'O TEMPO É ESSENCIAL'",
-   "fonte": "Fox Business",
-   "quando": "2026-12-06 18:47"
-  },
-  {
    "titulo": "Sem citar nomes, Flávio cobra “traíras” e “ingratos” nas redes sociais",
    "nicho": "POLÍTICA",
    "manchete": "FLÁVIO, NOS EUA DESDE 28 DE OUTUBRO, COBRA 'TRAÍRAS' E 'INGRATOS' NAS REDES SOCIAIS, SEM CITAR NOMES, EM MEIO A ATRITOS NA DIREITA",
@@ -3499,6 +3492,13 @@
    "manchete": "UCRÂNIA ATACA PONTE DA CRIMEIA COM MÍSSEIS E DRONES, E RÚSSIA REAGE E MATA 4 PESSOAS",
    "fonte": "Poder360",
    "quando": "2026-12-20 22:47"
+  },
+  {
+   "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "DEZENAS DE MILHARES DE APOIADORES DO HEZBOLLAH PROTESTAM NO CENTRO DE BEIRUTE EM MEIO AO PIOR CONFRONTO COM O ESTADO LIBANÊS EM QUASE DUAS DÉCADAS",
+   "fonte": "BBC",
+   "quando": "2026-12-20 23:18"
   }
  ]
 }
