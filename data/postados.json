@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA DIZ QUE NOVO MINISTÉRIO DA SEGURANÇA PRECISARÁ DE DINHEIRO EXTRA E QUE A FAZENDA PRECISA 'SE PREPARAR'",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 15:48"
-  },
-  {
    "titulo": "Em live com Janones, Lula conta como perdeu o dedo",
    "nicho": "EM ALTA",
    "manchete": "EM LIVE COM JANONES, LULA CONTA COMO PERDEU O DEDO",
@@ -3499,6 +3492,13 @@
    "manchete": "GWM ORA 5 SOBE DE PREÇO PELA QUARTA VEZ E CHEGA A R$ 169.990, R$ 10.990 A MAIS DESDE JUNHO",
    "fonte": "Motor1",
    "quando": "2026-12-20 18:47"
+  },
+  {
+   "titulo": "ANÁLISE:selic",
+   "nicho": "ANÁLISE",
+   "manchete": "SELIC ESTÁ EM 13,75% AO ANO EM DEZ/2026: IGUAL A DEZ/2022, INÍCIO DO GOVERNO LULA 3, E ABAIXO DOS 15,00% DE DEZ/2025",
+   "fonte": "Banco Central",
+   "quando": "2026-12-20 19:18"
   }
  ]
 }
