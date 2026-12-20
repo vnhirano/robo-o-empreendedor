@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-   "nicho": "PLANTÃO",
-   "manchete": "BOLSONARO RECEBE ALTA APÓS 16 DIAS INTERNADO EM BRASÍLIA E VOLTA PARA PRISÃO DOMICILIAR",
-   "fonte": "G1",
-   "quando": "2026-12-05 23:47"
-  },
-  {
    "titulo": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
    "nicho": "POLÍTICA",
    "manchete": "CLEITINHO, GOVERNADOR ELEITO DE MINAS, DIZ QUE SERÁ \"PIOR QUE BUKELE\" E VAI \"MATAR O CRIMINOSO\"",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA ATACAM BARCO PERTO DA COLÔMBIA; COMANDO SUL DIZ QUE EMBARCAÇÃO ESTAVA ENVOLVIDA NO NARCOTRÁFICO E 3 PESSOAS FORAM RESGATADAS",
    "fonte": "Poder360",
    "quando": "2026-12-20 02:02"
+  },
+  {
+   "titulo": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO TRUMP PREPARA DEPORTAÇÃO DE 4.400 REFUGIADOS DA SOMÁLIA, E RUBIO DIZ QUE O GRUPO REPRESENTA 'RISCO À POLÍTICA EXTERNA'",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 02:18"
   }
  ]
 }
