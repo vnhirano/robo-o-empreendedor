@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bares e restaurantes crescem no 3º trimestre enquanto o PIB recua",
-   "nicho": "ECONOMIA",
-   "manchete": "BARES E RESTAURANTES CRESCEM NO 3º TRIMESTRE ENQUANTO O PIB RECUA",
-   "fonte": "Estadão MT",
-   "quando": "2026-12-06 01:17"
-  },
-  {
    "titulo": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
    "nicho": "POLÍTICA",
    "manchete": "HACKERS CHINESES TERIAM USADO IA PARA INVADIR SISTEMAS DO FBI, E OUTRAS AGÊNCIAS DOS EUA TAMBÉM SERIAM ALVO",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP ADOTA ESTRATÉGIA DE 'PRESSÃO MÁXIMA' CONTRA CUBA, COM ABORDAGEM DIFERENTE DA QUE USOU NA VENEZUELA",
    "fonte": "BBC",
    "quando": "2026-12-20 10:32"
+  },
+  {
+   "titulo": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "SEGUNDO COALIZÃO LIDERADA PELA ARÁBIA SAUDITA, DRONE HUTI ATINGE INSTALAÇÃO DE GÁS EM JEDÁ HORAS APÓS AMEAÇAR PORTOS SAUDITAS DO MAR VERMELHO",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-20 10:48"
   }
  ]
 }
