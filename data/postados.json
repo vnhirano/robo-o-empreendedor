@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
-   "nicho": "POLÍTICA",
-   "manchete": "CLEITINHO, GOVERNADOR ELEITO DE MINAS, DIZ QUE SERÁ \"PIOR QUE BUKELE\" E VAI \"MATAR O CRIMINOSO\"",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 00:02"
-  },
-  {
    "titulo": "Lula faz procedimentos médicos para retirar lesão de pele no braço e excesso de pele na pálpebra, em São Paulo",
    "nicho": "POLÍTICA",
    "manchete": "LULA FAZ CIRURGIA NA PÁLPEBRA E RETIRA LESÃO DE PELE DO BRAÇO EM SÃO PAULO, NO HOSPITAL SÍRIO-LIBANÊS, NESTE SÁBADO",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO TRUMP PREPARA DEPORTAÇÃO DE 4.400 REFUGIADOS DA SOMÁLIA, E RUBIO DIZ QUE O GRUPO REPRESENTA 'RISCO À POLÍTICA EXTERNA'",
    "fonte": "Poder360",
    "quando": "2026-12-20 02:18"
+  },
+  {
+   "titulo": "JETOUR vende 10 mil carros no Brasil e investe R$ 800 milhões",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "JETOUR VENDE 10 MIL CARROS NO BRASIL E INVESTE R$ 800 MILHÕES",
+   "fonte": "Terra",
+   "quando": "2026-12-20 02:47"
   }
  ]
 }
