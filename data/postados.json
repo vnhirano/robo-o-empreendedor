@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Sem citar nomes, Flávio cobra “traíras” e “ingratos” nas redes sociais",
-   "nicho": "POLÍTICA",
-   "manchete": "FLÁVIO, NOS EUA DESDE 28 DE OUTUBRO, COBRA 'TRAÍRAS' E 'INGRATOS' NAS REDES SOCIAIS, SEM CITAR NOMES, EM MEIO A ATRITOS NA DIREITA",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 19:02"
-  },
-  {
    "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
    "nicho": "POLÍTICA",
    "manchete": "LULA DIZ QUE VAI INTENSIFICAR CONVERSAS COM PARTIDOS ALIADOS NESTA SEMANA PARA FORMAR A ESPLANADA DO SEU QUARTO MANDATO",
@@ -3499,6 +3492,13 @@
    "manchete": "DEZENAS DE MILHARES DE APOIADORES DO HEZBOLLAH PROTESTAM NO CENTRO DE BEIRUTE EM MEIO AO PIOR CONFRONTO COM O ESTADO LIBANÊS EM QUASE DUAS DÉCADAS",
    "fonte": "BBC",
    "quando": "2026-12-20 23:18"
+  },
+  {
+   "titulo": "China e Rússia dificilmente defenderão Cuba com força militar, dizem especialistas",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "CHINA E RÚSSIA DIFICILMENTE DEFENDERÃO CUBA COM FORÇA MILITAR, DIZEM ESPECIALISTAS, EM MEIO À PRESSÃO DOS EUA SOBRE A ILHA",
+   "fonte": "Terra Brasil Notícias",
+   "quando": "2026-12-20 23:48"
   }
  ]
 }
