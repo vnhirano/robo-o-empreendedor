@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula chega a 170 dias fora do Brasil em quase 4 anos de mandato",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA SOMA 170 DIAS FORA DO BRASIL EM QUASE 4 ANOS DE MANDATO, COM 11 COMPROMISSOS INTERNACIONAIS SÓ NESTE ANO",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 17:18"
-  },
-  {
    "titulo": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
    "nicho": "PLANTÃO",
    "manchete": "IRÃ DIZ QUE SUA GUARDA REVOLUCIONÁRIA ATINGIU 5 PETROLEIROS NO ESTREITO DE ORMUZ",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA APROVA LIBERAÇÃO PARA AVANÇAR SINAL VERMELHO ENTRE 23H E 5H, A ATÉ 30 KM/H, COM MUDANÇA NO CÓDIGO DE TRÂNSITO",
    "fonte": "Motor1",
    "quando": "2026-12-20 20:47"
+  },
+  {
+   "titulo": "US Senate passes new chip export controls",
+   "nicho": "IA",
+   "manchete": "SENADO DOS EUA APROVA NOVOS CONTROLES DE EXPORTAÇÃO DE CHIPS; PROJETO SEGUE PARA A CÂMARA",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-20 21:17"
   }
  ]
 }
