@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Discurso de Lula no Mercosul mostra um Brasil fora de lugar no mundo",
-   "nicho": "EM ALTA",
-   "manchete": "DISCURSO DE LULA NO MERCOSUL MOSTRA UM BRASIL 'FORA DE LUGAR NO MUNDO', SEGUNDO O CORREIO BRAZILIENSE",
-   "fonte": "Correio Braziliense",
-   "quando": "2026-12-06 10:32"
-  },
-  {
    "titulo": "Iran says it seized US sea drone that rescued downed F-16 pilot",
    "nicho": "GEOPOLÍTICA",
    "manchete": "IRÃ DIZ TER APREENDIDO DRONE NAVAL AMERICANO QUE RESGATOU PILOTO DE F-16 DERRUBADO NO ESTREITO DE ORMUZ, E DIVULGA VÍDEO",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ PROÍBE VENDA DE GTA 6 POR VIOLÊNCIA E NUDEZ, E DIZ QUE O JOGO TEM 'RELAÇÕES NÃO CONVENCIONAIS' IMPRÓPRIAS PARA CRIANÇAS",
    "fonte": "BBC",
    "quando": "2026-12-20 12:47"
+  },
+  {
+   "titulo": "ANÁLISE:dolar",
+   "nicho": "ANÁLISE",
+   "manchete": "DÓLAR FECHA EM R$ 5,68 EM DEZ/2026, ALTA DE 0,5 PONTO DESDE O INÍCIO DO GOVERNO LULA 3, QUANDO ESTAVA EM R$ 5,22",
+   "fonte": "Banco Central",
+   "quando": "2026-12-20 13:17"
   }
  ]
 }
