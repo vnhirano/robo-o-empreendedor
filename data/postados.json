@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "LE PEN SE REÚNE COM MELONI NESTE DOMINGO, EM SINAL DE DEGELO ENTRE AS DUAS, COM OLHOS VOLTADOS PARA UMA ALIANÇA EUROPEIA",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-06 12:18"
-  },
-  {
    "titulo": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
    "nicho": "POLÍTICA",
    "manchete": "GILMAR PROPÕE MUDAR O REGIMENTO DO STF E PODE TIRAR O CASO MASTER DA SEGUNDA TURMA E LEVÁ-LO AO PLENÁRIO DA CORTE",
@@ -3499,6 +3492,13 @@
    "manchete": "MICROSOFT ANTECIPA PARA FIM DE 2027 A TRANSIÇÃO PARA CRIPTOGRAFIA PÓS-QUÂNTICA, QUE ESTAVA PREVISTA PARA 2029",
    "fonte": "Cointelegraph",
    "quando": "2026-12-20 14:47"
+  },
+  {
+   "titulo": "Trabuco anima o mercado, mas terá conta de R$ 450 bilhões para colocar o Brasil de volta na lista de bons pagadores",
+   "nicho": "POLÍTICA",
+   "manchete": "TRABUCO ANIMA O MERCADO, MAS TERÁ CONTA DE R$ 450 BILHÕES PARA COLOCAR O BRASIL DE VOLTA NA LISTA DE BONS PAGADORES",
+   "fonte": "Seu Dinheiro",
+   "quando": "2026-12-20 15:17"
   }
  ]
 }
