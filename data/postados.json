@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-   "nicho": "POLÍTICA",
-   "manchete": "STF FORMA MAIORIA PARA MANTER LEI DA DOSIMETRIA, QUE PODE REDUZIR PENA DE BOLSONARO E DE OUTROS 454 CONDENADOS POR ATOS GOLPISTAS",
-   "fonte": "g1",
-   "quando": "2026-12-06 13:48"
-  },
-  {
    "titulo": "Bitcoin volta a subir em meio a temor sobre ameaça à criptografia",
    "nicho": "PLANTÃO",
    "manchete": "MERCADO DE CRIPTO PERDE MAIS DE US$ 200 BI EM UM DIA APÓS ALERTA DOS EUA SOBRE SEGURANÇA DIGITAL; BITCOIN ATINGE MÍNIMA DE DOIS ANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "ALÉM DE DELTAN, OUTROS 5 POLÍTICOS DIPLOMADOS PODEM PERDER MANDATO NA JUSTIÇA; OS SEIS TÊM REGISTRO DE CANDIDATURA SOB RECURSO",
    "fonte": "g1",
    "quando": "2026-12-20 16:33"
+  },
+  {
+   "titulo": "Posse de Lula em 2027 terá mais de 70 artistas em festival",
+   "nicho": "POLÍTICA",
+   "manchete": "POSSE DE LULA EM 2027 TERÁ MAIS DE 70 ARTISTAS EM 8 SHOWS NA ESPLANADA",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 16:47"
   }
  ]
 }
