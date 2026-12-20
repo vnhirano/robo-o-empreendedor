@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "IRÃ DIZ TER APREENDIDO DRONE NAVAL AMERICANO QUE RESGATOU PILOTO DE F-16 DERRUBADO NO ESTREITO DE ORMUZ, E DIVULGA VÍDEO",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-06 10:47"
-  },
-  {
    "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero",
    "nicho": "POLÍTICA",
    "manchete": "TRE MANTÉM CONDENAÇÃO DE CIRO GOMES POR VIOLÊNCIA POLÍTICA DE GÊNERO E O TORNA INELEGÍVEL; DECISÃO FOI POR MAIORIA",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR FECHA EM R$ 5,68 EM DEZ/2026, ALTA DE 0,5 PONTO DESDE O INÍCIO DO GOVERNO LULA 3, QUANDO ESTAVA EM R$ 5,22",
    "fonte": "Banco Central",
    "quando": "2026-12-20 13:17"
+  },
+  {
+   "titulo": "Haddad não descarta candidatura em 2030, exalta legado e diz que Lula 4 pode começar em recessão técnica",
+   "nicho": "EM ALTA",
+   "manchete": "HADDAD NÃO DESCARTA CANDIDATURA EM 2030 E DIZ QUE LULA 4 PODE COMEÇAR EM RECESSÃO TÉCNICA",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-20 13:47"
   }
  ]
 }
