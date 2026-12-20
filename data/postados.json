@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA JÁ ANUNCIA OS PRIMEIROS MINISTROS DO 4º MANDATO: ALCKMIN E TRABUCO SÃO OS PRIMEIROS NOMES, E CAMILO SANTANA E RUI COSTA DEVEM SEGUIR",
-   "fonte": "Poder360",
-   "quando": "2026-12-05 21:18"
-  },
-  {
    "titulo": "Binance manteve executivo no cargo mesmo após identificar transações ligadas ao narcotráfico, diz jornal",
    "nicho": "CRIPTO",
    "manchete": "BINANCE MANTEVE EXECUTIVO NO CARGO MESMO APÓS IDENTIFICAR TRANSAÇÕES LIGADAS AO NARCOTRÁFICO, SEGUNDO JORNAL, DEPOIS DE ACORDO DE US$ 4,3 BI COM OS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "PARLAMENTO EUROPEU RECUA E PROPÕE MANTER ESPAÇO PARA CARROS À COMBUSTÃO, COM CORTE DE ATÉ 95% NAS EMISSÕES DE CO₂ EM 2035, EM VEZ DE EMISSÃO ZERO",
    "fonte": "AutoPapo",
    "quando": "2026-12-19 23:48"
+  },
+  {
+   "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "nicho": "IA",
+   "manchete": "CONTROLADOR DA FAA DENUNCIA QUE IMPLANTAÇÃO APRESSADA DE IA NO CONTROLE AÉREO DOS EUA DEIXA COLEGAS 'CONFUSOS E FRUSTRADOS'",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-20 00:18"
   }
  ]
 }
