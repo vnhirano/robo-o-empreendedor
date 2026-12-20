@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Binance manteve executivo no cargo mesmo após identificar transações ligadas ao narcotráfico, diz jornal",
-   "nicho": "CRIPTO",
-   "manchete": "BINANCE MANTEVE EXECUTIVO NO CARGO MESMO APÓS IDENTIFICAR TRANSAÇÕES LIGADAS AO NARCOTRÁFICO, SEGUNDO JORNAL, DEPOIS DE ACORDO DE US$ 4,3 BI COM OS EUA",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-05 21:48"
-  },
-  {
    "titulo": "Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica",
    "nicho": "CRIPTO",
    "manchete": "BITCOINS MARCADOS COMO DE SATOSHI NAKAMOTO FORAM MOVIDOS, MAS ANALISTAS APONTAM QUE ELES PERTENCEM A OUTRO MINERADOR QUE MOVEU MILHARES DE BITCOINS NA SEMANA PASSADA",
@@ -3499,6 +3492,13 @@
    "manchete": "CONTROLADOR DA FAA DENUNCIA QUE IMPLANTAÇÃO APRESSADA DE IA NO CONTROLE AÉREO DOS EUA DEIXA COLEGAS 'CONFUSOS E FRUSTRADOS'",
    "fonte": "TechCrunch",
    "quando": "2026-12-20 00:18"
+  },
+  {
+   "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, aponta Serasa",
+   "nicho": "EMPREENDEDORISMO",
+   "manchete": "INADIMPLÊNCIA SOBE E ATINGE 9,5 MILHÕES DE EMPRESAS EM OUTUBRO, APONTA SERASA",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-20 00:48"
   }
  ]
 }
