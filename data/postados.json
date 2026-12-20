@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero",
-   "nicho": "POLÍTICA",
-   "manchete": "TRE MANTÉM CONDENAÇÃO DE CIRO GOMES POR VIOLÊNCIA POLÍTICA DE GÊNERO E O TORNA INELEGÍVEL; DECISÃO FOI POR MAIORIA",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 11:17"
-  },
-  {
    "titulo": "China x EUA: como Pequim mantém influência na América Latina",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CHINA X EUA: BBC EXPLICA COMO PEQUIM MANTÉM INFLUÊNCIA NA AMÉRICA LATINA, ENQUANTO WASHINGTON TENTA RECUPERAR ESPAÇO NA REGIÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "HADDAD NÃO DESCARTA CANDIDATURA EM 2030 E DIZ QUE LULA 4 PODE COMEÇAR EM RECESSÃO TÉCNICA",
    "fonte": "CNN Brasil",
    "quando": "2026-12-20 13:47"
+  },
+  {
+   "titulo": "Moody’s e S&P cobram ajuste fiscal de Lula para devolver grau de investimento ao Brasil",
+   "nicho": "POLÍTICA",
+   "manchete": "MOODY'S E S&P COBRAM AJUSTE FISCAL DE LULA PARA DEVOLVER GRAU DE INVESTIMENTO AO BRASIL",
+   "fonte": "Terra Brasil Notícias",
+   "quando": "2026-12-20 14:17"
   }
  ]
 }
