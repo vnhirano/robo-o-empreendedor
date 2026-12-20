@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PSOL decide se manter na base aliada a Lula no Congresso, após discordâncias em ajuste fiscal",
-   "nicho": "POLÍTICA",
-   "manchete": "PSOL DECIDE SE MANTÉM APOIO A LULA NO CONGRESSO APÓS DISCORDÂNCIAS SOBRE AJUSTE FISCAL",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-06 14:47"
-  },
-  {
    "titulo": "France’s DeFi liability proposal could leave platforms paying",
    "nicho": "CRIPTO",
    "manchete": "FRANÇA PROPÕE QUE PLATAFORMAS LICENCIADAS RESPONDAM POR FALHAS DE PROTOCOLOS DEFI, E USUÁRIOS PODEM MIGRAR PARA ACESSOS MENOS REGULADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "PLANALTO ANUNCIA MAIS 39 ATRAÇÕES PARA A POSSE DE LULA, COM PABLLO VITTAR E NANDO REIS NO FESTIVAL DE 5 DE JANEIRO",
    "fonte": "Poder360",
    "quando": "2026-12-20 17:48"
+  },
+  {
+   "titulo": "Saiba quem é Audo Faleiro, escolhido por Lula para comandar o Itamaraty",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA ESCOLHE DIPLOMATA PRÓXIMO DE CELSO AMORIM PARA COMANDAR O ITAMARATY; AUDO FALEIRO ASSESSOROU O PRÓPRIO LULA",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 18:17"
   }
  ]
 }
