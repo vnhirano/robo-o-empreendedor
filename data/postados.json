@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
-   "nicho": "POLÍTICA",
-   "manchete": "HACKERS CHINESES TERIAM USADO IA PARA INVADIR SISTEMAS DO FBI, E OUTRAS AGÊNCIAS DOS EUA TAMBÉM SERIAM ALVO",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 01:48"
-  },
-  {
    "titulo": "Opinião - Roberto Campos Neto: O endividamento das famílias: diagnóstico e saídas",
    "nicho": "ECONOMIA",
    "manchete": "ROBERTO CAMPOS NETO, EX-PRESIDENTE DO BC, PUBLICA ARTIGO NA FOLHA COM DIAGNÓSTICO E SAÍDAS PARA O ENDIVIDAMENTO DAS FAMÍLIAS BRASILEIRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "SEGUNDO COALIZÃO LIDERADA PELA ARÁBIA SAUDITA, DRONE HUTI ATINGE INSTALAÇÃO DE GÁS EM JEDÁ HORAS APÓS AMEAÇAR PORTOS SAUDITAS DO MAR VERMELHO",
    "fonte": "Al Jazeera",
    "quando": "2026-12-20 10:48"
+  },
+  {
+   "titulo": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
+   "nicho": "POLÍTICA",
+   "manchete": "DALLAGNOL, JÁ DIPLOMADO, TEM MAIORIA NO TSE PARA SER CASSADO; JULGAMENTO É SUSPENSO APÓS PEDIDO DE VISTA DE MENDONÇA",
+   "fonte": "g1",
+   "quando": "2026-12-20 11:17"
   }
  ]
 }
