@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin volta a subir em meio a temor sobre ameaça à criptografia",
-   "nicho": "PLANTÃO",
-   "manchete": "MERCADO DE CRIPTO PERDE MAIS DE US$ 200 BI EM UM DIA APÓS ALERTA DOS EUA SOBRE SEGURANÇA DIGITAL; BITCOIN ATINGE MÍNIMA DE DOIS ANOS",
-   "fonte": "CNN Brasil",
-   "quando": "2026-12-06 14:17"
-  },
-  {
    "titulo": "Candidato à Câmara, Orleans vê apoio a Motta como traição ao eleitor",
    "nicho": "POLÍTICA",
    "manchete": "DEPUTADO ORLEANS DIZ QUE APOIAR MOTTA NA DISPUTA PELA PRESIDÊNCIA DA CÂMARA É TRAIÇÃO AO ELEITOR",
@@ -3499,6 +3492,13 @@
    "manchete": "POSSE DE LULA EM 2027 TERÁ MAIS DE 70 ARTISTAS EM 8 SHOWS NA ESPLANADA",
    "fonte": "Poder360",
    "quando": "2026-12-20 16:47"
+  },
+  {
+   "titulo": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
+   "nicho": "POLÍTICA",
+   "manchete": "EMPRESÁRIOS RECORREM AO STF PARA ADIAR ESCALA 5X2, E LULA DIZ QUE ELES 'TENTARAM ATRAPALHAR'",
+   "fonte": "g1",
+   "quando": "2026-12-20 17:18"
   }
  ]
 }
