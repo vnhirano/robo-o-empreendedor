@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "France’s DeFi liability proposal could leave platforms paying",
-   "nicho": "CRIPTO",
-   "manchete": "FRANÇA PROPÕE QUE PLATAFORMAS LICENCIADAS RESPONDAM POR FALHAS DE PROTOCOLOS DEFI, E USUÁRIOS PODEM MIGRAR PARA ACESSOS MENOS REGULADOS",
-   "fonte": "Cointelegraph",
-   "quando": "2026-12-06 15:17"
-  },
-  {
    "titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
    "nicho": "POLÍTICA",
    "manchete": "LULA DIZ QUE NOVO MINISTÉRIO DA SEGURANÇA PRECISARÁ DE DINHEIRO EXTRA E QUE A FAZENDA PRECISA 'SE PREPARAR'",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA ESCOLHE DIPLOMATA PRÓXIMO DE CELSO AMORIM PARA COMANDAR O ITAMARATY; AUDO FALEIRO ASSESSOROU O PRÓPRIO LULA",
    "fonte": "Poder360",
    "quando": "2026-12-20 18:17"
+  },
+  {
+   "titulo": "GWM Ora 5 sobe de preço pela quarta vez e já custa R$ 169.990",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "GWM ORA 5 SOBE DE PREÇO PELA QUARTA VEZ E CHEGA A R$ 169.990, R$ 10.990 A MAIS DESDE JUNHO",
+   "fonte": "Motor1",
+   "quando": "2026-12-20 18:47"
   }
  ]
 }
