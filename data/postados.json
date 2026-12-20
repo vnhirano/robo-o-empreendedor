@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Em live com Janones, Lula conta como perdeu o dedo",
-   "nicho": "EM ALTA",
-   "manchete": "EM LIVE COM JANONES, LULA CONTA COMO PERDEU O DEDO",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-06 16:18"
-  },
-  {
    "titulo": "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica",
    "nicho": "CRIPTO",
    "manchete": "OKX PROMETE US$ 10 MILHÕES PARA BITCOIN CORE E ETHEREUM E PROPÕE ALIANÇA CRIPTO CONTRA COMPUTAÇÃO QUÂNTICA",
@@ -3499,6 +3492,13 @@
    "manchete": "SELIC ESTÁ EM 13,75% AO ANO EM DEZ/2026: IGUAL A DEZ/2022, INÍCIO DO GOVERNO LULA 3, E ABAIXO DOS 15,00% DE DEZ/2025",
    "fonte": "Banco Central",
    "quando": "2026-12-20 19:18"
+  },
+  {
+   "titulo": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
+   "nicho": "POLÍTICA",
+   "manchete": "SACHSIDA DIZ QUE 2027 SERÁ UM 'DESASTRE' COM O 5X2 E A REFORMA TRIBUTÁRIA",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 19:48"
   }
  ]
 }
