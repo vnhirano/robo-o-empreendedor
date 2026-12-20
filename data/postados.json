@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula faz procedimentos médicos para retirar lesão de pele no braço e excesso de pele na pálpebra, em São Paulo",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA FAZ CIRURGIA NA PÁLPEBRA E RETIRA LESÃO DE PELE DO BRAÇO EM SÃO PAULO, NO HOSPITAL SÍRIO-LIBANÊS, NESTE SÁBADO",
-   "fonte": "g1",
-   "quando": "2026-12-06 00:18"
-  },
-  {
    "titulo": "Centrais sindicais pedem permanência de Marinho no Lula 4",
    "nicho": "POLÍTICA",
    "manchete": "OITO CENTRAIS SINDICAIS PEDEM A LULA A PERMANÊNCIA DE MARINHO NO MINISTÉRIO DO TRABALHO EM 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "JETOUR VENDE 10 MIL CARROS NO BRASIL E INVESTE R$ 800 MILHÕES",
    "fonte": "Terra",
    "quando": "2026-12-20 02:47"
+  },
+  {
+   "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+   "nicho": "PLANTÃO",
+   "manchete": "LCI E LCA PERDEM ISENÇÃO DE IMPOSTO DE RENDA EM 2027 E QUEM INVESTE NESSAS APLICAÇÕES PASSA A PAGAR IR",
+   "fonte": "G1",
+   "quando": "2026-12-20 10:17"
   }
  ]
 }
