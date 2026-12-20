@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Irã ficará sem receita do petróleo até o fim do mês, diz CIA",
-   "nicho": "POLÍTICA",
-   "manchete": "CIA DIZ QUE IRÃ FICARÁ SEM RECEITA DO PETRÓLEO ATÉ O FIM DO MÊS, E QUE O REGIME SERÁ FORÇADO A FAZER CONCESSÕES POR CAUSA DO BLOQUEIO NAVAL DOS EUA",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 13:18"
-  },
-  {
    "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
    "nicho": "POLÍTICA",
    "manchete": "STF FORMA MAIORIA PARA MANTER LEI DA DOSIMETRIA, QUE PODE REDUZIR PENA DE BOLSONARO E DE OUTROS 454 CONDENADOS POR ATOS GOLPISTAS",
@@ -3499,6 +3492,13 @@
    "manchete": "FUNDAÇÃO ETHEREUM DESCOBRE NOVO ATAQUE CONTRA A CRIPTOGRAFIA QUE PROTEGE O BITCOIN",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-20 15:48"
+  },
+  {
+   "titulo": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
+   "nicho": "POLÍTICA",
+   "manchete": "ALÉM DE DELTAN, OUTROS 5 POLÍTICOS DIPLOMADOS PODEM PERDER MANDATO NA JUSTIÇA; OS SEIS TÊM REGISTRO DE CANDIDATURA SOB RECURSO",
+   "fonte": "g1",
+   "quando": "2026-12-20 16:33"
   }
  ]
 }
