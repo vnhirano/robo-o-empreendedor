@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Candidato à Câmara, Orleans vê apoio a Motta como traição ao eleitor",
-   "nicho": "POLÍTICA",
-   "manchete": "DEPUTADO ORLEANS DIZ QUE APOIAR MOTTA NA DISPUTA PELA PRESIDÊNCIA DA CÂMARA É TRAIÇÃO AO ELEITOR",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 14:33"
-  },
-  {
    "titulo": "PSOL decide se manter na base aliada a Lula no Congresso, após discordâncias em ajuste fiscal",
    "nicho": "POLÍTICA",
    "manchete": "PSOL DECIDE SE MANTÉM APOIO A LULA NO CONGRESSO APÓS DISCORDÂNCIAS SOBRE AJUSTE FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "EMPRESÁRIOS RECORREM AO STF PARA ADIAR ESCALA 5X2, E LULA DIZ QUE ELES 'TENTARAM ATRAPALHAR'",
    "fonte": "g1",
    "quando": "2026-12-20 17:18"
+  },
+  {
+   "titulo": "De Pabllo Vittar a Nando Reis: saiba quem fará shows na posse de Lula",
+   "nicho": "POLÍTICA",
+   "manchete": "PLANALTO ANUNCIA MAIS 39 ATRAÇÕES PARA A POSSE DE LULA, COM PABLLO VITTAR E NANDO REIS NO FESTIVAL DE 5 DE JANEIRO",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 17:48"
   }
  ]
 }
