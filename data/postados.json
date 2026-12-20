@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA CHAMA DE 'ASNEIRA' FALA DE MACRON SOBRE CARNE BRASILEIRA E CRITICA 'LAMBE-BOTAS' NO MERCOSUL",
-   "fonte": "g1",
-   "quando": "2026-12-06 18:03"
-  },
-  {
    "titulo": "Motos mais vendidas do Brasil: em novembro Pop 110i encosta na Biz",
    "nicho": "AUTOMOTIVO",
    "manchete": "MOTOS MAIS VENDIDAS DO BRASIL EM NOVEMBRO: POP 110I ENCOSTA NA BIZ, E HONDA MANTÉM 65,73% DO MERCADO NO ACUMULADO DO ANO",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO ESTENDE ESFORÇO CONCENTRADO PARA VOTAR REGULAMENTAÇÃO DA INTELIGÊNCIA ARTIFICIAL",
    "fonte": "CBN",
    "quando": "2026-12-20 21:48"
+  },
+  {
+   "titulo": "Adiamento da reforma tributária terá impacto de até R$ 10 bi para a União, indicam estimativas",
+   "nicho": "POLÍTICA",
+   "manchete": "ADIAMENTO DA REFORMA TRIBUTÁRIA PODE CUSTAR ATÉ R$ 10 BI À UNIÃO, INDICAM ESTIMATIVAS",
+   "fonte": "Valor Econômico",
+   "quando": "2026-12-20 22:17"
   }
  ]
 }
