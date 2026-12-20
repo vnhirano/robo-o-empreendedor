@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica",
-   "nicho": "CRIPTO",
-   "manchete": "OKX PROMETE US$ 10 MILHÕES PARA BITCOIN CORE E ETHEREUM E PROPÕE ALIANÇA CRIPTO CONTRA COMPUTAÇÃO QUÂNTICA",
-   "fonte": "Livecoins",
-   "quando": "2026-12-06 16:33"
-  },
-  {
    "titulo": "Payward wins conditional OCC approval for US national trust bank",
    "nicho": "CRIPTO",
    "manchete": "REGULADOR DOS EUA DÁ APROVAÇÃO CONDICIONAL PARA PAYWARD OBTER BANCO NACIONAL COM CUSTÓDIA CRIPTO SOB SUPERVISÃO FEDERAL",
@@ -3499,6 +3492,13 @@
    "manchete": "SACHSIDA DIZ QUE 2027 SERÁ UM 'DESASTRE' COM O 5X2 E A REFORMA TRIBUTÁRIA",
    "fonte": "Poder360",
    "quando": "2026-12-20 19:48"
+  },
+  {
+   "titulo": "Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’",
+   "nicho": "MERCADO",
+   "manchete": "LULA DIZ QUE O BRASIL PRECISA INVESTIR DE 20% A 21% DO PIB PARA CRESCER E CITA TRABUCO NA FAZENDA",
+   "fonte": "Money Times",
+   "quando": "2026-12-20 20:17"
   }
  ]
 }
