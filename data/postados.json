@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "nicho": "MERCADO",
-   "manchete": "JENSEN HUANG, UMA VEZ VISTO COMO REI DA IA, APARECE 'CINZENTO, COMUM E HUMILHADO' EM AUDIÊNCIA NO SENADO DOS EUA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-06 02:48"
-  },
-  {
    "titulo": "Antes da prisão, Vorcaro gravou podcast e vetou publicação; ouça o áudio",
    "nicho": "PLANTÃO",
    "manchete": "ANTES DA PRISÃO, VORCARO GRAVOU PODCAST E VETOU A PUBLICAÇÃO; O ÁUDIO FOI DIVULGADO PELO UOL",
@@ -3499,6 +3492,13 @@
    "manchete": "BRASIL PERDE US$ 5 BI EM INVESTIMENTOS EM DATA CENTERS, E BRASSCOM ESTIMA QUE OUTROS US$ 10 BI POSSAM MIGRAR PARA O EXTERIOR",
    "fonte": "Poder360",
    "quando": "2026-12-20 11:47"
+  },
+  {
+   "titulo": "How severe is Iran’s energy crisis as winter sets in?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "IRÃ PEDE ECONOMIA DE ENERGIA EM MEIO À CRISE ENERGÉTICA, COM PARTES DO PAÍS EM TEMPERATURAS ABAIXO DE ZERO",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-20 12:17"
   }
  ]
 }
