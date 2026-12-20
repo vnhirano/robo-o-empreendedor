@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica",
-   "nicho": "CRIPTO",
-   "manchete": "BITCOINS MARCADOS COMO DE SATOSHI NAKAMOTO FORAM MOVIDOS, MAS ANALISTAS APONTAM QUE ELES PERTENCEM A OUTRO MINERADOR QUE MOVEU MILHARES DE BITCOINS NA SEMANA PASSADA",
-   "fonte": "Livecoins",
-   "quando": "2026-12-05 22:18"
-  },
-  {
    "titulo": "Éden Valadares nega convite à Secom; Gleisi é a favorita",
    "nicho": "POLÍTICA",
    "manchete": "ÉDEN VALADARES NEGA CONVITE PARA A SECOM E GLEISI GANHA FORÇA PARA SUBSTITUIR SIDÔNIO PALMEIRA",
@@ -3499,6 +3492,13 @@
    "manchete": "INADIMPLÊNCIA SOBE E ATINGE 9,5 MILHÕES DE EMPRESAS EM OUTUBRO, APONTA SERASA",
    "fonte": "CNN Brasil",
    "quando": "2026-12-20 00:48"
+  },
+  {
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "nicho": "POLÍTICA",
+   "manchete": "FACHIN CRIA COLEGIADO COM PODER DE SUSPENDER PAGAMENTO DE PRECATÓRIOS DIANTE DE SUSPEITAS DE FRAUDE",
+   "fonte": "Poder360",
+   "quando": "2026-12-20 01:17"
   }
  ]
 }
