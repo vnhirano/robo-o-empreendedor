@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Centrais sindicais pedem permanência de Marinho no Lula 4",
-   "nicho": "POLÍTICA",
-   "manchete": "OITO CENTRAIS SINDICAIS PEDEM A LULA A PERMANÊNCIA DE MARINHO NO MINISTÉRIO DO TRABALHO EM 2027",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 00:47"
-  },
-  {
    "titulo": "Bares e restaurantes crescem no 3º trimestre enquanto o PIB recua",
    "nicho": "ECONOMIA",
    "manchete": "BARES E RESTAURANTES CRESCEM NO 3º TRIMESTRE ENQUANTO O PIB RECUA",
@@ -3499,6 +3492,13 @@
    "manchete": "LCI E LCA PERDEM ISENÇÃO DE IMPOSTO DE RENDA EM 2027 E QUEM INVESTE NESSAS APLICAÇÕES PASSA A PAGAR IR",
    "fonte": "G1",
    "quando": "2026-12-20 10:17"
+  },
+  {
+   "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP ADOTA ESTRATÉGIA DE 'PRESSÃO MÁXIMA' CONTRA CUBA, COM ABORDAGEM DIFERENTE DA QUE USOU NA VENEZUELA",
+   "fonte": "BBC",
+   "quando": "2026-12-20 10:32"
   }
  ]
 }
