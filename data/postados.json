@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Executivo da Coca-Cola vende US$ 9,1 milhões em ações da empresa - Investing.com Brasil",
-   "nicho": "MERCADO",
-   "manchete": "EXECUTIVO DA COCA-COLA VENDE US$ 9,1 MILHÕES EM AÇÕES DA EMPRESA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "quando": "2026-12-07 02:47"
-  },
-  {
    "titulo": "Por R$ 80 bi, governo prevê cortar emendas e custeio",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO PREVÊ CORTAR R$ 80 BI EM EMENDAS E CUSTEIO",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA PREPARAM ENVIO DE MILITARES A GUANTÁNAMO E AMPLIAM PRESSÃO SOBRE CUBA, JÁ COM SANÇÕES A 5 PESSOAS E 11 ORGANIZAÇÕES",
    "fonte": "Poder360",
    "quando": "2026-12-21 15:17"
+  },
+  {
+   "titulo": "Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF",
+   "nicho": "POLÍTICA",
+   "manchete": "GILMAR MENDES VOTA PARA PROIBIR MINISTROS DO STF DE CASSAR OU SUSPENDER DECISÕES INDIVIDUAIS DE COLEGAS",
+   "fonte": "g1",
+   "quando": "2026-12-21 15:47"
   }
  ]
 }
