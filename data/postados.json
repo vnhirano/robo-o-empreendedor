@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
-   "nicho": "POLÍTICA",
-   "manchete": "NOVA ETAPA DO AJUSTE FISCAL DE LULA LIMITA ALTA REAL DOS GASTOS A 2%, PROÍBE NOVAS VINCULAÇÕES DE RECEITAS E CORTA 30% DAS EMENDAS",
-   "fonte": "g1",
-   "quando": "2026-12-07 16:17"
-  },
-  {
    "titulo": "Brasil exporta mais frango em 11 meses do que em todo 2025; veja os maiores compradores",
    "nicho": "ECONOMIA",
    "manchete": "BRASIL BATE RECORDE DE EXPORTAÇÃO DE FRANGO: 5,38 MILHÕES DE TONELADAS ATÉ NOVEMBRO, ALTA DE 11,8%, E JÁ SUPERA TODO O ANO DE 2025",
@@ -3499,6 +3492,13 @@
    "manchete": "TOKEN ONDO DESPENCA 18% DEPOIS QUE MÃE DE FUNDADOR MORTO VENCE DISPUTA JUDICIAL E PASSA A DISPUTAR O CONTROLE DA EMPRESA",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-21 21:48"
+  },
+  {
+   "titulo": "Prefeita de São Luís é a mais aprovada das capitais, diz AtlasIntel",
+   "nicho": "POLÍTICA",
+   "manchete": "PREFEITA DE SÃO LUÍS É A MAIS APROVADA DAS CAPITAIS, COM 77%; ADRIANE LOPES, DE CAMPO GRANDE, FICA EM ÚLTIMO COM 5%, DIZ ATLASINTEL",
+   "fonte": "Poder360",
+   "quando": "2026-12-21 22:17"
   }
  ]
 }
