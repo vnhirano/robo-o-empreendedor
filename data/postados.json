@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
-   "nicho": "PLANTÃO",
-   "manchete": "NOVO PACOTE FISCAL DO GOVERNO PREVÊ TAXAÇÃO DAS BIG TECHS E AUMENTO DA CSLL PARA BANCOS, COM ANÚNCIO MARCADO PARA ESTA TARDE",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-07 15:47"
-  },
-  {
    "titulo": "Governo Trump destina US$ 300 milhões do TikTok a obras em Washington",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO TRUMP DESTINA US$ 300 MILHÕES DO TIKTOK A OBRAS EM WASHINGTON, COM RECURSOS DE ACORDO SOBRE PRIVACIDADE INFANTIL",
@@ -3499,6 +3492,13 @@
    "manchete": "SOBREVIVENTES VOLTAM A CIDADE DO SUDÃO EM MEIO A ALEGAÇÕES DE QUE RSF ENVENENOU A ÁGUA; INVESTIGAÇÕES APONTAM ENVENENAMENTO DELIBERADO LIGADO A MORTES",
    "fonte": "Al Jazeera",
    "quando": "2026-12-21 20:48"
+  },
+  {
+   "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
+   "nicho": "ECONOMIA",
+   "manchete": "PETRÓLEO FECHA EM ALTA COM MERCADO DIVIDIDO ENTRE EXCESSO DE OFERTA NO PRÓXIMO ANO E ATAQUES A PETROLEIROS NO ORIENTE MÉDIO",
+   "fonte": "g1",
+   "quando": "2026-12-21 21:17"
   }
  ]
 }
