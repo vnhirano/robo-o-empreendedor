@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Presidente da Stellantis defende cotas para frear invasão de carros chineses",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "PRESIDENTE DA STELLANTIS DEFENDE COTAS PARA FREAR CARROS CHINESES E QUESTIONA SE AINDA COMPENSA FABRICAR NO BRASIL POR CAUSA DO IMPOSTO SELETIVO",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-06 20:17"
-  },
-  {
    "titulo": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
    "nicho": "IA",
    "manchete": "PROCURADOR-GERAL DOS EUA APARECE EM VÁRIOS PROGRAMAS DE DOMINGO PARA DEFENDER A NVIDIA E DIZ QUE A EMPRESA NÃO COMETEU CRIMES",
@@ -3499,6 +3492,13 @@
    "manchete": "ARAGHCHI DIZ QUE IRANIANOS 'NÃO VÃO SE AJOELHAR' DIANTE DAS SANÇÕES DOS EUA; DOIS NOVOS PETROLEIROS ATINGEM MINAS E PEGAM FOGO NO ESTREITO DE ORMUZ",
    "fonte": "Al Jazeera",
    "quando": "2026-12-21 00:48"
+  },
+  {
+   "titulo": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "VENDAS DE ELÉTRICOS DISPARAM QUASE 50% NO CANADÁ ATÉ O 3º TRIMESTRE E JÁ SÃO UM EM CADA SETE CARROS NOVOS EMPLACADOS",
+   "fonte": "Electrek",
+   "quando": "2026-12-21 01:48"
   }
  ]
 }
