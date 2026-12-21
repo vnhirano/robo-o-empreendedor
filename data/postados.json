@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "União deixa conta da tarifa zero com municípios, diz Sebastião Melo",
-   "nicho": "POLÍTICA",
-   "manchete": "UNIÃO DEIXA CONTA DA TARIFA ZERO COM OS MUNICÍPIOS, E PRESIDENTE DA FNP COBRA CUSTEIO FEDERAL E COMPENSAÇÃO PELO FIM DA 6X1",
-   "fonte": "Poder360",
-   "quando": "2026-12-07 10:47"
-  },
-  {
    "titulo": "Deputados eleitos foram alvo de ações na Justiça por suspeita de ligação com facções; saiba quem são",
    "nicho": "POLÍTICA",
    "manchete": "42 CANDIDATOS TIVERAM CANDIDATURA CONTESTADA NA JUSTIÇA ELEITORAL POR SUSPEITA DE LIGAÇÃO COM FACÇÕES OU CORRUPÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "ANALISTAS VEEM INCERTEZAS COM TRABUCO NO GOVERNO APÓS PACOTE FISCAL CONSIDERADO INSUFICIENTE",
    "fonte": "Forbes Brasil",
    "quando": "2026-12-21 16:17"
+  },
+  {
+   "titulo": "PIX bate novo recorde com 331,3 milhões de transações em um único dia",
+   "nicho": "ECONOMIA",
+   "manchete": "PIX BATE NOVO RECORDE: 331,3 MILHÕES DE TRANSAÇÕES EM UM ÚNICO DIA, MOVIMENTANDO R$ 220,7 BI",
+   "fonte": "g1",
+   "quando": "2026-12-21 16:47"
   }
  ]
 }
