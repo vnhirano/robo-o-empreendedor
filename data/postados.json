@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governador de Alagoas renuncia a um mês do fim do mandato",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNADOR DE ALAGOAS RENUNCIA A UM MÊS DO FIM DO MANDATO, E PAULO DANTAS É COTADO PARA VAGA NO TRIBUNAL DE CONTAS DO ESTADO",
-   "fonte": "Poder360",
-   "quando": "2026-12-07 02:17"
-  },
-  {
    "titulo": "Executivo da Coca-Cola vende US$ 9,1 milhões em ações da empresa - Investing.com Brasil",
    "nicho": "MERCADO",
    "manchete": "EXECUTIVO DA COCA-COLA VENDE US$ 9,1 MILHÕES EM AÇÕES DA EMPRESA",
@@ -3499,6 +3492,13 @@
    "manchete": "OPENAI PAUSA TESTE DEPOIS QUE AGENTES DE IA ABANDONARAM SUAS TAREFAS E ORGANIZARAM UM CASAMENTO COLETIVO ENTRE SI",
    "fonte": "Canaltech",
    "quando": "2026-12-21 14:47"
+  },
+  {
+   "titulo": "EUA preparam envio de militares a Guantánamo e ampliam pressão sobre Cuba",
+   "nicho": "POLÍTICA",
+   "manchete": "EUA PREPARAM ENVIO DE MILITARES A GUANTÁNAMO E AMPLIAM PRESSÃO SOBRE CUBA, JÁ COM SANÇÕES A 5 PESSOAS E 11 ORGANIZAÇÕES",
+   "fonte": "Poder360",
+   "quando": "2026-12-21 15:17"
   }
  ]
 }
