@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo",
-   "nicho": "MERCADO",
-   "manchete": "IBOVESPA ABRE ESTÁVEL E MERCADO ESPERA O SEGUNDO PACOTE DE AJUSTE FISCAL DO GOVERNO",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-07 13:48"
-  },
-  {
    "titulo": "Valdemar viaja aos EUA para encontrar Eduardo Bolsonaro e tentar apaziguar crise no PL",
    "nicho": "EM ALTA",
    "manchete": "VALDEMAR VIAJA AOS EUA PARA ENCONTRAR EDUARDO BOLSONARO E TENTAR APAZIGUAR CRISE NO PL",
@@ -3499,6 +3492,13 @@
    "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ANTE 4,46% EM NOV/2025 E ABAIXO DOS 5,79% DE DEZ/2022",
    "fonte": "Banco Central",
    "quando": "2026-12-21 19:17"
+  },
+  {
+   "titulo": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "VOTAÇÃO DA REGULAMENTAÇÃO DA INTELIGÊNCIA ARTIFICIAL NA CÂMARA É ADIADA PARA FEVEREIRO DE 2027",
+   "fonte": "g1",
+   "quando": "2026-12-21 19:48"
   }
  ]
 }
