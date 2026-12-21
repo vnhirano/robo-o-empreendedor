@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tesla e SpaceX encerram negociações sobre fusão que poderia criar empresa avaliada em US$ 3,5 trilhões",
-   "nicho": "MERCADO",
-   "manchete": "TESLA ENCERRA NEGOCIAÇÕES DE FUSÃO COM A SPACEX, QUE PODERIA CRIAR EMPRESA AVALIADA EM US$ 3,5 TRILHÕES, E AÇÕES DA TESLA CAEM",
-   "fonte": "Money Times",
-   "quando": "2026-12-07 12:47"
-  },
-  {
    "titulo": "Alesp propõe não reajustar salários de Tarcísio e deputados para 2027",
    "nicho": "EM ALTA",
    "manchete": "ALESP PROPÕE NÃO REAJUSTAR SALÁRIOS DE TARCÍSIO E DEPUTADOS PARA 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "REDETV! É CONDENADA PELA JUSTIÇA A PAGAR MAIS DE R$ 5 MILHÕES DE FGTS APÓS ATRASOS",
    "fonte": "Terra",
    "quando": "2026-12-21 18:17"
+  },
+  {
+   "titulo": "Motta confirma que Simples Nacional e PL da misoginia ficam para 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "MOTTA CONFIRMA QUE SIMPLES NACIONAL E PL DA MISOGINIA FICAM PARA 2027, E COBRA COMPENSAÇÃO FISCAL PARA AMPLIAR O REGIME",
+   "fonte": "Poder360",
+   "quando": "2026-12-21 18:49"
   }
  ]
 }
