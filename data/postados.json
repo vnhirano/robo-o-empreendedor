@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
-   "nicho": "POLÍTICA",
-   "manchete": "TRABUCO DEVE SINALIZAR QUE PEC DE AJUSTE NÃO ESGOTA AS MEDIDAS FISCAIS E GOVERNO PREPARA CONSELHO FISCAL",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-06 23:17"
-  },
-  {
    "titulo": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
    "nicho": "CRIPTO",
    "manchete": "IA PODE ESTAR ENCONTRANDO ATAQUES QUE A NSA JÁ CONHECIA, DIZEM CRIPTÓGRAFOS E POLÍTICOS; CRIPTO CORRE PARA SE DEFENDER",
@@ -3499,6 +3492,13 @@
    "manchete": "COROLLA CAI PARA R$ 169.990 E GANHA DESCONTO DE ATÉ R$ 19 MIL PARA NÃO PERDER O POSTO PARA O BYD KING",
    "fonte": "AutoPapo",
    "quando": "2026-12-21 12:18"
+  },
+  {
+   "titulo": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
+   "nicho": "MERCADO",
+   "manchete": "PROJEÇÃO DE INFLAÇÃO PARA 2027 SOBE DE 5,32% PARA 5,38% NO FOCUS, E ECONOMISTAS PIORAM PREVISÕES PARA O PIB",
+   "fonte": "Money Times",
+   "quando": "2026-12-21 12:47"
   }
  ]
 }
