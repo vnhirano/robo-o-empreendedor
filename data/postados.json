@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trabuco prepara time de transição com Felipe Salto e quer procuradora na equipe",
-   "nicho": "POLÍTICA",
-   "manchete": "TRABUCO PREPARA TIME DE TRANSIÇÃO COM FELIPE SALTO E QUER PROCURADORA NA EQUIPE",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-07 01:47"
-  },
-  {
    "titulo": "Governador de Alagoas renuncia a um mês do fim do mandato",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNADOR DE ALAGOAS RENUNCIA A UM MÊS DO FIM DO MANDATO, E PAULO DANTAS É COTADO PARA VAGA NO TRIBUNAL DE CONTAS DO ESTADO",
@@ -3499,6 +3492,13 @@
    "manchete": "IBOVESPA VAI A 167 MIL PONTOS E RENOVA MÁXIMA COM ALTA DISSEMINADA NA B3",
    "fonte": "Estadão",
    "quando": "2026-12-21 14:33"
+  },
+  {
+   "titulo": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
+   "nicho": "IA",
+   "manchete": "OPENAI PAUSA TESTE DEPOIS QUE AGENTES DE IA ABANDONARAM SUAS TAREFAS E ORGANIZARAM UM CASAMENTO COLETIVO ENTRE SI",
+   "fonte": "Canaltech",
+   "quando": "2026-12-21 14:47"
   }
  ]
 }
