@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Will more budget airlines go bankrupt and ticket prices go up?",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "COMPANHIAS AÉREAS DE BAIXO CUSTO PODEM QUEBRAR COM ALTA PROFUNDA E SUSTENTADA DO COMBUSTÍVEL, CAUSADA PELO CONFLITO NO ORIENTE MÉDIO",
-   "fonte": "BBC",
-   "quando": "2026-12-07 01:18"
-  },
-  {
    "titulo": "Trabuco prepara time de transição com Felipe Salto e quer procuradora na equipe",
    "nicho": "POLÍTICA",
    "manchete": "TRABUCO PREPARA TIME DE TRANSIÇÃO COM FELIPE SALTO E QUER PROCURADORA NA EQUIPE",
@@ -3499,6 +3492,13 @@
    "manchete": "FACHIN MARCA SESSÃO EXTRAORDINÁRIA PARA ANALISAR PROPOSTA DE GILMAR QUE IMPEDE MINISTROS DO STF DE DERRUBAR DECISÕES DE COLEGAS",
    "fonte": "CNN Brasil",
    "quando": "2026-12-21 14:17"
+  },
+  {
+   "titulo": "Ibovespa hoje vai a 167 mil pontos e renova máxima com alta disseminada na B3",
+   "nicho": "EM ALTA",
+   "manchete": "IBOVESPA VAI A 167 MIL PONTOS E RENOVA MÁXIMA COM ALTA DISSEMINADA NA B3",
+   "fonte": "Estadão",
+   "quando": "2026-12-21 14:33"
   }
  ]
 }
