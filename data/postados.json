@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "UK business secretary rejects calls for new law to regulate AI",
-   "nicho": "IA",
-   "manchete": "SECRETÁRIO DE NEGÓCIOS DO REINO UNIDO REJEITA PEDIDOS DE NOVA LEI PARA REGULAR A INTELIGÊNCIA ARTIFICIAL",
-   "fonte": "The Guardian",
-   "quando": "2026-12-06 21:18"
-  },
-  {
    "titulo": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
    "nicho": "PLANTÃO",
    "manchete": "GADI EISENKOT SE PREPARA PARA SER O PRÓXIMO PRIMEIRO-MINISTRO DE ISRAEL, E NETANYAHU CAMINHA PARA SER AFASTADO DO CARGO",
@@ -3499,6 +3492,13 @@
    "manchete": "25 AÇÕES SELECIONADAS PELA IA SUBIRAM MAIS DE 50% EM 2026, E 5 DELAS DOBRARAM DE VALOR",
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
    "quando": "2026-12-21 02:47"
+  },
+  {
+   "titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+   "nicho": "MERCADO",
+   "manchete": "STF PREPARA JULGAMENTO SOBRE EMENDAS IMPOSITIVAS, QUE OBRIGAM O GOVERNO A PAGAR OS RECURSOS INDICADOS POR DEPUTADOS E SENADORES",
+   "fonte": "Money Times",
+   "quando": "2026-12-21 10:17"
   }
  ]
 }
