@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "nicho": "CRIPTO",
-   "manchete": "IA PODE ESTAR ENCONTRANDO ATAQUES QUE A NSA JÁ CONHECIA, DIZEM CRIPTÓGRAFOS E POLÍTICOS; CRIPTO CORRE PARA SE DEFENDER",
-   "fonte": "Cointelegraph",
-   "quando": "2026-12-06 23:48"
-  },
-  {
    "titulo": "Aumento de preço do cigarro pode favorecer produto clandestino, diz AGU",
    "nicho": "POLÍTICA",
    "manchete": "AGU DIZ NO STF QUE AUMENTO DO PREÇO DO CIGARRO PODE FAVORECER PRODUTO CLANDESTINO, E DEFENDE POLÍTICA DE PREÇOS MÍNIMOS DO TABACO",
@@ -3499,6 +3492,13 @@
    "manchete": "PROJEÇÃO DE INFLAÇÃO PARA 2027 SOBE DE 5,32% PARA 5,38% NO FOCUS, E ECONOMISTAS PIORAM PREVISÕES PARA O PIB",
    "fonte": "Money Times",
    "quando": "2026-12-21 12:47"
+  },
+  {
+   "titulo": "ANÁLISE:divida",
+   "nicho": "ANÁLISE",
+   "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL CHEGA A 83,3% DO PIB EM OUT/2026, ALTA DE 11,6 PONTOS DESDE OS 71,7% DE DEZ/2022, ANTES DO GOVERNO LULA 3",
+   "fonte": "Banco Central",
+   "quando": "2026-12-21 13:17"
   }
  ]
 }
