@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA DIZ QUE VAI INTENSIFICAR CONVERSAS COM PARTIDOS ALIADOS NESTA SEMANA PARA FORMAR A ESPLANADA DO SEU QUARTO MANDATO",
-   "fonte": "g1",
-   "quando": "2026-12-06 19:18"
-  },
-  {
    "titulo": "Trabuco não basta: C6 Bank vê dólar a R$ 6 em 2027 e alerta para risco de disparada maior",
    "nicho": "MERCADO",
    "manchete": "C6 BANK REVISA DÓLAR DE FIM DE 2026 DE R$ 5,40 PARA R$ 5,50 E VÊ R$ 6 EM 2027, COM CONTAS PÚBLICAS INCERTAS E JUROS MAIS ALTOS NOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "CHINA E RÚSSIA DIFICILMENTE DEFENDERÃO CUBA COM FORÇA MILITAR, DIZEM ESPECIALISTAS, EM MEIO À PRESSÃO DOS EUA SOBRE A ILHA",
    "fonte": "Terra Brasil Notícias",
    "quando": "2026-12-20 23:48"
+  },
+  {
+   "titulo": "Cleitinho quer plebiscito sobre reajuste salarial do governador de MG",
+   "nicho": "POLÍTICA",
+   "manchete": "CLEITINHO QUER PLEBISCITO SOBRE REAJUSTE SALARIAL DO GOVERNADOR DE MG; BENEFÍCIOS DO CARGO ENTRAM NA MESMA PROPOSTA",
+   "fonte": "Poder360",
+   "quando": "2026-12-21 00:17"
   }
  ]
 }
