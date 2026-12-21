@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Em crise com Valdemar, Flávio Bolsonaro fala a aliados sobre planos de criar partido próprio",
-   "nicho": "EM ALTA",
-   "manchete": "EM CRISE COM VALDEMAR, FLÁVIO BOLSONARO FALA A ALIADOS SOBRE PLANOS DE CRIAR PARTIDO PRÓPRIO",
-   "fonte": "O GLOBO",
-   "quando": "2026-12-07 17:48"
-  },
-  {
    "titulo": "Liquidação da BMP afeta 105 operações de CRI, CRA e debêntures que somam R$ 8,1 bilhões",
    "nicho": "PLANTÃO",
    "manchete": "LIQUIDAÇÃO DA BMP, DECRETADA PELO BC APÓS PF APONTAR 'CLIENTES INVISÍVEIS', AFETA 105 OPERAÇÕES DE CRI, CRA E DEBÊNTURES QUE SOMAM R$ 8,1 BI",
@@ -3499,6 +3492,13 @@
    "manchete": "CSN BUSCA SAÍDA PARA EVITAR RECUPERAÇÃO JUDICIAL SOB PRESSÃO DA DÍVIDA",
    "fonte": "UOL Economia",
    "quando": "2026-12-21 23:17"
+  },
+  {
+   "titulo": "SpaceX lança Starship e recupera propulsor do foguete com braços mecânicos",
+   "nicho": "EM ALTA",
+   "manchete": "SPACEX LANÇA STARSHIP E RECUPERA PROPULSOR DO FOGUETE COM BRAÇOS MECÂNICOS",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-21 23:32"
   }
  ]
 }
