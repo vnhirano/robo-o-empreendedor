@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Liquidação da BMP afeta 105 operações de CRI, CRA e debêntures que somam R$ 8,1 bilhões",
-   "nicho": "PLANTÃO",
-   "manchete": "LIQUIDAÇÃO DA BMP, DECRETADA PELO BC APÓS PF APONTAR 'CLIENTES INVISÍVEIS', AFETA 105 OPERAÇÕES DE CRI, CRA E DEBÊNTURES QUE SOMAM R$ 8,1 BI",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-07 18:05"
-  },
-  {
    "titulo": "Bitcoin perde o patamar dos US$ 50 mil pressionado pela computação quântica; hora de abandonar as criptomoedas?",
    "nicho": "MERCADO",
    "manchete": "BITCOIN CAI PARA US$ 47 MIL, PERDE O PATAMAR DE US$ 50 MIL E ACUMULA QUEDA DE MAIS DE 20% EM UMA SEMANA, PRESSIONADO PELA COMPUTAÇÃO QUÂNTICA",
@@ -3499,6 +3492,13 @@
    "manchete": "SPACEX LANÇA STARSHIP E RECUPERA PROPULSOR DO FOGUETE COM BRAÇOS MECÂNICOS",
    "fonte": "UOL Notícias",
    "quando": "2026-12-21 23:32"
+  },
+  {
+   "titulo": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
+   "nicho": "CRIPTO",
+   "manchete": "ESPOSA DO 'FARAÓ DOS BITCOINS' É LIBERADA DA PRISÃO EM MENOS DE UMA HORA E NÃO PRECISA ENTREGAR SALDO DE BITCOIN",
+   "fonte": "Livecoins",
+   "quando": "2026-12-21 23:48"
   }
  ]
 }
