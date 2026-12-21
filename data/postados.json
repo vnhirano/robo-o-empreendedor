@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Aumento de preço do cigarro pode favorecer produto clandestino, diz AGU",
-   "nicho": "POLÍTICA",
-   "manchete": "AGU DIZ NO STF QUE AUMENTO DO PREÇO DO CIGARRO PODE FAVORECER PRODUTO CLANDESTINO, E DEFENDE POLÍTICA DE PREÇOS MÍNIMOS DO TABACO",
-   "fonte": "Poder360",
-   "quando": "2026-12-07 00:17"
-  },
-  {
    "titulo": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CAÇA F-16 DOS EUA PERTO DE ORMUZ FOI DERRUBADO POR OUTRO AVIÃO AMERICANO, POR 'MIRA INCORRETA', SEGUNDO AVALIAÇÃO PRELIMINAR DE MILITARES AMERICANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL CHEGA A 83,3% DO PIB EM OUT/2026, ALTA DE 11,6 PONTOS DESDE OS 71,7% DE DEZ/2022, ANTES DO GOVERNO LULA 3",
    "fonte": "Banco Central",
    "quando": "2026-12-21 13:17"
+  },
+  {
+   "titulo": "Veja quais impostos aumentaram desde o segundo turno das eleições e como a conta chega ao consumidor",
+   "nicho": "POLÍTICA",
+   "manchete": "IMPOSTOS SOBEM DESDE O SEGUNDO TURNO DAS ELEIÇÕES, E O ESTADÃO MOSTRA QUAIS SÃO E COMO A CONTA CHEGA AO CONSUMIDOR",
+   "fonte": "Estadão",
+   "quando": "2026-12-21 13:47"
   }
  ]
 }
