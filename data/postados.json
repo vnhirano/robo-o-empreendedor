@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Zelensky diz aceitar mediação de Lula para encontro com Putin",
-   "nicho": "EM ALTA",
-   "manchete": "ZELENSKY DIZ QUE ACEITA MEDIAÇÃO DE LULA PARA UM ENCONTRO COM PUTIN",
-   "fonte": "Terra",
-   "quando": "2026-12-07 15:19"
-  },
-  {
    "titulo": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
    "nicho": "PLANTÃO",
    "manchete": "NOVO PACOTE FISCAL DO GOVERNO PREVÊ TAXAÇÃO DAS BIG TECHS E AUMENTO DA CSLL PARA BANCOS, COM ANÚNCIO MARCADO PARA ESTA TARDE",
@@ -3499,6 +3492,13 @@
    "manchete": "RÚSSIA INTENSIFICA ATAQUES MORTAIS CONTRA ZAPORIJIA, A GRANDE CIDADE UCRANIANA MAIS PRÓXIMA DA LINHA DE FRENTE",
    "fonte": "BBC",
    "quando": "2026-12-21 20:32"
+  },
+  {
+   "titulo": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "SOBREVIVENTES VOLTAM A CIDADE DO SUDÃO EM MEIO A ALEGAÇÕES DE QUE RSF ENVENENOU A ÁGUA; INVESTIGAÇÕES APONTAM ENVENENAMENTO DELIBERADO LIGADO A MORTES",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-21 20:48"
   }
  ]
 }
