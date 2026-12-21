@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trabuco não basta: C6 Bank vê dólar a R$ 6 em 2027 e alerta para risco de disparada maior",
-   "nicho": "MERCADO",
-   "manchete": "C6 BANK REVISA DÓLAR DE FIM DE 2026 DE R$ 5,40 PARA R$ 5,50 E VÊ R$ 6 EM 2027, COM CONTAS PÚBLICAS INCERTAS E JUROS MAIS ALTOS NOS EUA",
-   "fonte": "Money Times",
-   "quando": "2026-12-06 19:48"
-  },
-  {
    "titulo": "Presidente da Stellantis defende cotas para frear invasão de carros chineses",
    "nicho": "AUTOMOTIVO",
    "manchete": "PRESIDENTE DA STELLANTIS DEFENDE COTAS PARA FREAR CARROS CHINESES E QUESTIONA SE AINDA COMPENSA FABRICAR NO BRASIL POR CAUSA DO IMPOSTO SELETIVO",
@@ -3499,6 +3492,13 @@
    "manchete": "CLEITINHO QUER PLEBISCITO SOBRE REAJUSTE SALARIAL DO GOVERNADOR DE MG; BENEFÍCIOS DO CARGO ENTRAM NA MESMA PROPOSTA",
    "fonte": "Poder360",
    "quando": "2026-12-21 00:17"
+  },
+  {
+   "titulo": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "ARAGHCHI DIZ QUE IRANIANOS 'NÃO VÃO SE AJOELHAR' DIANTE DAS SANÇÕES DOS EUA; DOIS NOVOS PETROLEIROS ATINGEM MINAS E PEGAM FOGO NO ESTREITO DE ORMUZ",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-21 00:48"
   }
  ]
 }
