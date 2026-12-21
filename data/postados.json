@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "É oficial: AMD confirma renderização por IA para brigar com o DLSS 5 da NVIDIA",
-   "nicho": "IA",
-   "manchete": "AMD CONFIRMA RENDERIZAÇÃO POR IA PARA BRIGAR COM O DLSS 5 DA NVIDIA, MAS A TECNOLOGIA DA RIVAL ESTÁ EM MENOS DE CINCO JOGOS",
-   "fonte": "Canaltech",
-   "quando": "2026-12-07 14:48"
-  },
-  {
    "titulo": "Zelensky diz aceitar mediação de Lula para encontro com Putin",
    "nicho": "EM ALTA",
    "manchete": "ZELENSKY DIZ QUE ACEITA MEDIAÇÃO DE LULA PARA UM ENCONTRO COM PUTIN",
@@ -3499,6 +3492,13 @@
    "manchete": "MENDONÇA AUTORIZA ABERTURA DE INQUÉRITO CONTRA HUGO MOTTA NO CASO MASTER",
    "fonte": "UOL Notícias",
    "quando": "2026-12-21 20:17"
+  },
+  {
+   "titulo": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "RÚSSIA INTENSIFICA ATAQUES MORTAIS CONTRA ZAPORIJIA, A GRANDE CIDADE UCRANIANA MAIS PRÓXIMA DA LINHA DE FRENTE",
+   "fonte": "BBC",
+   "quando": "2026-12-21 20:32"
   }
  ]
 }
