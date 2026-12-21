@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo Trump destina US$ 300 milhões do TikTok a obras em Washington",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO TRUMP DESTINA US$ 300 MILHÕES DO TIKTOK A OBRAS EM WASHINGTON, COM RECURSOS DE ACORDO SOBRE PRIVACIDADE INFANTIL",
-   "fonte": "Poder360",
-   "quando": "2026-12-07 16:02"
-  },
-  {
    "titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
    "nicho": "POLÍTICA",
    "manchete": "NOVA ETAPA DO AJUSTE FISCAL DE LULA LIMITA ALTA REAL DOS GASTOS A 2%, PROÍBE NOVAS VINCULAÇÕES DE RECEITAS E CORTA 30% DAS EMENDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "PETRÓLEO FECHA EM ALTA COM MERCADO DIVIDIDO ENTRE EXCESSO DE OFERTA NO PRÓXIMO ANO E ATAQUES A PETROLEIROS NO ORIENTE MÉDIO",
    "fonte": "g1",
    "quando": "2026-12-21 21:17"
+  },
+  {
+   "titulo": "Criptomoeda ONDO despenca 18% após mãe de fundador morto vencer disputa judicial por controle da empresa",
+   "nicho": "CRIPTO",
+   "manchete": "TOKEN ONDO DESPENCA 18% DEPOIS QUE MÃE DE FUNDADOR MORTO VENCE DISPUTA JUDICIAL E PASSA A DISPUTAR O CONTROLE DA EMPRESA",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2026-12-21 21:48"
   }
  ]
 }
