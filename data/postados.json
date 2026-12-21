@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Valdemar viaja aos EUA para encontrar Eduardo Bolsonaro e tentar apaziguar crise no PL",
-   "nicho": "EM ALTA",
-   "manchete": "VALDEMAR VIAJA AOS EUA PARA ENCONTRAR EDUARDO BOLSONARO E TENTAR APAZIGUAR CRISE NO PL",
-   "fonte": "O GLOBO",
-   "quando": "2026-12-07 14:17"
-  },
-  {
    "titulo": "É oficial: AMD confirma renderização por IA para brigar com o DLSS 5 da NVIDIA",
    "nicho": "IA",
    "manchete": "AMD CONFIRMA RENDERIZAÇÃO POR IA PARA BRIGAR COM O DLSS 5 DA NVIDIA, MAS A TECNOLOGIA DA RIVAL ESTÁ EM MENOS DE CINCO JOGOS",
@@ -3499,6 +3492,13 @@
    "manchete": "VOTAÇÃO DA REGULAMENTAÇÃO DA INTELIGÊNCIA ARTIFICIAL NA CÂMARA É ADIADA PARA FEVEREIRO DE 2027",
    "fonte": "g1",
    "quando": "2026-12-21 19:48"
+  },
+  {
+   "titulo": "Fabio Serapião: Mendonça autoriza abertura de inquérito contra Hugo Motta no caso Master",
+   "nicho": "PLANTÃO",
+   "manchete": "MENDONÇA AUTORIZA ABERTURA DE INQUÉRITO CONTRA HUGO MOTTA NO CASO MASTER",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-21 20:17"
   }
  ]
 }
