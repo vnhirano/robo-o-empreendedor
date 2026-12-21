@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Alesp propõe não reajustar salários de Tarcísio e deputados para 2027",
-   "nicho": "EM ALTA",
-   "manchete": "ALESP PROPÕE NÃO REAJUSTAR SALÁRIOS DE TARCÍSIO E DEPUTADOS PARA 2027",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-07 13:17"
-  },
-  {
    "titulo": "Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo",
    "nicho": "MERCADO",
    "manchete": "IBOVESPA ABRE ESTÁVEL E MERCADO ESPERA O SEGUNDO PACOTE DE AJUSTE FISCAL DO GOVERNO",
@@ -3499,6 +3492,13 @@
    "manchete": "MOTTA CONFIRMA QUE SIMPLES NACIONAL E PL DA MISOGINIA FICAM PARA 2027, E COBRA COMPENSAÇÃO FISCAL PARA AMPLIAR O REGIME",
    "fonte": "Poder360",
    "quando": "2026-12-21 18:49"
+  },
+  {
+   "titulo": "ANÁLISE:inflacao",
+   "nicho": "ANÁLISE",
+   "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ANTE 4,46% EM NOV/2025 E ABAIXO DOS 5,79% DE DEZ/2022",
+   "fonte": "Banco Central",
+   "quando": "2026-12-21 19:17"
   }
  ]
 }
