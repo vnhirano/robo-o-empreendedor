@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "nicho": "IA",
-   "manchete": "PROCURADOR-GERAL DOS EUA APARECE EM VÁRIOS PROGRAMAS DE DOMINGO PARA DEFENDER A NVIDIA E DIZ QUE A EMPRESA NÃO COMETEU CRIMES",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-06 20:48"
-  },
-  {
    "titulo": "UK business secretary rejects calls for new law to regulate AI",
    "nicho": "IA",
    "manchete": "SECRETÁRIO DE NEGÓCIOS DO REINO UNIDO REJEITA PEDIDOS DE NOVA LEI PARA REGULAR A INTELIGÊNCIA ARTIFICIAL",
@@ -3499,6 +3492,13 @@
    "manchete": "VENDAS DE ELÉTRICOS DISPARAM QUASE 50% NO CANADÁ ATÉ O 3º TRIMESTRE E JÁ SÃO UM EM CADA SETE CARROS NOVOS EMPLACADOS",
    "fonte": "Electrek",
    "quando": "2026-12-21 01:48"
+  },
+  {
+   "titulo": "2026 até agora: 25 ações selecionadas pela IA subiram mais de 50%, 5 dobraram de valor - Investing.com Brasil",
+   "nicho": "MERCADO",
+   "manchete": "25 AÇÕES SELECIONADAS PELA IA SUBIRAM MAIS DE 50% EM 2026, E 5 DELAS DOBRARAM DE VALOR",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "quando": "2026-12-21 02:47"
   }
  ]
 }
