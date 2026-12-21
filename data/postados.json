@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Painel: De olho em novo ajuste fiscal, governo adia urgência de projeto contra bets",
-   "nicho": "EM ALTA",
-   "manchete": "GOVERNO ADIA URGÊNCIA DO PROJETO CONTRA AS BETS, DE OLHO EM NOVO AJUSTE FISCAL",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-07 17:17"
-  },
-  {
    "titulo": "Em crise com Valdemar, Flávio Bolsonaro fala a aliados sobre planos de criar partido próprio",
    "nicho": "EM ALTA",
    "manchete": "EM CRISE COM VALDEMAR, FLÁVIO BOLSONARO FALA A ALIADOS SOBRE PLANOS DE CRIAR PARTIDO PRÓPRIO",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO EMPURRA PARA 2027 FIM DA REELEIÇÃO E MAIORIDADE PENAL, ALÉM DA REGULAMENTAÇÃO DA IA E DA PAUTA DA MISOGINIA",
    "fonte": "g1",
    "quando": "2026-12-21 22:48"
+  },
+  {
+   "titulo": "Mônica Scaramuzzo: Sob pressão da dívida, CSN busca saída para evitar recuperação judicial",
+   "nicho": "PLANTÃO",
+   "manchete": "CSN BUSCA SAÍDA PARA EVITAR RECUPERAÇÃO JUDICIAL SOB PRESSÃO DA DÍVIDA",
+   "fonte": "UOL Economia",
+   "quando": "2026-12-21 23:17"
   }
  ]
 }
