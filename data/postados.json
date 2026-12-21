@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Presidente do BB diz que banco melhorará resultados até 1º tri de 2027",
-   "nicho": "POLÍTICA",
-   "manchete": "LUCRO DO BANCO DO BRASIL CAI 66,5% NO 3º TRIMESTRE, E PRESIDENTE SÓ PROMETE MELHORA ATÉ O 1º TRI DE 2027",
-   "fonte": "Poder360",
-   "quando": "2026-12-06 23:03"
-  },
-  {
    "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
    "nicho": "POLÍTICA",
    "manchete": "TRABUCO DEVE SINALIZAR QUE PEC DE AJUSTE NÃO ESGOTA AS MEDIDAS FISCAIS E GOVERNO PREPARA CONSELHO FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "NÚMERO DE FÁBRICAS DE CARROS OCIOSAS NA CHINA SUPERA O TOTAL DE UNIDADES DA EUROPA",
    "fonte": "Estadão",
    "quando": "2026-12-21 11:48"
+  },
+  {
+   "titulo": "Corolla XEi ganha desconto de até R$ 19 mil para não perder o trono para o BYD King",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "COROLLA CAI PARA R$ 169.990 E GANHA DESCONTO DE ATÉ R$ 19 MIL PARA NÃO PERDER O POSTO PARA O BYD KING",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-21 12:18"
   }
  ]
 }
