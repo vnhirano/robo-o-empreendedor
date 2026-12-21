@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Houthi drone strikes iconic Riyadh tower",
-   "nicho": "PLANTÃO",
-   "manchete": "DRONE DOS HOUTHIS ATINGE A TORRE FAISALIAH, UM DOS CARTÕES-POSTAIS DE RIAD, E PETROLEIROS PEGAM FOGO EM ORMUZ",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-06 22:47"
-  },
-  {
    "titulo": "Presidente do BB diz que banco melhorará resultados até 1º tri de 2027",
    "nicho": "POLÍTICA",
    "manchete": "LUCRO DO BANCO DO BRASIL CAI 66,5% NO 3º TRIMESTRE, E PRESIDENTE SÓ PROMETE MELHORA ATÉ O 1º TRI DE 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "BC LIMITA A R$ 7.000 O USO DE DINHEIRO RECEBIDO À NOITE E NOS FINS DE SEMANA, COM VIGÊNCIA EM MARÇO DE 2027 PARA PESSOAS FÍSICAS",
    "fonte": "Poder360",
    "quando": "2026-12-21 11:17"
+  },
+  {
+   "titulo": "China: número de fábricas ociosas de carros supera o total de unidades da Europa",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "NÚMERO DE FÁBRICAS DE CARROS OCIOSAS NA CHINA SUPERA O TOTAL DE UNIDADES DA EUROPA",
+   "fonte": "Estadão",
+   "quando": "2026-12-21 11:48"
   }
  ]
 }
