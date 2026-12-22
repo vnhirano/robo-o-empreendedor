@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mercado Livre estima gastos de até R$ 1,5 bi com taxa das big techs",
-   "nicho": "POLÍTICA",
-   "manchete": "MERCADO LIVRE ESTIMA GASTOS DE ATÉ R$ 1,5 BI COM TAXA DAS BIG TECHS E DIZ QUE A CONTA PODE SUBIR O PREÇO PARA O CONSUMIDOR",
-   "fonte": "Poder360",
-   "quando": "2026-12-08 23:32"
-  },
-  {
    "titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA APROVA URGÊNCIA DO PACOTE FISCAL QUE CRIA IMPOSTO SOBRE FATURAMENTO DAS BIG TECHS, POR 318 VOTOS A 153",
@@ -3499,6 +3492,13 @@
    "manchete": "JUSTIÇA MANDA EXTRAIR CHAVES DE CRIPTO APÓS ACHAR R$ 2 MILHÕES EM GOLPE DE FALSAS DOAÇÕES NO DF; STF REJEITA PEDIDO DA DEFESA",
    "fonte": "Livecoins",
    "quando": "2026-12-22 15:48"
+  },
+  {
+   "titulo": "Galaxy Digital terá que pagar US$ 100 milhões por desistir de comprar a BitGo",
+   "nicho": "CRIPTO",
+   "manchete": "JUSTIÇA DOS EUA MANDA GALAXY DIGITAL PAGAR US$ 100 MILHÕES POR DESISTIR DE COMPRAR A BITGO",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2026-12-22 16:17"
   }
  ]
 }
