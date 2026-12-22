@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Prefeito de Rio Bonito é morto a tiros em ciclovia",
-   "nicho": "POLÍTICA",
-   "manchete": "PREFEITO DE RIO BONITO, MARCOS ABRAHÃO, É MORTO A TIROS EM CICLOVIA",
-   "fonte": "Poder360",
-   "quando": "2026-12-09 11:17"
-  },
-  {
    "titulo": "Cosan (CSAN3) coloca R$ 3,4 bilhões no bolso com venda de fatia da Rumo (RAIL3) para gigante chinesa; veja detalhes",
    "nicho": "MERCADO",
    "manchete": "COSAN VENDE 10% DA RUMO PARA A COFCO INTERNATIONAL BRASIL, DA CHINA, E COLOCA R$ 3,4 BI NO CAIXA PARA ALIVIAR DÍVIDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA PAGOU R$ 170 MIL EM VIAGENS A MOVIMENTO QUE INVADIU MERCADOS",
    "fonte": "Poder360",
    "quando": "2026-12-22 20:32"
+  },
+  {
+   "titulo": "Magazine Luiza (MGLU3) renegocia dívida de R$ 2 bilhões e adia vencimento",
+   "nicho": "MERCADO",
+   "manchete": "MAGAZINE LUIZA RENEGOCIA DÍVIDA DE R$ 2 BI E EMPURRA O VENCIMENTO DE OUTUBRO DE 2028 PARA OUTUBRO DE 2030",
+   "fonte": "Money Times",
+   "quando": "2026-12-22 20:48"
   }
  ]
 }
