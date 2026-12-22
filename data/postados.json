@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Entenda a briga na direita que envolve Eduardo Bolsonaro, Nikolas e Valdemar",
-   "nicho": "POLÍTICA",
-   "manchete": "BRIGA PÚBLICA NA DIREITA ENVOLVE EDUARDO BOLSONARO, NIKOLAS FERREIRA E VALDEMAR COSTA NETO E COMEÇOU EM DEZEMBRO",
-   "fonte": "g1",
-   "quando": "2026-12-08 18:17"
-  },
-  {
    "titulo": "Mercado vê ajuste de R$ 100 bilhões inflado pelo governo",
    "nicho": "POLÍTICA",
    "manchete": "XP DIZ QUE AJUSTE DE R$ 100 BI DO GOVERNO ESTÁ INFLADO E PROJETA IMPACTO REAL DE R$ 73,5 BI",
@@ -3499,6 +3492,13 @@
    "manchete": "MENDONÇA PEDE VISTA E SUSPENDE JULGAMENTO SOBRE RESTRINGIR DECISÕES INDIVIDUAIS DO STF; PLACAR ESTÁ 1 A 1",
    "fonte": "g1",
    "quando": "2026-12-22 11:17"
+  },
+  {
+   "titulo": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "JAPÃO LANÇA REFORMA DE DEFESA DE US$ 410 BI EM MEIO A DESAFIOS MILITARES CRESCENTES NA ÁSIA-PACÍFICO",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-22 11:47"
   }
  ]
 }
