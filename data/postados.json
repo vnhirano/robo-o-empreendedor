@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PEC é para cortar 30% de todas as emendas; definição de como vai ser cabe ao Congresso, diz Durigan",
-   "nicho": "MERCADO",
-   "manchete": "PEC DO GOVERNO CORTA 30% DE TODAS AS EMENDAS PARLAMENTARES, MAS A FORMA DO CORTE FICA COM O CONGRESSO, DIZ DURIGAN",
-   "fonte": "Money Times",
-   "quando": "2026-12-09 02:17"
-  },
-  {
    "titulo": "The Federal Reserve is poised to hike interest rates for the second time this year",
    "nicho": "PLANTÃO",
    "manchete": "FED SE PREPARA PARA SUBIR OS JUROS PELA SEGUNDA VEZ NO ANO, E A DÚVIDA AGORA É QUANTO MAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "FÁBRICA DA VOLVO VAI PARA AS MÃOS DA DONA CHINESA APÓS ROMBO DE R$ 3 BILHÕES E CORTE DE 2.500 EMPREGOS",
    "fonte": "AutoPapo",
    "quando": "2026-12-22 18:18"
+  },
+  {
+   "titulo": "2026 in EVs: the year the US gave up while the world went electric",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "ELÉTRICOS SOBEM A 6,4% DAS VENDAS NOS EUA NO 3º TRI, ANTE 7,8% EM 2025, ENQUANTO A CHINA JÁ ESTÁ EM 41% DO MERCADO",
+   "fonte": "Electrek",
+   "quando": "2026-12-22 18:48"
   }
  ]
 }
