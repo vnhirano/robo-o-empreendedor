@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Maioridade penal vai a plenário na 4ª feira, apesar do PT, diz relator",
-   "nicho": "POLÍTICA",
-   "manchete": "MAIORIDADE PENAL VAI A PLENÁRIO NA QUARTA, APESAR DA RESISTÊNCIA DO PT, E RELATOR DIZ TER VOTOS PARA APROVAR NA COMISSÃO ESPECIAL NESTA TERÇA",
-   "fonte": "Poder360",
-   "quando": "2026-12-08 15:24"
-  },
-  {
    "titulo": "Moraes autoriza que deputado eleito integre defesa de Bolsonaro, mas proíbe visitas ao ex-presidente",
    "nicho": "POLÍTICA",
    "manchete": "MORAES AUTORIZA DEPUTADO ELEITO VITOR HUGO A INTEGRAR DEFESA DE BOLSONARO, MAS PROÍBE VISITAS AO EX-PRESIDENTE",
@@ -3499,6 +3492,13 @@
    "manchete": "INCIDENTES CIBERNÉTICOS EM BANCOS DA EUROPA DOBRAM, E BCE ALERTA QUE IA E CRIPTO AMPLIAM OS RISCOS",
    "fonte": "Cointelegraph",
    "quando": "2026-12-22 00:48"
+  },
+  {
+   "titulo": "Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação",
+   "nicho": "ECONOMIA",
+   "manchete": "UE OFICIALIZA VETO À CARNE DO BRASIL A PARTIR DE SETEMBRO, E ALCOLUMBRE CHAMA A RESTRIÇÃO DE 'INJUSTIFICÁVEL' E DEFENDE REAÇÃO DO PAÍS",
+   "fonte": "g1",
+   "quando": "2026-12-22 01:17"
   }
  ]
 }
