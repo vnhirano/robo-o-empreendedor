@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "DPU diz que Moraes agiu como delegado e tenta anular ação do 8/1",
-   "nicho": "POLÍTICA",
-   "manchete": "DPU DIZ QUE MORAES AGIU COMO DELEGADO E TENTA ANULAR AÇÃO DO 8/1, PEDINDO AFASTAMENTO DO MINISTRO DO JULGAMENTO",
-   "fonte": "Poder360",
-   "quando": "2026-12-08 18:02"
-  },
-  {
    "titulo": "Entenda a briga na direita que envolve Eduardo Bolsonaro, Nikolas e Valdemar",
    "nicho": "POLÍTICA",
    "manchete": "BRIGA PÚBLICA NA DIREITA ENVOLVE EDUARDO BOLSONARO, NIKOLAS FERREIRA E VALDEMAR COSTA NETO E COMEÇOU EM DEZEMBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "PREFEITO DE MARINGÁ TEM 63,4% DE APROVAÇÃO, MAS 33,4% NÃO APROVAM A GESTÃO DE SILVIO BARROS (PP)",
    "fonte": "Poder360",
    "quando": "2026-12-22 10:49"
+  },
+  {
+   "titulo": "Mendonça pede vista e suspende julgamento para restringir decisões individuais; placar está 1x1",
+   "nicho": "POLÍTICA",
+   "manchete": "MENDONÇA PEDE VISTA E SUSPENDE JULGAMENTO SOBRE RESTRINGIR DECISÕES INDIVIDUAIS DO STF; PLACAR ESTÁ 1 A 1",
+   "fonte": "g1",
+   "quando": "2026-12-22 11:17"
   }
  ]
 }
