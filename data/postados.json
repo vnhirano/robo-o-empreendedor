@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-   "nicho": "MERCADO",
-   "manchete": "ANALISTA DIZ QUE AÇÕES DA TESLA PODEM CAIR MAIS 26% COM FUSÃO COM A SPACEX DESCARTADA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-09 01:47"
-  },
-  {
    "titulo": "PEC é para cortar 30% de todas as emendas; definição de como vai ser cabe ao Congresso, diz Durigan",
    "nicho": "MERCADO",
    "manchete": "PEC DO GOVERNO CORTA 30% DE TODAS AS EMENDAS PARLAMENTARES, MAS A FORMA DO CORTE FICA COM O CONGRESSO, DIZ DURIGAN",
@@ -3499,6 +3492,13 @@
    "manchete": "PREOCUPAÇÃO DOS BRASILEIROS COM A INFLAÇÃO SOBE PARA 32% E OTIMISMO PÓS-ELEIÇÃO PERDE FORÇA, DIZ IPSOS-IPEC",
    "fonte": "g1",
    "quando": "2026-12-22 18:03"
+  },
+  {
+   "titulo": "Fábrica da Volvo vai parar nas mãos da dona chinesa após rombo de R$ 3 bilhões",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "FÁBRICA DA VOLVO VAI PARA AS MÃOS DA DONA CHINESA APÓS ROMBO DE R$ 3 BILHÕES E CORTE DE 2.500 EMPREGOS",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-22 18:18"
   }
  ]
 }
