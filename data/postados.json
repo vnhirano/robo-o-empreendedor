@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso dos EUA rejeita renomear Departamento de Defesa",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO DOS EUA DIZ NÃO A TRUMP E REJEITA RENOMEAR O PENTÁGONO PARA DEPARTAMENTO DE GUERRA",
-   "fonte": "Poder360",
-   "quando": "2026-12-09 10:32"
-  },
-  {
    "titulo": "Toyota investe US$ 3 bi na Argentina e no Brasil e quer exportar para além do Mercosul",
    "nicho": "AUTOMOTIVO",
    "manchete": "TOYOTA VAI INVESTIR US$ 3 BI NA ARGENTINA E NO BRASIL E QUER EXPORTAR PARA ALÉM DO MERCOSUL",
@@ -3499,6 +3492,13 @@
    "manchete": "FS INICIA OPERAÇÃO DA QUARTA USINA DE ETANOL DE MILHO COM INVESTIMENTO DE R$ 2 BILHÕES E CAPACIDADE DE 580 MILHÕES DE LITROS POR ANO",
    "fonte": "Money Times",
    "quando": "2026-12-22 19:48"
+  },
+  {
+   "titulo": "Oil prices up more than 3% on escalating Middle East attacks",
+   "nicho": "PLANTÃO",
+   "manchete": "PETRÓLEO SOBE MAIS DE 3% COM ATAQUES NO ORIENTE MÉDIO E BRENT CHEGA A US$ 94 ÀS VÉSPERAS DO NATAL",
+   "fonte": "Reuters",
+   "quando": "2026-12-22 20:17"
   }
  ]
 }
