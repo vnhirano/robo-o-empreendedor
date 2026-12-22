@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "The Federal Reserve is poised to hike interest rates for the second time this year",
-   "nicho": "PLANTÃO",
-   "manchete": "FED SE PREPARA PARA SUBIR OS JUROS PELA SEGUNDA VEZ NO ANO, E A DÚVIDA AGORA É QUANTO MAIS",
-   "fonte": "NBC News",
-   "quando": "2026-12-09 02:47"
-  },
-  {
    "titulo": "Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal",
    "nicho": "PLANTÃO",
    "manchete": "JUROS DEVEM SEGUIR EM 13,75% AO ANO, MESMO NÍVEL DO INÍCIO DO GOVERNO LULA, COM COPOM DECIDINDO HOJE EM MEIO AO DEBATE SOBRE AJUSTE FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "ELÉTRICOS SOBEM A 6,4% DAS VENDAS NOS EUA NO 3º TRI, ANTE 7,8% EM 2025, ENQUANTO A CHINA JÁ ESTÁ EM 41% DO MERCADO",
    "fonte": "Electrek",
    "quando": "2026-12-22 18:48"
+  },
+  {
+   "titulo": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito ao eleitor de centro-direita'",
+   "nicho": "POLÍTICA",
+   "manchete": "PRESIDENTE DO REPUBLICANOS DIZ QUE RECUSOU CONVITE PARA SER MINISTRO DE LULA 'POR RESPEITO AO ELEITOR DE CENTRO-DIREITA'",
+   "fonte": "g1",
+   "quando": "2026-12-22 19:19"
   }
  ]
 }
