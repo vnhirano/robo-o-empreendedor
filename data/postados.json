@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Pimenta defende cobrar IR de produtores do agro em ajuste fiscal",
-   "nicho": "POLÍTICA",
-   "manchete": "PIMENTA DEFENDE COBRAR IR DOS PRODUTORES DO AGRO NO AJUSTE FISCAL E DIZ SER 'CONSTRANGEDOR' QUE O SETOR RURAL REJEITE O IRPF",
-   "fonte": "Poder360",
-   "quando": "2026-12-09 00:17"
-  },
-  {
    "titulo": "Marinho critica pacote fiscal e cobra ajuste de contas dos 3 Poderes",
    "nicho": "POLÍTICA",
    "manchete": "MARINHO CRITICA PACOTE FISCAL DE LULA E COBRA AJUSTE DE CONTAS DOS 3 PODERES: GOVERNO AUMENTA IMPOSTO EM VEZ DE CORTAR GASTO",
@@ -3499,6 +3492,13 @@
    "manchete": "CFTC PROCESSA A CALIFÓRNIA POR CAUSA DA KALSHI E SOBE PARA MAIS UM ESTADO NA LISTA DE BRIGAS DA AGÊNCIA",
    "fonte": "CoinDesk",
    "quando": "2026-12-22 16:48"
+  },
+  {
+   "titulo": "FGV: Ceia de Natal sobe 10,99% e supera inflação de itens natalinos",
+   "nicho": "ECONOMIA",
+   "manchete": "CEIA DE NATAL SOBE 10,99% E SUPERA A INFLAÇÃO DOS ITENS NATALINOS, SEGUNDO LEVANTAMENTO DA FGV",
+   "fonte": "UOL Economia",
+   "quando": "2026-12-22 17:18"
   }
  ]
 }
