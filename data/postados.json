@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "New York City Council to consider prediction market bills at Dec. 14 hearing",
-   "nicho": "MERCADO",
-   "manchete": "EM NOVA YORK, TRADERS INDIVIDUAIS PERDEM DINHEIRO NA KALSHI NO TOTAL ENQUANTO INSTITUIÇÕES LUCRAM, E CONSELHO DA CIDADE DISCUTE MERCADOS DE PREVISÃO EM 14 DE DEZEMBRO",
-   "fonte": "CNBC",
-   "quando": "2026-12-07 18:48"
-  },
-  {
    "titulo": "Maioridade penal vai a plenário na 4ª feira, apesar do PT, diz relator",
    "nicho": "POLÍTICA",
    "manchete": "MAIORIDADE PENAL VAI A PLENÁRIO NA QUARTA, APESAR DA RESISTÊNCIA DO PT, E RELATOR DIZ TER VOTOS PARA APROVAR NA COMISSÃO ESPECIAL NESTA TERÇA",
@@ -3499,6 +3492,13 @@
    "manchete": "CONGRESSO DOS EUA APROVA PROIBIÇÃO DE APOSTAS EM MERCADOS DE PREVISÃO SOBRE GUERRA E MORTE, E PROJETO VAI PARA A MESA DE TRUMP",
    "fonte": "Cointelegraph",
    "quando": "2026-12-22 00:17"
+  },
+  {
+   "titulo": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "nicho": "CRIPTO",
+   "manchete": "INCIDENTES CIBERNÉTICOS EM BANCOS DA EUROPA DOBRAM, E BCE ALERTA QUE IA E CRIPTO AMPLIAM OS RISCOS",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-22 00:48"
   }
  ]
 }
