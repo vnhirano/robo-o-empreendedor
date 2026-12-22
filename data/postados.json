@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
-   "nicho": "PLANTÃO",
-   "manchete": "COMISSÃO DA CÂMARA APROVA REDUÇÃO DA MAIORIDADE PENAL PARA 16 ANOS, E TEXTO VAI AO PLENÁRIO",
-   "fonte": "Agência Brasil",
-   "quando": "2026-12-08 23:17"
-  },
-  {
    "titulo": "Mercado Livre estima gastos de até R$ 1,5 bi com taxa das big techs",
    "nicho": "POLÍTICA",
    "manchete": "MERCADO LIVRE ESTIMA GASTOS DE ATÉ R$ 1,5 BI COM TAXA DAS BIG TECHS E DIZ QUE A CONTA PODE SUBIR O PREÇO PARA O CONSUMIDOR",
@@ -3499,6 +3492,13 @@
    "manchete": "CARLOS BOLSONARO DIZ QUE FLÁVIO FOI 'ABANDONADO' POR ALIADOS, EM MEIO A OPERAÇÃO DA PF QUE MIRA O IRMÃO",
    "fonte": "Poder360",
    "quando": "2026-12-22 15:18"
+  },
+  {
+   "titulo": "Justiça manda extrair chaves de criptomoedas após achar R$ 2 milhões em golpe de falsas doações no DF e STF rejeita pedido de defesa",
+   "nicho": "CRIPTO",
+   "manchete": "JUSTIÇA MANDA EXTRAIR CHAVES DE CRIPTO APÓS ACHAR R$ 2 MILHÕES EM GOLPE DE FALSAS DOAÇÕES NO DF; STF REJEITA PEDIDO DA DEFESA",
+   "fonte": "Livecoins",
+   "quando": "2026-12-22 15:48"
   }
  ]
 }
