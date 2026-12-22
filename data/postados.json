@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Entidades veem perdas para Educação com medida do pacote fiscal; governo aponta impacto de R$ 32 bilhões até 2030",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO ADMITE IMPACTO DE R$ 32 BI NA EDUCAÇÃO ATÉ 2030 COM MEDIDA DO PACOTE FISCAL, E ENTIDADES DO SETOR APONTAM PERDAS",
-   "fonte": "g1",
-   "quando": "2026-12-08 19:17"
-  },
-  {
    "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
    "nicho": "POLÍTICA",
    "manchete": "PROJETO QUE PUNE BANCOS QUE NEGAREM SERVIÇOS A POLÍTICOS INVESTIGADOS PODE COLOCAR BRASIL NA 'LISTA CINZA' DO GAFI",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA REVOGAM VISTOS PARA CONTER AVANÇO DA CHINA NA AMÉRICA LATINA",
    "fonte": "Poder360",
    "quando": "2026-12-22 12:17"
+  },
+  {
+   "titulo": "Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje",
+   "nicho": "PLANTÃO",
+   "manchete": "CASAS BAHIA REPORTA PREJUÍZO DE R$ 4,5 BI NO 3º TRI, COM 299 LOJAS A MENOS, E APRESENTA PLANO DE RECUPERAÇÃO JUDICIAL",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-22 12:47"
   }
  ]
 }
