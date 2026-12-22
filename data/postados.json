@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
-   "nicho": "POLÍTICA",
-   "manchete": "PROJETO QUE PUNE BANCOS QUE NEGAREM SERVIÇOS A POLÍTICOS INVESTIGADOS PODE COLOCAR BRASIL NA 'LISTA CINZA' DO GAFI",
-   "fonte": "g1",
-   "quando": "2026-12-08 19:47"
-  },
-  {
    "titulo": "Volkswagen Bora sai de linha na China após 25 anos e 3,7 milhões de unidades produzidas",
    "nicho": "AUTOMOTIVO",
    "manchete": "VOLKSWAGEN BORA SAI DE LINHA NA CHINA APÓS 25 ANOS E 3,7 MILHÕES DE UNIDADES, COM VENDAS CAINDO PARA 447 EM OUTUBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "CASAS BAHIA REPORTA PREJUÍZO DE R$ 4,5 BI NO 3º TRI, COM 299 LOJAS A MENOS, E APRESENTA PLANO DE RECUPERAÇÃO JUDICIAL",
    "fonte": "InfoMoney",
    "quando": "2026-12-22 12:47"
+  },
+  {
+   "titulo": "ANÁLISE:alimentos",
+   "nicho": "ANÁLISE",
+   "manchete": "ALIMENTOS E BEBIDAS SOBEM 7,5% EM 12 MESES ATÉ NOV/2026, ANTE 3,9% EM NOV/2025",
+   "fonte": "Banco Central",
+   "quando": "2026-12-22 13:02"
   }
  ]
 }
