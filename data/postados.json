@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-   "nicho": "PLANTÃO",
-   "manchete": "FED SE PREPARA PARA NOVA ALTA DE JUROS, E WARSH DEVE CONTRARIAR TRUMP NA DECISÃO SOBRE A TAXA",
-   "fonte": "CNBC",
-   "quando": "2026-12-09 13:47"
-  },
-  {
    "titulo": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
    "nicho": "IA",
    "manchete": "GADGET DE IA DA AMAZON FICOU OUVINDO CONVERSAS POR QUATRO DIAS, E AS DE TODO MUNDO TAMBÉM, DIZ TECHCRUNCH",
@@ -3499,6 +3492,13 @@
    "manchete": "SÓ 16% DOS BRASILEIROS AVALIAM QUE A ECONOMIA MELHORAU NOS ÚLTIMOS MESES, APONTA DATAFOLHA",
    "fonte": "CNN Brasil",
    "quando": "2026-12-22 23:18"
+  },
+  {
+   "titulo": "Flávio Bolsonaro chama operação da PF de perseguição política e acusa Moraes de intimidar senadores",
+   "nicho": "EM ALTA",
+   "manchete": "FLÁVIO BOLSONARO CHAMA OPERAÇÃO DA PF DE PERSEGUIÇÃO POLÍTICA E ACUSA MORAES DE INTIMIDAR SENADORES",
+   "fonte": "O GLOBO",
+   "quando": "2026-12-22 23:47"
   }
  ]
 }
