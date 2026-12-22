@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
-   "nicho": "ECONOMIA",
-   "manchete": "NOVO PACOTE FISCAL DE LULA DEVE AFETAR 537 MIL PRODUTORES RURAIS, O EQUIVALENTE A 55% DOS QUE DECLARAM IMPOSTO DE RENDA",
-   "fonte": "g1",
-   "quando": "2026-12-09 01:18"
-  },
-  {
    "titulo": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
    "nicho": "MERCADO",
    "manchete": "ANALISTA DIZ QUE AÇÕES DA TESLA PODEM CAIR MAIS 26% COM FUSÃO COM A SPACEX DESCARTADA",
@@ -3499,6 +3492,13 @@
    "manchete": "JUSTIÇA DA ESPANHA ARQUIVA AÇÃO DE LULINHA CONTRA OSWALDO EUSTÁQUIO",
    "fonte": "Poder360",
    "quando": "2026-12-22 17:47"
+  },
+  {
+   "titulo": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
+   "nicho": "POLÍTICA",
+   "manchete": "PREOCUPAÇÃO DOS BRASILEIROS COM A INFLAÇÃO SOBE PARA 32% E OTIMISMO PÓS-ELEIÇÃO PERDE FORÇA, DIZ IPSOS-IPEC",
+   "fonte": "g1",
+   "quando": "2026-12-22 18:03"
   }
  ]
 }
