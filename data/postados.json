@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Divulgado por Augusto Backes, token Verem que dizia ter lastro em esmeraldas e despencou 95% é proibido no Brasil pela CVM",
-   "nicho": "CRIPTO",
-   "manchete": "CVM PROÍBE TOKEN VEREM, QUE PROMETIA LASTRO EM ESMERALDAS E DESPENCOU 95%, E FIXA MULTA DE R$ 100 MIL POR DIA",
-   "fonte": "Livecoins",
-   "quando": "2026-12-08 16:17"
-  },
-  {
    "titulo": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
    "nicho": "CRIPTO",
    "manchete": "FALHAS CRÍTICAS DE SEGURANÇA EM CRIPTO SOBEM DE 6 PARA 37 EM UM ANO, E A IA REDESENHA A CAÇA A BRECHAS",
@@ -3499,6 +3492,13 @@
    "manchete": "BRASIL NÃO RECUPERA O GRAU DE INVESTIMENTO ANTES DE 2036",
    "fonte": "Gazeta do Povo",
    "quando": "2026-12-22 01:47"
+  },
+  {
+   "titulo": "Setor de combustíveis pede veto a punições mais duras por preços abusivos",
+   "nicho": "POLÍTICA",
+   "manchete": "SETOR DE COMBUSTÍVEIS PEDE A LULA VETO A PUNIÇÕES MAIS DURAS CONTRA PREÇOS ABUSIVOS; LULA TEM ATÉ 11 DE JANEIRO PARA DECIDIR",
+   "fonte": "Poder360",
+   "quando": "2026-12-22 02:18"
   }
  ]
 }
