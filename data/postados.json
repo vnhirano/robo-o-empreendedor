@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Produção de veículos cai 9,8% em novembro ante outubro, mas vendas aumentam, diz Anfavea Por Reuters - Investing.com Brasil",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "PRODUÇÃO DE VEÍCULOS CAI 9,8% EM NOVEMBRO ANTE OUTUBRO, MAS VENDAS SOBEM, SEGUNDO A ANFAVEA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "quando": "2026-12-09 12:47"
-  },
-  {
    "titulo": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
    "nicho": "PLANTÃO",
    "manchete": "EUA ENDURECEM SANÇÕES AO PETRÓLEO DO IRÃ E MIRAM REDE 'FANTASMA' DE VENDAS; BESSENT DIZ QUE 'IRÃ ESTÁ EM DEPRESSÃO'",
@@ -3499,6 +3492,13 @@
    "manchete": "GOOGLE PERMITE CLONAR UMA VOZ COM IA A PARTIR DE APENAS 10 A 30 SEGUNDOS DE ÁUDIO, PELO GOOGLE AI STUDIO",
    "fonte": "Canaltech",
    "quando": "2026-12-22 21:48"
+  },
+  {
+   "titulo": "Marinho defende investigar ministros do STF após operação contra Flávio",
+   "nicho": "POLÍTICA",
+   "manchete": "MARINHO DEFENDE INVESTIGAR MINISTROS DO STF APÓS OPERAÇÃO CONTRA FLÁVIO BOLSONARO E PEDE FIM DA SELETIVIDADE",
+   "fonte": "Poder360",
+   "quando": "2026-12-22 22:19"
   }
  ]
 }
