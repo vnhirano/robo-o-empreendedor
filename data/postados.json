@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-   "nicho": "PLANTÃO",
-   "manchete": "EUA ENDURECEM SANÇÕES AO PETRÓLEO DO IRÃ E MIRAM REDE 'FANTASMA' DE VENDAS; BESSENT DIZ QUE 'IRÃ ESTÁ EM DEPRESSÃO'",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-09 13:17"
-  },
-  {
    "titulo": "Fundo imobiliário move ações de despejo contra Casas Bahia (BHIA3); cobrança soma R$ 58,5 milhões",
    "nicho": "MERCADO",
    "manchete": "FUNDO IMOBILIÁRIO MOVE AÇÕES DE DESPEJO CONTRA CASAS BAHIA, E COBRANÇA SOMA R$ 58,5 MILHÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "MARINHO DEFENDE INVESTIGAR MINISTROS DO STF APÓS OPERAÇÃO CONTRA FLÁVIO BOLSONARO E PEDE FIM DA SELETIVIDADE",
    "fonte": "Poder360",
    "quando": "2026-12-22 22:19"
+  },
+  {
+   "titulo": "Reforma Tributária: adiamento autorizado pelo STF levanta debate sobre o papel dos Poderes. Entenda",
+   "nicho": "POLÍTICA",
+   "manchete": "STF AUTORIZA ADIAMENTO DA REFORMA TRIBUTÁRIA E REACENDE DEBATE SOBRE O PAPEL DOS PODERES",
+   "fonte": "O GLOBO",
+   "quando": "2026-12-22 22:47"
   }
  ]
 }
