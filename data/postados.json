@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin perde o patamar dos US$ 50 mil pressionado pela computação quântica; hora de abandonar as criptomoedas?",
-   "nicho": "MERCADO",
-   "manchete": "BITCOIN CAI PARA US$ 47 MIL, PERDE O PATAMAR DE US$ 50 MIL E ACUMULA QUEDA DE MAIS DE 20% EM UMA SEMANA, PRESSIONADO PELA COMPUTAÇÃO QUÂNTICA",
-   "fonte": "Money Times",
-   "quando": "2026-12-07 18:22"
-  },
-  {
    "titulo": "New York City Council to consider prediction market bills at Dec. 14 hearing",
    "nicho": "MERCADO",
    "manchete": "EM NOVA YORK, TRADERS INDIVIDUAIS PERDEM DINHEIRO NA KALSHI NO TOTAL ENQUANTO INSTITUIÇÕES LUCRAM, E CONSELHO DA CIDADE DISCUTE MERCADOS DE PREVISÃO EM 14 DE DEZEMBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "ESPOSA DO 'FARAÓ DOS BITCOINS' É LIBERADA DA PRISÃO EM MENOS DE UMA HORA E NÃO PRECISA ENTREGAR SALDO DE BITCOIN",
    "fonte": "Livecoins",
    "quando": "2026-12-21 23:48"
+  },
+  {
+   "titulo": "US Congress passes bill to ban prediction market bets on war, death",
+   "nicho": "CRIPTO",
+   "manchete": "CONGRESSO DOS EUA APROVA PROIBIÇÃO DE APOSTAS EM MERCADOS DE PREVISÃO SOBRE GUERRA E MORTE, E PROJETO VAI PARA A MESA DE TRUMP",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-22 00:17"
   }
  ]
 }
