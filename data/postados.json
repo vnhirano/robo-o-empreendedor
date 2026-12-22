@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "nicho": "IA",
-   "manchete": "ANTHROPIC PROÍBE QUE USUÁRIOS USEM O CLAUDE PARA PESQUISAR COMO QUEBRAR ALGORITMOS DE CRIPTOGRAFIA MUITO USADOS",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-08 22:17"
-  },
-  {
    "titulo": "O data center no deserto que terá nove vezes o tamanho de Mônaco",
    "nicho": "IA",
    "manchete": "DATA CENTER NO DESERTO VAI TER NOVE VEZES O TAMANHO DE MÔNACO",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ PROMETE 'VINGANÇA DOLOROSA' APÓS ATAQUE AMERICANO NO IRAQUE QUE MATOU TRÊS IRANIANOS",
    "fonte": "The Guardian",
    "quando": "2026-12-22 14:47"
+  },
+  {
+   "titulo": "'Guerra de liminares': apesar de vista de Mendonça, ministros podem votar em julgamento até 8 de janeiro",
+   "nicho": "POLÍTICA",
+   "manchete": "FACHIN DIZ QUE JULGAMENTO SOBRE LIMITAR DECISÕES INDIVIDUAIS DO STF SEGUE ATÉ 8 DE JANEIRO, MESMO COM PEDIDO DE VISTA DE MENDONÇA",
+   "fonte": "g1",
+   "quando": "2026-12-22 15:03"
   }
  ]
 }
