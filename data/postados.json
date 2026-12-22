@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Volkswagen Bora sai de linha na China após 25 anos e 3,7 milhões de unidades produzidas",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "VOLKSWAGEN BORA SAI DE LINHA NA CHINA APÓS 25 ANOS E 3,7 MILHÕES DE UNIDADES, COM VENDAS CAINDO PARA 447 EM OUTUBRO",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-08 20:17"
-  },
-  {
    "titulo": "Oficial: BMW vai produzir a nova F 450 GS no Brasil a partir de 2027",
    "nicho": "AUTOMOTIVO",
    "manchete": "BMW VAI PRODUZIR A NOVA F 450 GS NO BRASIL A PARTIR DE 2027, COM R$ 100 MILHÕES EM INVESTIMENTOS NA FÁBRICA DE MANAUS ATÉ 2029",
@@ -3499,6 +3492,13 @@
    "manchete": "ALIMENTOS E BEBIDAS SOBEM 7,5% EM 12 MESES ATÉ NOV/2026, ANTE 3,9% EM NOV/2025",
    "fonte": "Banco Central",
    "quando": "2026-12-22 13:02"
+  },
+  {
+   "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas",
+   "nicho": "ECONOMIA",
+   "manchete": "CASAS BAHIA APRESENTA PLANO DE RECUPERAÇÃO JUDICIAL PARA RENEGOCIAR R$ 17,3 BI EM DÍVIDAS",
+   "fonte": "g1",
+   "quando": "2026-12-22 13:17"
   }
  ]
 }
