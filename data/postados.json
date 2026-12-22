@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal",
-   "nicho": "PLANTÃO",
-   "manchete": "JUROS DEVEM SEGUIR EM 13,75% AO ANO, MESMO NÍVEL DO INÍCIO DO GOVERNO LULA, COM COPOM DECIDINDO HOJE EM MEIO AO DEBATE SOBRE AJUSTE FISCAL",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-09 10:17"
-  },
-  {
    "titulo": "Congresso dos EUA rejeita renomear Departamento de Defesa",
    "nicho": "POLÍTICA",
    "manchete": "CONGRESSO DOS EUA DIZ NÃO A TRUMP E REJEITA RENOMEAR O PENTÁGONO PARA DEPARTAMENTO DE GUERRA",
@@ -3499,6 +3492,13 @@
    "manchete": "PRESIDENTE DO REPUBLICANOS DIZ QUE RECUSOU CONVITE PARA SER MINISTRO DE LULA 'POR RESPEITO AO ELEITOR DE CENTRO-DIREITA'",
    "fonte": "g1",
    "quando": "2026-12-22 19:19"
+  },
+  {
+   "titulo": "FS inaugura quarta usina de etanol de milho, com investimento de R$ 2 bilhões",
+   "nicho": "MERCADO",
+   "manchete": "FS INICIA OPERAÇÃO DA QUARTA USINA DE ETANOL DE MILHO COM INVESTIMENTO DE R$ 2 BILHÕES E CAPACIDADE DE 580 MILHÕES DE LITROS POR ANO",
+   "fonte": "Money Times",
+   "quando": "2026-12-22 19:48"
   }
  ]
 }
