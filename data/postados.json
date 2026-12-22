@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Oficial: BMW vai produzir a nova F 450 GS no Brasil a partir de 2027",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "BMW VAI PRODUZIR A NOVA F 450 GS NO BRASIL A PARTIR DE 2027, COM R$ 100 MILHÕES EM INVESTIMENTOS NA FÁBRICA DE MANAUS ATÉ 2029",
-   "fonte": "Motor1",
-   "quando": "2026-12-08 20:47"
-  },
-  {
    "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
    "nicho": "MERCADO",
    "manchete": "DÓLAR SOBE 0,58% E FECHA A R$ 5,7246 EM REAÇÃO NEGATIVA AO NOVO PACOTE FISCAL DO GOVERNO LULA",
@@ -3499,6 +3492,13 @@
    "manchete": "CASAS BAHIA APRESENTA PLANO DE RECUPERAÇÃO JUDICIAL PARA RENEGOCIAR R$ 17,3 BI EM DÍVIDAS",
    "fonte": "g1",
    "quando": "2026-12-22 13:17"
+  },
+  {
+   "titulo": "Dólar sobe a R$ 5,67 com adiamento da reforma tributária e inflação no radar; Ibovespa cai mais de 1%",
+   "nicho": "ECONOMIA",
+   "manchete": "DÓLAR SOBE A R$ 5,67 E IBOVESPA CAI 1,33%, A 165.166 PONTOS, COM ADIAMENTO DA REFORMA TRIBUTÁRIA NO RADAR",
+   "fonte": "g1",
+   "quando": "2026-12-22 13:49"
   }
  ]
 }
