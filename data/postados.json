@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "O data center no deserto que terá nove vezes o tamanho de Mônaco",
-   "nicho": "IA",
-   "manchete": "DATA CENTER NO DESERTO VAI TER NOVE VEZES O TAMANHO DE MÔNACO",
-   "fonte": "Olhar Digital",
-   "quando": "2026-12-08 22:47"
-  },
-  {
    "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
    "nicho": "PLANTÃO",
    "manchete": "COMISSÃO DA CÂMARA APROVA REDUÇÃO DA MAIORIDADE PENAL PARA 16 ANOS, E TEXTO VAI AO PLENÁRIO",
@@ -3499,6 +3492,13 @@
    "manchete": "FACHIN DIZ QUE JULGAMENTO SOBRE LIMITAR DECISÕES INDIVIDUAIS DO STF SEGUE ATÉ 8 DE JANEIRO, MESMO COM PEDIDO DE VISTA DE MENDONÇA",
    "fonte": "g1",
    "quando": "2026-12-22 15:03"
+  },
+  {
+   "titulo": "Carlos Bolsonaro diz que Flávio Bolsonaro foi “abandonado” por aliados",
+   "nicho": "POLÍTICA",
+   "manchete": "CARLOS BOLSONARO DIZ QUE FLÁVIO FOI 'ABANDONADO' POR ALIADOS, EM MEIO A OPERAÇÃO DA PF QUE MIRA O IRMÃO",
+   "fonte": "Poder360",
+   "quando": "2026-12-22 15:18"
   }
  ]
 }
