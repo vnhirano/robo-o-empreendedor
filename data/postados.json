@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "nicho": "MERCADO",
-   "manchete": "DOJ ACUSA 3 PESSOAS DE CONTRABANDEAR CHIPS DA NVIDIA PARA A CHINA, E NENHUMA TRABALHA PARA A EMPRESA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-08 21:47"
-  },
-  {
    "titulo": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
    "nicho": "IA",
    "manchete": "ANTHROPIC PROÍBE QUE USUÁRIOS USEM O CLAUDE PARA PESQUISAR COMO QUEBRAR ALGORITMOS DE CRIPTOGRAFIA MUITO USADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA VAI REVER REGRAS PARA ELEVAR TARIFAS E LIMITAR IMPORTAÇÕES, ENQUANTO BRASIL JÁ TEM TARIFAS SUPERIORES ÀS DAS PRINCIPAIS ECONOMIAS",
    "fonte": "Poder360",
    "quando": "2026-12-22 14:17"
+  },
+  {
+   "titulo": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "nicho": "PLANTÃO",
+   "manchete": "IRÃ PROMETE 'VINGANÇA DOLOROSA' APÓS ATAQUE AMERICANO NO IRAQUE QUE MATOU TRÊS IRANIANOS",
+   "fonte": "The Guardian",
+   "quando": "2026-12-22 14:47"
   }
  ]
 }
