@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-   "nicho": "PLANTÃO",
-   "manchete": "FED ELEVA JUROS EM 0,25 PONTO PERCENTUAL E PREVÊ PELO MENOS MAIS DUAS ALTAS EM 2027, DESAFIANDO TRUMP, QUE PEDIA CORTE",
-   "fonte": "CNBC",
-   "quando": "2026-12-09 19:47"
-  },
-  {
    "titulo": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
    "nicho": "GEOPOLÍTICA",
    "manchete": "RUBIO CHAMA ZELENSKY DE 'INGRATO' E COBRA 'GRATIDÃO' DOS UCRANIANOS AOS EUA APÓS CRÍTICAS A TRUMP",
@@ -3499,6 +3492,13 @@
    "manchete": "EM CRISE, MONTADORAS ALEMÃS AMPLIAM INCENTIVO PARA DEMISSÃO VOLUNTÁRIA E ENXUGAM QUADRO DE FUNCIONÁRIOS",
    "fonte": "G1",
    "quando": "2026-12-23 12:32"
+  },
+  {
+   "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e avança 5,08% em 2026",
+   "nicho": "PLANTÃO",
+   "manchete": "PRÉVIA DA INFLAÇÃO SOBE 0,67% EM DEZEMBRO E ACUMULA 5,08% EM 2026, SEGUNDO O IPCA-15",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-23 12:47"
   }
  ]
 }
