@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Centrão articula volta do financiamento privado a campanhas eleitorais",
-   "nicho": "POLÍTICA",
-   "manchete": "CENTRÃO ARTICULA VOLTA DO FINANCIAMENTO PRIVADO A CAMPANHAS ELEITORAIS",
-   "fonte": "SBT News",
-   "quando": "2026-12-09 16:47"
-  },
-  {
    "titulo": "Volkswagen oferece bônus de até € 50 mil para funcionários que aceitarem pedir demissão",
    "nicho": "ECONOMIA",
    "manchete": "VOLKSWAGEN OFERECE BÔNUS DE ATÉ € 50 MIL (R$ 300 MIL) PARA FUNCIONÁRIOS ALEMÃES ACEITAREM DEIXAR A EMPRESA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO MANDA EXCLUIR 2.486 ANÚNCIOS, DE BACALHAU A VINHO, DE AMAZON, MERCADO LIVRE E SHOPEE, SOB MULTA DE R$ 100 MIL POR DIA",
    "fonte": "Poder360",
    "quando": "2026-12-23 02:18"
+  },
+  {
+   "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
+   "nicho": "MERCADO",
+   "manchete": "IBOVESPA CAI 0,86% E FECHA EM 165.944 PONTOS NA VÉSPERA DO IPCA-15; DÓLAR CAI A R$ 5,65",
+   "fonte": "Money Times",
+   "quando": "2026-12-23 02:48"
   }
  ]
 }
