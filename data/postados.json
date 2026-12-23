@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump deporta quase 30.000 imigrantes para países fora de sua origem",
-   "nicho": "POLÍTICA",
-   "manchete": "TRUMP DEPORTA QUASE 30.000 IMIGRANTES PARA 31 PAÍSES FORA DE SUA ORIGEM DESDE JANEIRO DE 2025",
-   "fonte": "Poder360",
-   "quando": "2026-12-09 19:17"
-  },
-  {
    "titulo": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
    "nicho": "PLANTÃO",
    "manchete": "FED ELEVA JUROS EM 0,25 PONTO PERCENTUAL E PREVÊ PELO MENOS MAIS DUAS ALTAS EM 2027, DESAFIANDO TRUMP, QUE PEDIA CORTE",
@@ -3499,6 +3492,13 @@
    "manchete": "CHINA ESTUDA AMPLIAR RESTRIÇÕES À EXPORTAÇÃO DE TERRAS RARAS EM DISPUTA COM OS EUA SOBRE A LEI DE CHIPS",
    "fonte": "Reuters",
    "quando": "2026-12-23 12:17"
+  },
+  {
+   "titulo": "Em crise, montadoras alemãs ampliam incentivo para demissão voluntária",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "EM CRISE, MONTADORAS ALEMÃS AMPLIAM INCENTIVO PARA DEMISSÃO VOLUNTÁRIA E ENXUGAM QUADRO DE FUNCIONÁRIOS",
+   "fonte": "G1",
+   "quando": "2026-12-23 12:32"
   }
  ]
 }
