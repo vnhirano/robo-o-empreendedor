@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity",
-   "nicho": "PLANTÃO",
-   "manchete": "NVIDIA CORTA SALÁRIO DE JENSEN HUANG PARA US$ 1 E ELE PERDE US$ 189 MILHÕES EM AÇÕES NÃO CONSOLIDADAS, EM MEIO A ESCÂNDALO DE SUPOSTA ESPIONAGEM NA CHINA",
-   "fonte": "Reuters",
-   "quando": "2026-12-10 10:47"
-  },
-  {
    "titulo": "PEC do ajuste fiscal prevê fundo que funciona como superministério e pode receber até R$ 20 bi em 2027",
    "nicho": "POLÍTICA",
    "manchete": "PEC DO AJUSTE FISCAL CRIA FUNDO 'SUPERMINISTÉRIO' QUE PODE RECEBER ATÉ R$ 20 BI EM 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "APOIADORES DO HEZBOLLAH BLOQUEIAM ACESSO AO AEROPORTO DE BEIRUTE E FECHAM ESTRADAS EM PROTESTO CONTRA O DESARMAMENTO DO GRUPO",
    "fonte": "BBC",
    "quando": "2026-12-23 20:32"
+  },
+  {
+   "titulo": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "ATAQUES COM DRONES ATINGEM TRÊS PETROLEIROS PERTO DE BASRA E IRAQUE PARA DE EXPORTAR PETRÓLEO",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-23 20:48"
   }
  ]
 }
