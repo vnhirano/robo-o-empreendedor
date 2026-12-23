@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
-   "nicho": "PLANTÃO",
-   "manchete": "HUTHIS ATACAM ARRANHA-CÉU DE 99 ANDARES EM RIAD, CAPITAL DA ARÁBIA SAUDITA, E DEIXAM 13 FERIDOS",
-   "fonte": "The Washington Post",
-   "quando": "2026-12-10 01:17"
-  },
-  {
    "titulo": "Câmaraaprova projeto que aumenta impostos de big techs",
    "nicho": "ECONOMIA",
    "manchete": "CÂMARA APROVA URGÊNCIA DE PROJETO QUE AUMENTA IMPOSTOS DE BIG TECHS E BANCOS, COM R$ 13,7 BI EM 2027 E R$ 58,1 BI ATÉ 2030",
@@ -3499,6 +3492,13 @@
    "manchete": "FED DEVE SUBIR JUROS NESTE MÊS E FAZER MAIS DOIS AUMENTOS NO INÍCIO DE 2027, SEGUNDO APOSTAS DO MERCADO, APÓS INFLAÇÃO SEGUIR ALTA NOS EUA",
    "fonte": "Money Times",
    "quando": "2026-12-23 17:47"
+  },
+  {
+   "titulo": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
+   "nicho": "MERCADO",
+   "manchete": "PREVIDÊNCIA DOS EUA DEVE ESGOTAR SUAS RESERVAS EM 2032, MAIS CEDO DO QUE SE PREVIA, E BENEFÍCIOS PODEM CAIR 25%",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-23 18:17"
   }
  ]
 }
