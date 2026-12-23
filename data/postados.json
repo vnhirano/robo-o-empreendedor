@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
-   "nicho": "POLÍTICA",
-   "manchete": "ALÍQUOTA DA CBS VAI SER 10,5% E NÃO MAIS 11,3%: NOVO IMPOSTO QUE SUBSTITUI PIS E COFINS FOI ACERTADO ENTRE EQUIPE DE LULA E CONGRESSO",
-   "fonte": "Poder360",
-   "quando": "2026-12-09 14:17"
-  },
-  {
    "titulo": "Microsoft alerta que IAs estão 'pensando' em idioma incompreensível para humanos",
    "nicho": "IA",
    "manchete": "PRESIDENTE DA MICROSOFT ALERTA QUE IAS PODEM 'PENSAR' EM UM IDIOMA QUE HUMANOS NÃO CONSEGUEM ENTENDER",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNADORA DO DF ENVIA À CÂMARA PROJETO DE URGÊNCIA PARA SOCORRER O BRB E CRIAR EMPRESA PARA GERIR SUAS OBRIGAÇÕES",
    "fonte": "UOL Economia",
    "quando": "2026-12-23 00:02"
+  },
+  {
+   "titulo": "Rubio e Mauro Vieira chegam a acordo para restaurar visto de embaixadora do Brasil em Washington",
+   "nicho": "PLANTÃO",
+   "manchete": "EUA DEVOLVEM VISTO DA EMBAIXADORA DO BRASIL EM WASHINGTON E RETIRAM SANÇÕES APÓS ACORDO ENTRE RUBIO E MAURO VIEIRA",
+   "fonte": "G1",
+   "quando": "2026-12-23 00:17"
   }
  ]
 }
