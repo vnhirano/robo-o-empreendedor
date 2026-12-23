@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "nicho": "POLÍTICA",
-   "manchete": "SENADO DISCUTE PEC QUE CORTA EMENDAS PARLAMENTARES E GASTOS PÚBLICOS, COM IMPACTO ESTIMADO DE R$ 78,4 BI EM 2027",
-   "fonte": "g1",
-   "quando": "2026-12-09 23:47"
-  },
-  {
    "titulo": "França propõe até 5 anos de prisão para quem usar criptomoedas anônimas e mixers",
    "nicho": "CRIPTO",
    "manchete": "FRANÇA PROPÕE ATÉ 5 ANOS DE PRISÃO PARA QUEM USAR CRIPTOMOEDAS ANÔNIMAS E MIXERS, E CRIA CADASTRO NACIONAL DE INVESTIDORES",
@@ -3499,6 +3492,13 @@
    "manchete": "TRABUCO OFICIALIZA SANTORO COMO Nº 2 DA FAZENDA E FECHA A EQUIPE DO NOVO MINISTÉRIO",
    "fonte": "Poder360",
    "quando": "2026-12-23 16:32"
+  },
+  {
+   "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
+   "nicho": "POLÍTICA",
+   "manchete": "TRABUCO ANUNCIA FELIPE SALTO, ESPECIALISTA EM CONTAS PÚBLICAS, COMO SECRETÁRIO DO TESOURO NACIONAL NO NOVO GOVERNO LULA",
+   "fonte": "G1",
+   "quando": "2026-12-23 16:47"
   }
  ]
 }
