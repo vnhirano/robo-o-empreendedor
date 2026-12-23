@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "JBS e National Beef são alvo de investigação nos Estados Unidos, diz jornal",
-   "nicho": "ECONOMIA",
-   "manchete": "EUA ABREM NOVA INVESTIGAÇÃO DE GRANDE ALCANCE CONTRA OS FRIGORÍFICOS JBS E NATIONAL BEEF, SEGUNDO O WALL STREET JOURNAL",
-   "fonte": "g1",
-   "quando": "2026-12-09 21:17"
-  },
-  {
    "titulo": "Quanto suas LCI e LCA pagarão com o novo IOF? Especialistas calculam impacto",
    "nicho": "PLANTÃO",
    "manchete": "RELATOR DO AJUSTE NA CÂMARA VAI POUPAR AGRO DE IMPOSTO MAIOR E FIXAR IR DE 5% PARA LCI E LCA, ENQUANTO TAXAÇÃO DE INCENTIVADOS ASSUSTA INFRAESTRUTURA",
@@ -3499,6 +3492,13 @@
    "manchete": "AXIA ENERGIA APROVA RESGATE DE 100% DAS AÇÕES PNC EM OPERAÇÃO DE R$ 2,2 BILHÕES, O EQUIVALENTE A 44.526.144 AÇÕES PREFERENCIAIS CLASSE C",
    "fonte": "Money Times",
    "quando": "2026-12-23 13:47"
+  },
+  {
+   "titulo": "Prefeito do Rio sanciona taxa de turismo de até R$ 20 por dia",
+   "nicho": "POLÍTICA",
+   "manchete": "PREFEITO DO RIO SANCIONA TAXA DE TURISMO DE ATÉ R$ 20 POR DIA, MAIS UM NOVO TRIBUTO PARA QUEM VISITA A CIDADE",
+   "fonte": "Poder360",
+   "quando": "2026-12-23 14:17"
   }
  ]
 }
