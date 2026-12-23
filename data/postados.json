@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ao vivo: Senado vota PL que regulamenta e tributa serviços de streaming",
-   "nicho": "POLÍTICA",
-   "manchete": "SENADO VOTA PL QUE TRIBUTA STREAMING COM CONTRIBUIÇÃO DE ATÉ 4% SOBRE A RECEITA BRUTA DAS PLATAFORMAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-09 16:02"
-  },
-  {
    "titulo": "Senado diz ao STF que Flávio Bolsonaro não pediu autorização para deixar o país e confirma suspensão de R$ 79 milhões em emendas",
    "nicho": "POLÍTICA",
    "manchete": "SENADO DIZ AO STF QUE FLÁVIO BOLSONARO NÃO PEDIU AUTORIZAÇÃO PARA SAIR DO PAÍS, E R$ 79 MILHÕES EM EMENDAS FICAM SUSPENSOS",
@@ -3499,6 +3492,13 @@
    "manchete": "TRABUCO PODE ANUNCIAR EQUIPE DO MINISTÉRIO DA FAZENDA JÁ NESTA QUARTA, COM NOMES DE EXPERIÊNCIA EM CONTAS PÚBLICAS",
    "fonte": "g1",
    "quando": "2026-12-23 01:17"
+  },
+  {
+   "titulo": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "RÚSSIA BOMBARDEIA KYIV E ZAPORIZHZHIA NA VÉSPERA DO CESSAR-FOGO DE NATAL: 1 MORTO EM ATAQUE COM MÍSSIL BALÍSTICO EM KYIV E SEIS OUTRAS PESSOAS ATINGIDAS EM ZAPORIZHZHIA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-23 01:48"
   }
  ]
 }
