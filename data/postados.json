@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-   "nicho": "IA",
-   "manchete": "GADGET DE IA DA AMAZON FICOU OUVINDO CONVERSAS POR QUATRO DIAS, E AS DE TODO MUNDO TAMBÉM, DIZ TECHCRUNCH",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-09 14:02"
-  },
-  {
    "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
    "nicho": "POLÍTICA",
    "manchete": "ALÍQUOTA DA CBS VAI SER 10,5% E NÃO MAIS 11,3%: NOVO IMPOSTO QUE SUBSTITUI PIS E COFINS FOI ACERTADO ENTRE EQUIPE DE LULA E CONGRESSO",
@@ -3499,6 +3492,13 @@
    "manchete": "FLÁVIO BOLSONARO CHAMA OPERAÇÃO DA PF DE PERSEGUIÇÃO POLÍTICA E ACUSA MORAES DE INTIMIDAR SENADORES",
    "fonte": "O GLOBO",
    "quando": "2026-12-22 23:47"
+  },
+  {
+   "titulo": "Governadora do DF envia à Câmara projeto de urgência para socorrer o BRB",
+   "nicho": "PLANTÃO",
+   "manchete": "GOVERNADORA DO DF ENVIA À CÂMARA PROJETO DE URGÊNCIA PARA SOCORRER O BRB E CRIAR EMPRESA PARA GERIR SUAS OBRIGAÇÕES",
+   "fonte": "UOL Economia",
+   "quando": "2026-12-23 00:02"
   }
  ]
 }
