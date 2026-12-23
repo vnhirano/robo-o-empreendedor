@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PEC do ajuste fiscal prevê fundo que funciona como superministério e pode receber até R$ 20 bi em 2027",
-   "nicho": "POLÍTICA",
-   "manchete": "PEC DO AJUSTE FISCAL CRIA FUNDO 'SUPERMINISTÉRIO' QUE PODE RECEBER ATÉ R$ 20 BI EM 2027",
-   "fonte": "g1",
-   "quando": "2026-12-10 11:02"
-  },
-  {
    "titulo": "Leia a íntegra do PL do ajuste fiscal de Lula aprovado na Câmara",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA APROVA PL DO AJUSTE DE LULA COM IR DE 5% SOBRE 5 TIPOS DE INVESTIMENTOS HOJE ISENTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "ATAQUES COM DRONES ATINGEM TRÊS PETROLEIROS PERTO DE BASRA E IRAQUE PARA DE EXPORTAR PETRÓLEO",
    "fonte": "Al Jazeera",
    "quando": "2026-12-23 20:48"
+  },
+  {
+   "titulo": "Economia dos EUA cresce a ritmo anualizado de 4,3% no terceiro trimestre",
+   "nicho": "ECONOMIA",
+   "manchete": "ECONOMIA DOS EUA CRESCE 4,3% NO TERCEIRO TRIMESTRE, EM RITMO ANUALIZADO",
+   "fonte": "Terra Brasil Notícias",
+   "quando": "2026-12-23 21:18"
   }
  ]
 }
