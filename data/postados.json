@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado diz ao STF que Flávio Bolsonaro não pediu autorização para deixar o país e confirma suspensão de R$ 79 milhões em emendas",
-   "nicho": "POLÍTICA",
-   "manchete": "SENADO DIZ AO STF QUE FLÁVIO BOLSONARO NÃO PEDIU AUTORIZAÇÃO PARA SAIR DO PAÍS, E R$ 79 MILHÕES EM EMENDAS FICAM SUSPENSOS",
-   "fonte": "g1",
-   "quando": "2026-12-09 16:17"
-  },
-  {
    "titulo": "Centrão articula volta do financiamento privado a campanhas eleitorais",
    "nicho": "POLÍTICA",
    "manchete": "CENTRÃO ARTICULA VOLTA DO FINANCIAMENTO PRIVADO A CAMPANHAS ELEITORAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "RÚSSIA BOMBARDEIA KYIV E ZAPORIZHZHIA NA VÉSPERA DO CESSAR-FOGO DE NATAL: 1 MORTO EM ATAQUE COM MÍSSIL BALÍSTICO EM KYIV E SEIS OUTRAS PESSOAS ATINGIDAS EM ZAPORIZHZHIA",
    "fonte": "Al Jazeera",
    "quando": "2026-12-23 01:48"
+  },
+  {
+   "titulo": "Governo manda excluir 2.486 anúncios, de bacalhau a azeite e vinho",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO MANDA EXCLUIR 2.486 ANÚNCIOS, DE BACALHAU A VINHO, DE AMAZON, MERCADO LIVRE E SHOPEE, SOB MULTA DE R$ 100 MIL POR DIA",
+   "fonte": "Poder360",
+   "quando": "2026-12-23 02:18"
   }
  ]
 }
