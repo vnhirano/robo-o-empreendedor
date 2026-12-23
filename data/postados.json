@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "DIRETOR DO FBI, KASH PATEL, FEZ VISITA NÃO ANUNCIADA À RÚSSIA, CONFIRMA GOVERNO DOS EUA",
-   "fonte": "BBC",
-   "quando": "2026-12-10 12:17"
-  },
-  {
    "titulo": "South Korea parliament votes to impeach Supreme Court chief justice",
    "nicho": "GEOPOLÍTICA",
    "manchete": "PARLAMENTO DA COREIA DO SUL VOTA IMPEACHMENT DO PRESIDENTE DA SUPREMA CORTE, JO HEE-DE, EM CASO SEM PRECEDENTE NO PAÍS",
@@ -3499,6 +3492,13 @@
    "manchete": "DOW JONES FECHA ACIMA DE 50 MIL PONTOS COM ALTA DE FIM DE ANO, E TRÉGUA COMERCIAL ENTRE EUA E CHINA É PRORROGADA",
    "fonte": "CNBC",
    "quando": "2026-12-23 22:17"
+  },
+  {
+   "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO CONFIRMA ADIAMENTO DA REFORMA TRIBUTÁRIA: REGIME ATUAL SEGUE ATÉ 28 DE FEVEREIRO E FASE DE TESTES NÃO TERÁ MULTAS",
+   "fonte": "Poder360",
+   "quando": "2026-12-23 22:32"
   }
  ]
 }
