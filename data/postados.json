@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Guilherme Boulos defende mandato múltiplo para o Banco Central",
-   "nicho": "MERCADO",
-   "manchete": "MINISTRO BOULOS DEFENDE MANDATO MÚLTIPLO PARA O BANCO CENTRAL, PARA QUE O BC LEVE EM CONTA OUTROS FATORES ALÉM DA INFLAÇÃO",
-   "fonte": "Money Times",
-   "quando": "2026-12-09 18:17"
-  },
-  {
    "titulo": "Onde investir em 2027? Bolsa pode chegar a 205 mil pontos, mas analistas fazem alerta - Suno",
    "nicho": "MERCADO",
    "manchete": "BOLSA PODE CHEGAR A 205 MIL PONTOS EM 2027, MAS ANALISTAS FAZEM ALERTA SOBRE ONDE INVESTIR",
@@ -3499,6 +3492,13 @@
    "manchete": "BRASIL SUPERA 3 MILHÕES DE VEÍCULOS EMPLACADOS PELA 1ª VEZ EM 12 ANOS, DIZ PESQUISA",
    "fonte": "G1",
    "quando": "2026-12-23 11:17"
+  },
+  {
+   "titulo": "Para 34%, Trabuco na Fazenda é ótimo ou bom, diz Datafolha",
+   "nicho": "POLÍTICA",
+   "manchete": "DATAFOLHA: 34% ACHAM TRABUCO NA FAZENDA ÓTIMO OU BOM, E SÓ 19% CLASSIFICAM COMO RUIM OU PÉSSIMO",
+   "fonte": "Poder360",
+   "quando": "2026-12-23 11:47"
   }
  ]
 }
