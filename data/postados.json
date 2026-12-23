@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo Lula envia 99% dos convites para a posse, inclui Trump, mas deixa Javier Milei de fora",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "GOVERNO LULA ENVIA 99% DOS CONVITES PARA A POSSE E INCLUI TRUMP, MAS DEIXA JAVIER MILEI DE FORA",
-   "fonte": "UOL",
-   "quando": "2026-12-09 20:47"
-  },
-  {
    "titulo": "JBS e National Beef são alvo de investigação nos Estados Unidos, diz jornal",
    "nicho": "ECONOMIA",
    "manchete": "EUA ABREM NOVA INVESTIGAÇÃO DE GRANDE ALCANCE CONTRA OS FRIGORÍFICOS JBS E NATIONAL BEEF, SEGUNDO O WALL STREET JOURNAL",
@@ -3499,6 +3492,13 @@
    "manchete": "DATA CENTERS DOS EUA EMITIRAM 25,7 MILHÕES DE TONELADAS DE CO2 EM UM ANO; BRASIL TEM A ENERGIA QUE ELES PROCURAM, MAS FALTA A REGRA",
    "fonte": "Canaltech",
    "quando": "2026-12-23 13:17"
+  },
+  {
+   "titulo": "Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões",
+   "nicho": "MERCADO",
+   "manchete": "AXIA ENERGIA APROVA RESGATE DE 100% DAS AÇÕES PNC EM OPERAÇÃO DE R$ 2,2 BILHÕES, O EQUIVALENTE A 44.526.144 AÇÕES PREFERENCIAIS CLASSE C",
+   "fonte": "Money Times",
+   "quando": "2026-12-23 13:47"
   }
  ]
 }
