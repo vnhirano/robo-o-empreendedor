@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Leia a íntegra do PL do ajuste fiscal de Lula aprovado na Câmara",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA APROVA PL DO AJUSTE DE LULA COM IR DE 5% SOBRE 5 TIPOS DE INVESTIMENTOS HOJE ISENTOS",
-   "fonte": "Poder360",
-   "quando": "2026-12-10 11:17"
-  },
-  {
    "titulo": "Governo reserva R$ 15 milhões para eventos que incluem a posse de Lula",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO RESERVA R$ 15 MILHÕES PARA EVENTOS QUE INCLUEM A POSSE DE LULA, E VERBA SAI DO NOVO PAC",
@@ -3499,6 +3492,13 @@
    "manchete": "ECONOMIA DOS EUA CRESCE 4,3% NO TERCEIRO TRIMESTRE, EM RITMO ANUALIZADO",
    "fonte": "Terra Brasil Notícias",
    "quando": "2026-12-23 21:18"
+  },
+  {
+   "titulo": "Novas bombas de combustível do Brasil prometem dificultar fraudes",
+   "nicho": "ECONOMIA",
+   "manchete": "GOVERNO APROVA NOVAS BOMBAS DE COMBUSTÍVEL: POSTOS TERÃO ATÉ 31 DE DEZEMBRO DE 2031 PARA TROCAR OU MODERNIZAR TODOS OS EQUIPAMENTOS",
+   "fonte": "g1",
+   "quando": "2026-12-23 21:47"
   }
  ]
 }
