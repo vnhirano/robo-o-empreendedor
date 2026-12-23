@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Kits importados puxam 90% da alta da produção nacional",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "KITS IMPORTADOS PUXAM 90% DA ALTA DA PRODUÇÃO NACIONAL",
-   "fonte": "Terra",
-   "quando": "2026-12-10 02:17"
-  },
-  {
    "titulo": "PF envia ao STF relatórios sobre a relação de Toffoli, Moraes e Nunes com Vorcaro e vê indícios de crimes",
    "nicho": "POLÍTICA",
    "manchete": "PF VÊ INDÍCIOS DE CRIMES NA RELAÇÃO DE TOFFOLI, MORAES E NUNES COM VORCARO E ENVIA NOVOS RELATÓRIOS AO STF",
@@ -3499,6 +3492,13 @@
    "manchete": "SELIC ESTÁ EM 13,75% EM DEZ/2026, O MESMO NÍVEL DE DEZ/2022, ANTES DO GOVERNO LULA 3 (VARIAÇÃO DE +0,0 PONTOS)",
    "fonte": "Banco Central",
    "quando": "2026-12-23 19:17"
+  },
+  {
+   "titulo": "Dívida em alta e economia mais fraca: os desafios da equipe econômica de Lula 4",
+   "nicho": "POLÍTICA",
+   "manchete": "DÍVIDA EM ALTA E ECONOMIA MAIS FRACA: OS DESAFIOS DA EQUIPE ECONÔMICA DE LULA 4",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-23 19:47"
   }
  ]
 }
