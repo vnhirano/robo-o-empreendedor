@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Quanto suas LCI e LCA pagarão com o novo IOF? Especialistas calculam impacto",
-   "nicho": "PLANTÃO",
-   "manchete": "RELATOR DO AJUSTE NA CÂMARA VAI POUPAR AGRO DE IMPOSTO MAIOR E FIXAR IR DE 5% PARA LCI E LCA, ENQUANTO TAXAÇÃO DE INCENTIVADOS ASSUSTA INFRAESTRUTURA",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-09 21:47"
-  },
-  {
    "titulo": "Relator taxa LCI e LCA e libera vapes em PL de ajuste fiscal",
    "nicho": "POLÍTICA",
    "manchete": "RELATOR DO AJUSTE ELEVA DE 3,5% PARA 7% A REMUNERAÇÃO DA RECEITA PELA ARRECADAÇÃO DAS CONTRIBUIÇÕES DO SISTEMA S",
@@ -3499,6 +3492,13 @@
    "manchete": "PREFEITO DO RIO SANCIONA TAXA DE TURISMO DE ATÉ R$ 20 POR DIA, MAIS UM NOVO TRIBUTO PARA QUEM VISITA A CIDADE",
    "fonte": "Poder360",
    "quando": "2026-12-23 14:17"
+  },
+  {
+   "titulo": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "nicho": "IA",
+   "manchete": "CANCELAMENTOS DE PEDIDOS DA NVIDIA GERAM EXCESSO DE CHIPS DE IA NO MERCADO DE SEGUNDA MÃO",
+   "fonte": "The Guardian",
+   "quando": "2026-12-23 14:48"
   }
  ]
 }
