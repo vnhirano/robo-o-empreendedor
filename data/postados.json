@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmara deve votar projeto que aumenta impostos de big techs e bancos",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA DEVE VOTAR PROJETO QUE AUMENTA IMPOSTOS DE BIG TECHS E BANCOS, COM GANHO DE R$ 13,7 BI EM 2027 E R$ 58,1 BI ATÉ 2030",
-   "fonte": "g1",
-   "quando": "2026-12-09 22:17"
-  },
-  {
    "titulo": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
    "nicho": "POLÍTICA",
    "manchete": "SENADO APROVA ALÍQUOTA DE 10,5% PARA A CBS EM 2027, NO LUGAR DE 11,3%, PARA SUBSTITUIR PIS E COFINS",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDAS PREVIDENCIÁRIAS DE MEIS SERÃO PERDOADAS AUTOMATICAMENTE EM 2027",
    "fonte": "Metrópoles",
    "quando": "2026-12-23 15:18"
+  },
+  {
+   "titulo": "Congresso promulga norma que dificulta aborto legal em crianças vítimas de violência sexual",
+   "nicho": "POLÍTICA",
+   "manchete": "CONGRESSO PROMULGA SUSPENSÃO DE RESOLUÇÃO DO CONANDA E DIFICULTA ABORTO LEGAL PARA CRIANÇAS VÍTIMAS DE VIOLÊNCIA SEXUAL",
+   "fonte": "g1",
+   "quando": "2026-12-23 15:47"
   }
  ]
 }
