@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "RUBIO CHAMA ZELENSKY DE 'INGRATO' E COBRA 'GRATIDÃO' DOS UCRANIANOS AOS EUA APÓS CRÍTICAS A TRUMP",
-   "fonte": "BBC",
-   "quando": "2026-12-09 20:02"
-  },
-  {
    "titulo": "US House passes stopgap funding bill as government shutdown looms",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CÂMARA DOS EUA APROVA MEDIDA PARA EVITAR PARALISAÇÃO DO GOVERNO, MAS SEM LIMITES AOS GASTOS COM A GUERRA NO IRÃ",
@@ -3499,6 +3492,13 @@
    "manchete": "PRÉVIA DA INFLAÇÃO SOBE 0,67% EM DEZEMBRO E ACUMULA 5,08% EM 2026, SEGUNDO O IPCA-15",
    "fonte": "InfoMoney",
    "quando": "2026-12-23 12:47"
+  },
+  {
+   "titulo": "ANÁLISE:dolar",
+   "nicho": "ANÁLISE",
+   "manchete": "DÓLAR ESTÁ EM R$ 5,66 EM DEZ/2026, ANTES R$ 5,22 EM DEZ/2022, ANTES DO GOVERNO LULA 3: ALTA DE 0,4 PONTOS",
+   "fonte": "Banco Central",
+   "quando": "2026-12-23 13:02"
   }
  ]
 }
