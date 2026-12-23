@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmaraaprova projeto que aumenta impostos de big techs",
-   "nicho": "ECONOMIA",
-   "manchete": "CÂMARA APROVA URGÊNCIA DE PROJETO QUE AUMENTA IMPOSTOS DE BIG TECHS E BANCOS, COM R$ 13,7 BI EM 2027 E R$ 58,1 BI ATÉ 2030",
-   "fonte": "g1",
-   "quando": "2026-12-10 01:32"
-  },
-  {
    "titulo": "Câmara aprova PL que libera cigarro eletrônico e taxa títulos",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA APROVA PL QUE LIBERA CIGARRO ELETRÔNICO E TAXA TÍTULOS, COM ARRECADAÇÃO ESTIMADA EM R$ 13 BILHÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "PREVIDÊNCIA DOS EUA DEVE ESGOTAR SUAS RESERVAS EM 2032, MAIS CEDO DO QUE SE PREVIA, E BENEFÍCIOS PODEM CAIR 25%",
    "fonte": "MarketWatch",
    "quando": "2026-12-23 18:17"
+  },
+  {
+   "titulo": "Trabuco terá na equipe economista ligada à Open Society",
+   "nicho": "POLÍTICA",
+   "manchete": "TRABUCO TERÁ NA EQUIPE DA FAZENDA ECONOMISTA DIRETORA DA OPEN SOCIETY, ONG CRIADA POR GEORGE SOROS",
+   "fonte": "Poder360",
+   "quando": "2026-12-23 18:48"
   }
  ]
 }
