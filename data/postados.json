@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
-   "nicho": "ECONOMIA",
-   "manchete": "JUROS ALTOS: CLASSE MÉDIA GANHA COM APLICAÇÕES, MAS SOFRE COM OS BOLETOS QUE TENTAM COBRIR LACUNAS DEIXADAS PELO ESTADO",
-   "fonte": "g1",
-   "quando": "2026-12-10 13:17"
-  },
-  {
    "titulo": "Rui Costa será o ministro de Minas e Energia do Lula 4",
    "nicho": "POLÍTICA",
    "manchete": "RUI COSTA SERÁ O MINISTRO DE MINAS E ENERGIA DO LULA 4, MAS ANÚNCIO AINDA DEPENDE DE CONVERSA COM SILVEIRA",
@@ -3499,6 +3492,13 @@
    "manchete": "TRABUCO TENTA TORNAR AGENDA ECONÔMICA 'PALATÁVEL' AO PT AO MONTAR EQUIPE DA FAZENDA",
    "fonte": "Estadão",
    "quando": "2026-12-23 22:47"
+  },
+  {
+   "titulo": "De US$ 98 mil a US$ 41 mil: o que aconteceu com o Bitcoin em 2026?",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN CAI DE US$ 98 MIL PARA US$ 41 MIL EM 2026 E TEM SEU PIOR DESEMPENHO DESDE 2022",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2026-12-23 23:18"
   }
  ]
 }
