@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "US House passes stopgap funding bill as government shutdown looms",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "CÂMARA DOS EUA APROVA MEDIDA PARA EVITAR PARALISAÇÃO DO GOVERNO, MAS SEM LIMITES AOS GASTOS COM A GUERRA NO IRÃ",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-09 20:17"
-  },
-  {
    "titulo": "Governo Lula envia 99% dos convites para a posse, inclui Trump, mas deixa Javier Milei de fora",
    "nicho": "GEOPOLÍTICA",
    "manchete": "GOVERNO LULA ENVIA 99% DOS CONVITES PARA A POSSE E INCLUI TRUMP, MAS DEIXA JAVIER MILEI DE FORA",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR ESTÁ EM R$ 5,66 EM DEZ/2026, ANTES R$ 5,22 EM DEZ/2022, ANTES DO GOVERNO LULA 3: ALTA DE 0,4 PONTOS",
    "fonte": "Banco Central",
    "quando": "2026-12-23 13:02"
+  },
+  {
+   "titulo": "O Brasil tem a energia que os data centers procuram: falta a regra",
+   "nicho": "IA",
+   "manchete": "DATA CENTERS DOS EUA EMITIRAM 25,7 MILHÕES DE TONELADAS DE CO2 EM UM ANO; BRASIL TEM A ENERGIA QUE ELES PROCURAM, MAS FALTA A REGRA",
+   "fonte": "Canaltech",
+   "quando": "2026-12-23 13:17"
   }
  ]
 }
