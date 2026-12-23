@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Salário mínimo de 2027 deve ser de R$ 1.741; veja valores até 2030",
-   "nicho": "PLANTÃO",
-   "manchete": "SALÁRIO MÍNIMO DE 2027 DEVE SUBIR PARA R$ 1.741 E ESCAPA DO NOVO PLANO DE AJUSTE, SEGUINDO ACIMA DA INFLAÇÃO",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-09 18:02"
-  },
-  {
    "titulo": "Guilherme Boulos defende mandato múltiplo para o Banco Central",
    "nicho": "MERCADO",
    "manchete": "MINISTRO BOULOS DEFENDE MANDATO MÚLTIPLO PARA O BANCO CENTRAL, PARA QUE O BC LEVE EM CONTA OUTROS FATORES ALÉM DA INFLAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "APROVAÇÃO DE LULA CAI PARA 47% E DESAPROVAÇÃO CHEGA A 45%, NA PESQUISA QUAEST DIVULGADA NESTA QUARTA",
    "fonte": "Poder360",
    "quando": "2026-12-23 10:48"
+  },
+  {
+   "titulo": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "BRASIL SUPERA 3 MILHÕES DE VEÍCULOS EMPLACADOS PELA 1ª VEZ EM 12 ANOS, DIZ PESQUISA",
+   "fonte": "G1",
+   "quando": "2026-12-23 11:17"
   }
  ]
 }
