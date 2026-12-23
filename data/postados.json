@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmara aprova PL que libera cigarro eletrônico e taxa títulos",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA APROVA PL QUE LIBERA CIGARRO ELETRÔNICO E TAXA TÍTULOS, COM ARRECADAÇÃO ESTIMADA EM R$ 13 BILHÕES",
-   "fonte": "Poder360",
-   "quando": "2026-12-10 01:47"
-  },
-  {
    "titulo": "Kits importados puxam 90% da alta da produção nacional",
    "nicho": "AUTOMOTIVO",
    "manchete": "KITS IMPORTADOS PUXAM 90% DA ALTA DA PRODUÇÃO NACIONAL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRABUCO TERÁ NA EQUIPE DA FAZENDA ECONOMISTA DIRETORA DA OPEN SOCIETY, ONG CRIADA POR GEORGE SOROS",
    "fonte": "Poder360",
    "quando": "2026-12-23 18:48"
+  },
+  {
+   "titulo": "ANÁLISE:selic",
+   "nicho": "ANÁLISE",
+   "manchete": "SELIC ESTÁ EM 13,75% EM DEZ/2026, O MESMO NÍVEL DE DEZ/2022, ANTES DO GOVERNO LULA 3 (VARIAÇÃO DE +0,0 PONTOS)",
+   "fonte": "Banco Central",
+   "quando": "2026-12-23 19:17"
   }
  ]
 }
