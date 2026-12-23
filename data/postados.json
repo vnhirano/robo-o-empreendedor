@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo oferece R$ 10 mi de verba da saúde a deputado por voto no pacote fiscal, dizem parlamentares",
-   "nicho": "PLANTÃO",
-   "manchete": "GOVERNO OFERECE R$ 10 MI EM VERBA DA SAÚDE A DEPUTADO POR VOTO NO PACOTE FISCAL, DIZEM PARLAMENTARES",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-09 15:47"
-  },
-  {
    "titulo": "Ao vivo: Senado vota PL que regulamenta e tributa serviços de streaming",
    "nicho": "POLÍTICA",
    "manchete": "SENADO VOTA PL QUE TRIBUTA STREAMING COM CONTRIBUIÇÃO DE ATÉ 4% SOBRE A RECEITA BRUTA DAS PLATAFORMAS",
@@ -3499,6 +3492,13 @@
    "manchete": "EXPORTADORES COBRAM DO GOVERNO LULA AGILIDADE NO LEILÃO DO TECON-10 E CRITICAM DEMORA DO MINISTÉRIO DE PORTOS E AEROPORTOS",
    "fonte": "Poder360",
    "quando": "2026-12-23 00:47"
+  },
+  {
+   "titulo": "Trabuco pode anunciar equipe do Ministério da Fazenda na quarta",
+   "nicho": "ECONOMIA",
+   "manchete": "TRABUCO PODE ANUNCIAR EQUIPE DO MINISTÉRIO DA FAZENDA JÁ NESTA QUARTA, COM NOMES DE EXPERIÊNCIA EM CONTAS PÚBLICAS",
+   "fonte": "g1",
+   "quando": "2026-12-23 01:17"
   }
  ]
 }
