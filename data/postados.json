@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Discurso de Lula lido por Alckmin cobra responsabilidade de plataformas digitais no combate à violência contra mulheres",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA QUER QUE PLATAFORMAS DIGITAIS SEJAM RESPONSABILIZADAS POR CONTEÚDOS QUE INCENTIVEM MISOGINIA E VIOLÊNCIA CONTRA MULHERES",
-   "fonte": "g1",
-   "quando": "2026-12-09 15:17"
-  },
-  {
    "titulo": "Governo oferece R$ 10 mi de verba da saúde a deputado por voto no pacote fiscal, dizem parlamentares",
    "nicho": "PLANTÃO",
    "manchete": "GOVERNO OFERECE R$ 10 MI EM VERBA DA SAÚDE A DEPUTADO POR VOTO NO PACOTE FISCAL, DIZEM PARLAMENTARES",
@@ -3499,6 +3492,13 @@
    "manchete": "FALHAS EXPÕEM DADOS DE 471 MIL CHAVES PIX, DIZ BANCO CENTRAL",
    "fonte": "Poder360",
    "quando": "2026-12-23 00:33"
+  },
+  {
+   "titulo": "Associações cobram agilidade para definição do leilão do Tecon-10",
+   "nicho": "POLÍTICA",
+   "manchete": "EXPORTADORES COBRAM DO GOVERNO LULA AGILIDADE NO LEILÃO DO TECON-10 E CRITICAM DEMORA DO MINISTÉRIO DE PORTOS E AEROPORTOS",
+   "fonte": "Poder360",
+   "quando": "2026-12-23 00:47"
   }
  ]
 }
