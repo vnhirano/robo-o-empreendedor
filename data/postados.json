@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão",
-   "nicho": "MERCADO",
-   "manchete": "CÂMARA DO RIO APROVA NOVA TAXA DE HOSPEDAGEM PARA TURISTAS, MAS PROJETO AINDA PRECISA DE SEGUNDA VOTAÇÃO",
-   "fonte": "Money Times",
-   "quando": "2026-12-10 10:17"
-  },
-  {
    "titulo": "Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity",
    "nicho": "PLANTÃO",
    "manchete": "NVIDIA CORTA SALÁRIO DE JENSEN HUANG PARA US$ 1 E ELE PERDE US$ 189 MILHÕES EM AÇÕES NÃO CONSOLIDADAS, EM MEIO A ESCÂNDALO DE SUPOSTA ESPIONAGEM NA CHINA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA ANUNCIA 10 MINISTROS PARA O 4º GOVERNO, COM O SENADOR CAMILO SANTANA NA CASA CIVIL E GLEISI ENTRE OS NOMES",
    "fonte": "G1",
    "quando": "2026-12-23 20:17"
+  },
+  {
+   "titulo": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "APOIADORES DO HEZBOLLAH BLOQUEIAM ACESSO AO AEROPORTO DE BEIRUTE E FECHAM ESTRADAS EM PROTESTO CONTRA O DESARMAMENTO DO GRUPO",
+   "fonte": "BBC",
+   "quando": "2026-12-23 20:32"
   }
  ]
 }
