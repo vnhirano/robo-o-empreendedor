@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "França propõe até 5 anos de prisão para quem usar criptomoedas anônimas e mixers",
-   "nicho": "CRIPTO",
-   "manchete": "FRANÇA PROPÕE ATÉ 5 ANOS DE PRISÃO PARA QUEM USAR CRIPTOMOEDAS ANÔNIMAS E MIXERS, E CRIA CADASTRO NACIONAL DE INVESTIDORES",
-   "fonte": "Livecoins",
-   "quando": "2026-12-10 00:17"
-  },
-  {
    "titulo": "Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original",
    "nicho": "POLÍTICA",
    "manchete": "CONGRESSO E GOVERNO FECHAM ACORDO QUE REDUZ O CORTE EM EMENDAS PARLAMENTARES A UM TERÇO DA PROPOSTA ORIGINAL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRABUCO ANUNCIA FELIPE SALTO, ESPECIALISTA EM CONTAS PÚBLICAS, COMO SECRETÁRIO DO TESOURO NACIONAL NO NOVO GOVERNO LULA",
    "fonte": "G1",
    "quando": "2026-12-23 16:47"
+  },
+  {
+   "titulo": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
+   "nicho": "ECONOMIA",
+   "manchete": "TRABUCO ANUNCIA SAMUEL PESSÔA, ECONOMISTA DO BTG, PARA COMANDAR A SECRETARIA DE POLÍTICA ECONÔMICA DA FAZENDA",
+   "fonte": "g1",
+   "quando": "2026-12-23 17:17"
   }
  ]
 }
