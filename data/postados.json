@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Onde investir em 2027? Bolsa pode chegar a 205 mil pontos, mas analistas fazem alerta - Suno",
-   "nicho": "MERCADO",
-   "manchete": "BOLSA PODE CHEGAR A 205 MIL PONTOS EM 2027, MAS ANALISTAS FAZEM ALERTA SOBRE ONDE INVESTIR",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "quando": "2026-12-09 18:47"
-  },
-  {
    "titulo": "Trump deporta quase 30.000 imigrantes para países fora de sua origem",
    "nicho": "POLÍTICA",
    "manchete": "TRUMP DEPORTA QUASE 30.000 IMIGRANTES PARA 31 PAÍSES FORA DE SUA ORIGEM DESDE JANEIRO DE 2025",
@@ -3499,6 +3492,13 @@
    "manchete": "DATAFOLHA: 34% ACHAM TRABUCO NA FAZENDA ÓTIMO OU BOM, E SÓ 19% CLASSIFICAM COMO RUIM OU PÉSSIMO",
    "fonte": "Poder360",
    "quando": "2026-12-23 11:47"
+  },
+  {
+   "titulo": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "nicho": "PLANTÃO",
+   "manchete": "CHINA ESTUDA AMPLIAR RESTRIÇÕES À EXPORTAÇÃO DE TERRAS RARAS EM DISPUTA COM OS EUA SOBRE A LEI DE CHIPS",
+   "fonte": "Reuters",
+   "quando": "2026-12-23 12:17"
   }
  ]
 }
