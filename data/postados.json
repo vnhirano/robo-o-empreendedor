@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO E GOVERNO FECHAM ACORDO QUE REDUZ O CORTE EM EMENDAS PARLAMENTARES A UM TERÇO DA PROPOSTA ORIGINAL",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-10 00:47"
-  },
-  {
    "titulo": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
    "nicho": "PLANTÃO",
    "manchete": "HUTHIS ATACAM ARRANHA-CÉU DE 99 ANDARES EM RIAD, CAPITAL DA ARÁBIA SAUDITA, E DEIXAM 13 FERIDOS",
@@ -3499,6 +3492,13 @@
    "manchete": "TRABUCO ANUNCIA SAMUEL PESSÔA, ECONOMISTA DO BTG, PARA COMANDAR A SECRETARIA DE POLÍTICA ECONÔMICA DA FAZENDA",
    "fonte": "g1",
    "quando": "2026-12-23 17:17"
+  },
+  {
+   "titulo": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
+   "nicho": "MERCADO",
+   "manchete": "FED DEVE SUBIR JUROS NESTE MÊS E FAZER MAIS DOIS AUMENTOS NO INÍCIO DE 2027, SEGUNDO APOSTAS DO MERCADO, APÓS INFLAÇÃO SEGUIR ALTA NOS EUA",
+   "fonte": "Money Times",
+   "quando": "2026-12-23 17:47"
   }
  ]
 }
