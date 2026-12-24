@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Shell converte mais de 1 bilhão de ações da Raízen; o que muda na participação?",
-   "nicho": "MERCADO",
-   "manchete": "SHELL CONVERTE MAIS DE 1 BILHÃO DE AÇÕES DA RAÍZEN E MEXE NA PARTICIPAÇÃO DA GIGANTE BRASILEIRA DO SETOR",
-   "fonte": "Estadão",
-   "quando": "2026-12-11 13:47"
-  },
-  {
    "titulo": "Meta lança plano pago do Edits com 200 GB na nuvem e mais recursos de IA",
    "nicho": "IA",
    "manchete": "META LANÇA EDITS PLUS POR R$ 20 POR MÊS, COM 200 GB NA NUVEM E MAIS RECURSOS DE IA PARA EDITAR VÍDEOS",
@@ -3499,6 +3492,13 @@
    "manchete": "CANCELAMENTO DE VOOS EM GUARULHOS DEIXA AEROPORTO LOTADO NA VÉSPERA DE NATAL, REVOLTA PASSAGEIROS E TEM PRESENÇA DA PF",
    "fonte": "G1",
    "quando": "2026-12-24 18:18"
+  },
+  {
+   "titulo": "Ripple vê bancos impulsionarem mercado de stablecoins no Brasil após regulação",
+   "nicho": "CRIPTO",
+   "manchete": "RIPPLE VÊ BANCOS IMPULSIONANDO O MERCADO DE STABLECOINS NO BRASIL DEPOIS DA REGULAÇÃO",
+   "fonte": "Exame",
+   "quando": "2026-12-24 18:33"
   }
  ]
 }
