@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "CFMOTO aumenta preços de suas motos e anuncia novo lote",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "CFMOTO AUMENTA PREÇO DE SUAS MOTOS E CULPA DÓLAR E NOVA REFORMA TRIBUTÁRIA PELOS NOVOS VALORES",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-11 12:47"
-  },
-  {
    "titulo": "Bitcoin (BTC) cai e amplia queda da semana para quase 10%; veja preços das criptomoedas nesta sexta-feira (11)",
    "nicho": "MERCADO",
    "manchete": "BITCOIN CAI E AMPLIA QUEDA DA SEMANA PARA QUASE 10%, COTADO A US$ 46.927 NESTA SEXTA-FEIRA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO CONCENTRA BOLSA FAMÍLIA EM 4 DIAS ÚTEIS EM 2027, NO LUGAR DO PRAZO DE 10 DIAS",
    "fonte": "Poder360",
    "quando": "2026-12-24 17:17"
+  },
+  {
+   "titulo": "Russia’s largest bank Sberbank rolls out crypto trading",
+   "nicho": "CRIPTO",
+   "manchete": "MAIOR BANCO DA RÚSSIA, SBERBANK, LIBERA COMPRA E VENDA DE BITCOIN E ETHER NO APLICATIVO, DEPOIS DE MAIS DE 40 MIL PEDIDOS DE CARTEIRA CRIPTO DESDE DEZEMBRO",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-24 17:48"
   }
  ]
 }
