@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dino envia a Fachin pedido para investigar instituto ligado a Mendonça",
-   "nicho": "POLÍTICA",
-   "manchete": "DINO VÊ INDÍCIOS CONTRA MENDONÇA E ENVIA A FACHIN PEDIDO PARA INVESTIGAR INSTITUTO LIGADO AO MINISTRO DO STF",
-   "fonte": "Poder360",
-   "quando": "2026-12-11 19:32"
-  },
-  {
    "titulo": "Grupo que discute reforma do Judiciário adia apresentação de proposta para abril",
    "nicho": "POLÍTICA",
    "manchete": "GRUPO QUE DISCUTE REFORMA DO JUDICIÁRIO ADIA PARA ABRIL DE 2027 A CONCLUSÃO DOS TRABALHOS E A PROPOSTA AO STF",
@@ -3499,6 +3492,13 @@
    "manchete": "ETIQUETA 'DEDO-DURO' NO VIDRO VAI MOSTRAR A ORIGEM DO MOTOR, DO CÂMBIO E DA BATERIA A PARTIR DE 2028, COM REGRA DE 50% DE CONTEÚDO NACIONAL",
    "fonte": "AutoPapo",
    "quando": "2026-12-24 23:17"
+  },
+  {
+   "titulo": "4 regiões de SP entram em estado de atenção; 103 mil imóveis ficam sem luz",
+   "nicho": "EM ALTA",
+   "manchete": "4 REGIÕES DE SP ENTRAM EM ESTADO DE ATENÇÃO E 103 MIL IMÓVEIS FICAM SEM LUZ",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-24 23:47"
   }
  ]
 }
