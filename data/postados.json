@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Meta lança plano pago do Edits com 200 GB na nuvem e mais recursos de IA",
-   "nicho": "IA",
-   "manchete": "META LANÇA EDITS PLUS POR R$ 20 POR MÊS, COM 200 GB NA NUVEM E MAIS RECURSOS DE IA PARA EDITAR VÍDEOS",
-   "fonte": "Canaltech",
-   "quando": "2026-12-11 14:17"
-  },
-  {
    "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA APROVA FINANCIAMENTO PRIVADO DE CAMPANHAS SEM LIMITE DE VALOR, EM VITÓRIA DO CENTRÃO DENTRO DA PEC DO AJUSTE FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "RIPPLE VÊ BANCOS IMPULSIONANDO O MERCADO DE STABLECOINS NO BRASIL DEPOIS DA REGULAÇÃO",
    "fonte": "Exame",
    "quando": "2026-12-24 18:33"
+  },
+  {
+   "titulo": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN SE APROXIMA DE US$ 50 MIL COM ALÍVIO DAS TENSÕES GLOBAIS, MAS RALLY DE NATAL ENFRENTA RISCOS",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-24 18:47"
   }
  ]
 }
