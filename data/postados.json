@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto",
-   "nicho": "PLANTÃO",
-   "manchete": "SENADO APROVA EM PRIMEIRO TURNO A PEC DO AJUSTE FISCAL APÓS MUDANÇAS NO TEXTO, COM CORTE EM EMENDAS E SEM TRECHO SOBRE 6X1",
-   "fonte": "G1",
-   "quando": "2026-12-10 16:17"
-  },
-  {
    "titulo": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
    "nicho": "PLANTÃO",
    "manchete": "ISRAEL: EISENKOT TIRA NETANYAHU DO PODER E ASSUME COM NOVO GOVERNO FRÁGIL; TRUMP JÁ O CONVIDOU PARA A CASA BRANCA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA REGULAMENTA LICENÇA-PATERNIDADE: 10 DIAS EM 2027, 15 DIAS EM 2028 E 20 DIAS EM 2029, COM PAGAMENTO DO SALÁRIO-PATERNIDADE",
    "fonte": "Poder360",
    "quando": "2026-12-24 02:17"
+  },
+  {
+   "titulo": "Lula escolhe advogado de Lulinha para comandar Ministério da Justiça",
+   "nicho": "EM ALTA",
+   "manchete": "LULA ESCOLHE ADVOGADO DE LULINHA PARA COMANDAR O MINISTÉRIO DA JUSTIÇA NO SEU 4º GOVERNO",
+   "fonte": "Gazeta do Povo",
+   "quando": "2026-12-24 02:47"
   }
  ]
 }
