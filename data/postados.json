@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Servidor do STF investigado em esquema sobre venda de sentenças recebeu R$ 256 mil",
-   "nicho": "POLÍTICA",
-   "manchete": "SERVIDOR DO STF INVESTIGADO EM ESQUEMA DE VENDA DE SENTENÇAS RECEBEU R$ 256 MIL, ALVO DA OPERAÇÃO DESENTRANHAMENTO DA PF",
-   "fonte": "g1",
-   "quando": "2026-12-11 18:47"
-  },
-  {
    "titulo": "Ataque hacker à Caixa desviou cerca de R$ 140 milhões via Pix",
    "nicho": "PLANTÃO",
    "manchete": "ATAQUE HACKER À CAIXA, ESTATAL, DESVIA CERCA DE R$ 140 MILHÕES VIA PIX",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE DECIDIRÁ NAS PRÓXIMAS SEMANAS SOBRE AÇÃO CONTRA CUBA, E BRASIL REPUDIA AMEAÇAS DE USO DA FORÇA",
    "fonte": "Poder360",
    "quando": "2026-12-24 22:17"
+  },
+  {
+   "titulo": "TRF-1 manda soltar ex-assessor do STJ acusado de vender decisões",
+   "nicho": "POLÍTICA",
+   "manchete": "TRF-1 MANDA SOLTAR EX-ASSESSOR DO STJ ACUSADO DE VENDER DECISÕES, QUE PASSA A USAR TORNOZELEIRA ELETRÔNICA",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 22:47"
   }
  ]
 }
