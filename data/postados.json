@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Diplomação de Lula no TSE reúne mais de 50 ministros e políticos",
-   "nicho": "POLÍTICA",
-   "manchete": "DIPLOMAÇÃO DE LULA NO TSE REÚNE MAIS DE 50 MINISTROS E POLÍTICOS EM CERIMÔNIA NA SEDE DO TRIBUNAL",
-   "fonte": "Poder360",
-   "quando": "2026-12-11 00:47"
-  },
-  {
    "titulo": "Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado",
    "nicho": "MERCADO",
    "manchete": "SENADO LIMITA AO AGRO REGRA QUE PERMITIA A BANCOS USAR CALOTES PARA PAGAR IMPOSTOS, E BB DEVE SER O MAIOR BENEFICIADO",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP SANCIONA PACOTE AGRÍCOLA DE US$ 1,4 TRILHÃO E AMPLIA SUBSÍDIOS AOS PRODUTORES RURAIS NOS EUA",
    "fonte": "g1",
    "quando": "2026-12-24 11:17"
+  },
+  {
+   "titulo": "Abono PIS/Pasep 2026: R$ 263 milhões ainda estão disponíveis para saque; veja como retirar",
+   "nicho": "ECONOMIA",
+   "manchete": "ABONO PIS/PASEP 2026: R$ 263 MILHÕES SEGUEM SEM SAQUE, E MAIS DE 276 MIL TRABALHADORES AINDA NÃO RETIRARAM O DINHEIRO",
+   "fonte": "g1",
+   "quando": "2026-12-24 11:48"
   }
  ]
 }
