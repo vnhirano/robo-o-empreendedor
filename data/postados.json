@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ministro do Planejamento estima redução de R$ 8 bi da economia com pacote fiscal em 2027 após mudanças no Congresso",
-   "nicho": "POLÍTICA",
-   "manchete": "ECONOMIA COM O PACOTE FISCAL CAI R$ 8 BI EM 2027 APÓS MUDANÇAS NO CONGRESSO, ESTIMA MINISTRO DO PLANEJAMENTO",
-   "fonte": "O GLOBO",
-   "quando": "2026-12-11 15:17"
-  },
-  {
    "titulo": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
    "nicho": "ECONOMIA",
    "manchete": "IPCA DE NOVEMBRO SOBE 0,36%, E CARNE, CEBOLA E TOMATE PUXAM A MAIOR ALTA DO PREÇO DOS ALIMENTOS DESDE 2022",
@@ -3499,6 +3492,13 @@
    "manchete": "PGR PEDE QUE FACHIN REASSUMA A RELATORIA E A SUPERVISÃO DE TODOS OS PROCESSOS DO CASO MASTER NO STF",
    "fonte": "Terra",
    "quando": "2026-12-24 19:18"
+  },
+  {
+   "titulo": "Eduardo Bolsonaro associa indicação de ministros de Lula a escândalos",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA JÁ CONFIRMOU 18 MINISTROS PARA O 4º MANDATO, DEPOIS DE ANUNCIAR MAIS 10 EM UM ÚNICO DIA",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 19:34"
   }
  ]
 }
