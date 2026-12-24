@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA APROVA FINANCIAMENTO PRIVADO DE CAMPANHAS SEM LIMITE DE VALOR, EM VITÓRIA DO CENTRÃO DENTRO DA PEC DO AJUSTE FISCAL",
-   "fonte": "g1",
-   "quando": "2026-12-11 14:47"
-  },
-  {
    "titulo": "Ministro do Planejamento estima redução de R$ 8 bi da economia com pacote fiscal em 2027 após mudanças no Congresso",
    "nicho": "POLÍTICA",
    "manchete": "ECONOMIA COM O PACOTE FISCAL CAI R$ 8 BI EM 2027 APÓS MUDANÇAS NO CONGRESSO, ESTIMA MINISTRO DO PLANEJAMENTO",
@@ -3499,6 +3492,13 @@
    "manchete": "BITCOIN SE APROXIMA DE US$ 50 MIL COM ALÍVIO DAS TENSÕES GLOBAIS, MAS RALLY DE NATAL ENFRENTA RISCOS",
    "fonte": "Cointelegraph",
    "quando": "2026-12-24 18:47"
+  },
+  {
+   "titulo": "PGR pede que Fachin reassuma relatoria de todos os processos do caso Master no STF",
+   "nicho": "EM ALTA",
+   "manchete": "PGR PEDE QUE FACHIN REASSUMA A RELATORIA E A SUPERVISÃO DE TODOS OS PROCESSOS DO CASO MASTER NO STF",
+   "fonte": "Terra",
+   "quando": "2026-12-24 19:18"
   }
  ]
 }
