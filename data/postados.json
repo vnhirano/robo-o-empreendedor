@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Banco do Brasil (BBSA3) esclarece notícia sobre possível troca de comando",
-   "nicho": "MERCADO",
-   "manchete": "BANCO DO BRASIL DIZ QUE NÃO RECEBEU NENHUMA MANIFESTAÇÃO DE LULA SOBRE TROCA NO COMANDO DA ESTATAL",
-   "fonte": "Money Times",
-   "quando": "2026-12-11 17:47"
-  },
-  {
    "titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
    "nicho": "MERCADO",
    "manchete": "FED MUDA DE TOM E PASSA A FALAR DURAMENTE EM ELEVAR JUROS APÓS MAIS DE UM ANO DE INFLAÇÃO TEIMOSAMENTE ALTA NOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "FUTURA SECRETÁRIA DE REFORMAS ECONÔMICAS, ALINHADA AO GOVERNO LULA, DEFENDE AJUSTE COM AUMENTO DE ARRECADAÇÃO",
    "fonte": "Poder360",
    "quando": "2026-12-24 21:17"
+  },
+  {
+   "titulo": "‘CNH de automático’: quem fizer a prova sem embreagem pode ficar proibido de dirigir manual",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "CNH SÓ NO AUTOMÁTICO PODE VIRAR PROIBIÇÃO DE DIRIGIR CARRO MANUAL, E PROJETO JÁ FOI APROVADO NA CCJ DA CÂMARA",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-24 21:48"
   }
  ]
 }
