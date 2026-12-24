@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "O tamanho do ajuste: pacote fiscal de R$ 100 bilhões é desidratado, e economistas veem medidas como insuficientes",
-   "nicho": "MERCADO",
-   "manchete": "PACOTE FISCAL DE R$ 100 BI DO GOVERNO DEVE MELHORAR AS CONTAS BEM MENOS DO QUE ANUNCIADO, E QUASE NADA SAI DAS DESPESAS DO PRÓPRIO EXECUTIVO, DIZEM ECONOMISTAS",
-   "fonte": "Money Times",
-   "quando": "2026-12-11 02:47"
-  },
-  {
    "titulo": "ANÁLISE: Fundos eleitorais e emendas fortaleceram Congresso e reduziram poder do Executivo",
    "nicho": "POLÍTICA",
    "manchete": "ANÁLISE: FUNDOS ELEITORAIS E EMENDAS FORTALECERAM O CONGRESSO E REDUZIRAM O PODER DO EXECUTIVO",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL SOBE DE 71,7% DO PIB EM DEZ/2022 PARA 83,3% EM OUT/2026, ALTA DE 11,6 PONTOS",
    "fonte": "Banco Central",
    "quando": "2026-12-24 13:17"
+  },
+  {
+   "titulo": "Maioria crê que Lula cumprirá só parte das promessas, diz Datafolha",
+   "nicho": "POLÍTICA",
+   "manchete": "MAIORIA DOS BRASILEIROS ACHA QUE LULA SÓ VAI CUMPRIR PARTE DAS PROMESSAS, E 25% DIZEM QUE ELE NÃO CUMPRIRÁ NENHUMA",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 13:48"
   }
  ]
 }
