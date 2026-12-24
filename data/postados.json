@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fachin marca para próxima semana julgamento de ações que questionam regras da escala 5x2",
-   "nicho": "POLÍTICA",
-   "manchete": "FACHIN MARCA PARA A PRÓXIMA SEGUNDA (14) A RETOMADA DO JULGAMENTO DE 4 AÇÕES QUE QUESTIONAM AS REGRAS DA ESCALA 5X2",
-   "fonte": "g1",
-   "quando": "2026-12-11 11:32"
-  },
-  {
    "titulo": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
    "nicho": "PLANTÃO",
    "manchete": "PETRÓLEO CAI 5% APÓS VOTAÇÃO NA CÂMARA DOS EUA PARA CONTER GUERRA COM O IRÃ, E BRENT FICA ABAIXO DE US$ 85",
@@ -3499,6 +3492,13 @@
    "manchete": "35% DOS BRASILEIROS ESPERAM GOVERNO LULA 4 RUIM OU PÉSSIMO, UM RECORDE NEGATIVO, DIZ DATAFOLHA",
    "fonte": "Correio Braziliense",
    "quando": "2026-12-24 15:17"
+  },
+  {
+   "titulo": "Filho de Maduro diz que houve “traição” na captura do pai pelos EUA",
+   "nicho": "POLÍTICA",
+   "manchete": "FILHO DE MADURO FALA EM \"TRAIÇÃO\" NA CAPTURA DO PAI PELOS EUA E ADMITE DIVERGÊNCIAS COM DELCY RODRÍGUEZ",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 15:47"
   }
  ]
 }
