@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ataque hacker à Caixa desviou cerca de R$ 140 milhões via Pix",
-   "nicho": "PLANTÃO",
-   "manchete": "ATAQUE HACKER À CAIXA, ESTATAL, DESVIA CERCA DE R$ 140 MILHÕES VIA PIX",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-11 19:17"
-  },
-  {
    "titulo": "Dino envia a Fachin pedido para investigar instituto ligado a Mendonça",
    "nicho": "POLÍTICA",
    "manchete": "DINO VÊ INDÍCIOS CONTRA MENDONÇA E ENVIA A FACHIN PEDIDO PARA INVESTIGAR INSTITUTO LIGADO AO MINISTRO DO STF",
@@ -3499,6 +3492,13 @@
    "manchete": "TRF-1 MANDA SOLTAR EX-ASSESSOR DO STJ ACUSADO DE VENDER DECISÕES, QUE PASSA A USAR TORNOZELEIRA ELETRÔNICA",
    "fonte": "Poder360",
    "quando": "2026-12-24 22:47"
+  },
+  {
+   "titulo": "Etiqueta ‘dedo-duro’ vai revelar os carros ‘sabor nacionais’",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "ETIQUETA 'DEDO-DURO' NO VIDRO VAI MOSTRAR A ORIGEM DO MOTOR, DO CÂMBIO E DA BATERIA A PARTIR DE 2028, COM REGRA DE 50% DE CONTEÚDO NACIONAL",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-24 23:17"
   }
  ]
 }
