@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-   "nicho": "MERCADO",
-   "manchete": "FED MUDA DE TOM E PASSA A FALAR DURAMENTE EM ELEVAR JUROS APÓS MAIS DE UM ANO DE INFLAÇÃO TEIMOSAMENTE ALTA NOS EUA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-11 18:17"
-  },
-  {
    "titulo": "Servidor do STF investigado em esquema sobre venda de sentenças recebeu R$ 256 mil",
    "nicho": "POLÍTICA",
    "manchete": "SERVIDOR DO STF INVESTIGADO EM ESQUEMA DE VENDA DE SENTENÇAS RECEBEU R$ 256 MIL, ALVO DA OPERAÇÃO DESENTRANHAMENTO DA PF",
@@ -3499,6 +3492,13 @@
    "manchete": "CNH SÓ NO AUTOMÁTICO PODE VIRAR PROIBIÇÃO DE DIRIGIR CARRO MANUAL, E PROJETO JÁ FOI APROVADO NA CCJ DA CÂMARA",
    "fonte": "AutoPapo",
    "quando": "2026-12-24 21:48"
+  },
+  {
+   "titulo": "Trump diz que decidirá sobre ação contra Cuba nas próximas semanas",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP DIZ QUE DECIDIRÁ NAS PRÓXIMAS SEMANAS SOBRE AÇÃO CONTRA CUBA, E BRASIL REPUDIA AMEAÇAS DE USO DA FORÇA",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 22:17"
   }
  ]
 }
