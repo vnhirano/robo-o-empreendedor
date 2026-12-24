@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
-   "nicho": "ECONOMIA",
-   "manchete": "CÂMARA APROVA EM 2º TURNO PEC DO CORTE DE GASTOS COM 362 VOTOS A FAVOR E 121 CONTRÁRIOS",
-   "fonte": "g1",
-   "quando": "2026-12-11 17:17"
-  },
-  {
    "titulo": "Banco do Brasil (BBSA3) esclarece notícia sobre possível troca de comando",
    "nicho": "MERCADO",
    "manchete": "BANCO DO BRASIL DIZ QUE NÃO RECEBEU NENHUMA MANIFESTAÇÃO DE LULA SOBRE TROCA NO COMANDO DA ESTATAL",
@@ -3499,6 +3492,13 @@
    "manchete": "MORAES REDUZ PENAS DE MAIS 57 CONDENADOS PELO 8 DE JANEIRO, COM BASE NA LEI DA DOSIMETRIA PROMULGADA PELO CONGRESSO",
    "fonte": "Poder360",
    "quando": "2026-12-24 20:47"
+  },
+  {
+   "titulo": "Alinhada ao governo, Laura Carvalho defende ajuste com aumento de arrecadação",
+   "nicho": "POLÍTICA",
+   "manchete": "FUTURA SECRETÁRIA DE REFORMAS ECONÔMICAS, ALINHADA AO GOVERNO LULA, DEFENDE AJUSTE COM AUMENTO DE ARRECADAÇÃO",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 21:17"
   }
  ]
 }
