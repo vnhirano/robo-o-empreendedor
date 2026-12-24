@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin (BTC) cai e amplia queda da semana para quase 10%; veja preços das criptomoedas nesta sexta-feira (11)",
-   "nicho": "MERCADO",
-   "manchete": "BITCOIN CAI E AMPLIA QUEDA DA SEMANA PARA QUASE 10%, COTADO A US$ 46.927 NESTA SEXTA-FEIRA",
-   "fonte": "Money Times",
-   "quando": "2026-12-11 13:17"
-  },
-  {
    "titulo": "Shell converte mais de 1 bilhão de ações da Raízen; o que muda na participação?",
    "nicho": "MERCADO",
    "manchete": "SHELL CONVERTE MAIS DE 1 BILHÃO DE AÇÕES DA RAÍZEN E MEXE NA PARTICIPAÇÃO DA GIGANTE BRASILEIRA DO SETOR",
@@ -3499,6 +3492,13 @@
    "manchete": "MAIOR BANCO DA RÚSSIA, SBERBANK, LIBERA COMPRA E VENDA DE BITCOIN E ETHER NO APLICATIVO, DEPOIS DE MAIS DE 40 MIL PEDIDOS DE CARTEIRA CRIPTO DESDE DEZEMBRO",
    "fonte": "Cointelegraph",
    "quando": "2026-12-24 17:48"
+  },
+  {
+   "titulo": "Cancelamento de voos em Guarulhos deixa aeroporto lotado, revolta passageiros e tem presença da PF em SP",
+   "nicho": "PLANTÃO",
+   "manchete": "CANCELAMENTO DE VOOS EM GUARULHOS DEIXA AEROPORTO LOTADO NA VÉSPERA DE NATAL, REVOLTA PASSAGEIROS E TEM PRESENÇA DA PF",
+   "fonte": "G1",
+   "quando": "2026-12-24 18:18"
   }
  ]
 }
