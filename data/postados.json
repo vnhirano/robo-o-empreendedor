@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PF mira servidor do STF em operação contra suspeitas de corrupção e lavagem de dinheiro",
-   "nicho": "POLÍTICA",
-   "manchete": "PF MIRA SERVIDOR DO STF EM NOVA FASE DA OPERAÇÃO SISAMNES, QUE APURA SUSPEITA DE VENDA DE DECISÕES JUDICIAIS",
-   "fonte": "g1",
-   "quando": "2026-12-10 14:47"
-  },
-  {
    "titulo": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
    "nicho": "POLÍTICA",
    "manchete": "PREFEITO DE RIO BONITO, MARCOS ABRAHÃO, É ASSASSINADO ENQUANTO CAMINHAVA EM CICLOVIA",
@@ -3499,6 +3492,13 @@
    "manchete": "ADVOGADO DE LULINHA SERÁ MINISTRO DA JUSTIÇA NO GOVERNO LULA 4",
    "fonte": "Estadão",
    "quando": "2026-12-24 00:17"
+  },
+  {
+   "titulo": "China estuda banir produção e reparo de rigs de mineração de bitcoin e criptomoedas",
+   "nicho": "CRIPTO",
+   "manchete": "CHINA ESTUDA BANIR PRODUÇÃO E REPARO DE EQUIPAMENTOS DE MINERAÇÃO DE BITCOIN E CRIPTOMOEDAS",
+   "fonte": "Livecoins",
+   "quando": "2026-12-24 00:47"
   }
  ]
 }
