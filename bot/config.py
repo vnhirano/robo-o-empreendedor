@@ -83,6 +83,11 @@ NICHOS = {
         "https://www.poder360.com.br/feed/",
         "https://g1.globo.com/rss/g1/politica/",
     ],
+    "SÃO PAULO": [
+        _google_news("Tarcísio OR \"governo de São Paulo\" OR \"governo paulista\" investimento OR obras OR privatização OR concessão"),
+        _google_news("\"Prefeitura de São Paulo\" OR \"Ricardo Nunes\" OR Sabesp OR \"Metrô de SP\" OR \"economia paulista\" OR Seade"),
+        _google_news("\"São Paulo\" estado recorde OR queda OR alta números segurança OR emprego OR investimentos OR arrecadação"),
+    ],
     "CRIPTO": [
         _google_news("bitcoin OR criptomoedas OR ethereum OR stablecoin OR cripto"),
         "https://livecoins.com.br/feed/",
@@ -120,9 +125,9 @@ RAPIDAS_MAX = 4
 HORAS_ANALISE = [10, 16]
 
 # Ordem do rodízio de temas (política e economia aparecem mais vezes: são as que mais engajam)
-RODIZIO = ["POLÍTICA", "ECONOMIA", "MERCADO", "POLÍTICA", "GEOPOLÍTICA", "ECONOMIA",
-           "NEGÓCIOS", "POLÍTICA", "CRIPTO", "ECONOMIA", "IMOBILIÁRIO", "POLÍTICA",
-           "AUTOMOTIVO", "MERCADO", "IA", "EMPREENDEDORISMO"]
+RODIZIO = ["POLÍTICA", "SÃO PAULO", "ECONOMIA", "MERCADO", "POLÍTICA", "GEOPOLÍTICA",
+           "SÃO PAULO", "ECONOMIA", "NEGÓCIOS", "POLÍTICA", "CRIPTO", "SÃO PAULO",
+           "ECONOMIA", "IMOBILIÁRIO", "POLÍTICA", "AUTOMOTIVO", "MERCADO", "IA", "EMPREENDEDORISMO"]
 
 # ---------------------------------------------------------------
 # 3. RITMO DE POSTAGEM

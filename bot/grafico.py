@@ -57,16 +57,25 @@ def gerar(chave: str, pontos: list[tuple[date, float]], titulo: str, pasta_saida
     ax = fig.add_axes([0.09, 0.11, 0.84, topo - 0.11], facecolor=FUNDO)
     xs = [p[0] for p in pontos]
     ys = [p[1] for p in pontos]
+    comp = dados.COMPARACAO.get(chave)
+    if comp:
+        ax.plot([p[0] for p in comp], [p[1] for p in comp], color=CINZA, linewidth=2.5, alpha=0.8)
+        ax.annotate("Brasil", (comp[-1][0], comp[-1][1]), xytext=(8, 0), textcoords="offset points",
+                    fontfamily=FONTE, fontweight=700, fontsize=15, color=CINZA, va="center")
     ax.plot(xs, ys, color=OURO, linewidth=4, solid_capstyle="round")
-    ax.fill_between(xs, ys, min(ys) - (max(ys) - min(ys)) * 0.08, color=OURO, alpha=0.08)
+    base = min(ys + [p[1] for p in (comp or [])])
+    ax.fill_between(xs, ys, base - (max(ys) - base) * 0.08, color=OURO, alpha=0.08)
     ax.scatter([xs[-1]], [ys[-1]], s=140, color=OURO, zorder=5, edgecolor=FUNDO, linewidth=3)
-    ax.annotate(dados.fmt(chave, ys[-1]), (xs[-1], ys[-1]), xytext=(0, 22),
+    from matplotlib import patheffects
+    caindo = len(ys) > 3 and ys[-1] < ys[-4]
+    ax.annotate(dados.fmt(chave, ys[-1]), (xs[-1], ys[-1]), xytext=(0, -40 if caindo else 22),
                 textcoords="offset points", ha="right", fontfamily=FONTE, fontweight=900,
-                fontsize=24, color=OURO)
+                fontsize=24, color=OURO,
+                path_effects=[patheffects.withStroke(linewidth=8, foreground=FUNDO)])
 
     if xs[0] < dados.INICIO_LULA3 < xs[-1]:
         ax.axvline(dados.INICIO_LULA3, color=CINZA, linestyle=(0, (4, 4)), linewidth=1.5)
-        ax.text(dados.INICIO_LULA3, 0.98, "  Governo Lula 3", transform=ax.get_xaxis_transform(),
+        ax.text(dados.INICIO_LULA3, 0.98, "  " + info.get("marco", "Governo Lula 3"), transform=ax.get_xaxis_transform(),
                 fontfamily=FONTE, fontweight=700, fontsize=14, color=CINZA, va="top")
     if chave == "inflacao":
         ax.axhline(3, color=BRANCO, linestyle=(0, (2, 3)), linewidth=1.2, alpha=0.6)
@@ -90,7 +99,8 @@ def gerar(chave: str, pontos: list[tuple[date, float]], titulo: str, pasta_saida
                                              color=GRADE, linewidth=1.5))
     fig.text(0.055, 0.04, f"SIGA {config.ARROBA.upper()}", fontfamily=FONTE, fontweight=900,
              fontsize=17, color=OURO, va="center")
-    fig.text(0.945, 0.04, "Fonte: Banco Central (SGS)", fontfamily=FONTE, fontweight=500,
+    fonte_dados = "IBGE (PNAD Contínua)" if info["tipo"].startswith("sidra") else "Banco Central (SGS)"
+    fig.text(0.945, 0.04, f"Fonte: {fonte_dados}", fontfamily=FONTE, fontweight=500,
              fontsize=14, color=CINZA, va="center", ha="right")
 
     arq = pasta_saida / f"{time.strftime('%Y%m%d-%H%M%S')}-grafico.png"

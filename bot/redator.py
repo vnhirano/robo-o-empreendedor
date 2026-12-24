@@ -51,6 +51,15 @@ Como escolher a notícia (POTENCIAL DE ENGAJAMENTO, depois do filtro acima):
 - Se receber "ASSUNTOS EM ALTA NO X", prefira a notícia ligada a um desses assuntos.
 - Descarte: empresas pequenas ou desconhecidas, startups, curiosidades sem impacto, fatos locais
   de outros países, esporte, celebridades, notícia morna sem número nem conflito.
+- Descarte DECLARAÇÕES e reações de figuras secundárias ("fulano diz", "fala em", "admite",
+  "critica"), como parentes, assessores, aliados ou ex-ocupantes de cargo. Ex. ruim: "FILHO DE
+  MADURO FALA EM TRAIÇÃO...". Só vale declaração de quem decide (presidente, ministro, chefe do
+  BC/Fed, presidente da Câmara/Senado/STF) e quando ela anuncia uma medida ou um fato novo.
+- Geopolítica só entra se for um acontecimento grande (guerra, ataque, queda de governo, sanção,
+  acordo comercial) ou se tiver efeito claro no Brasil, no petróleo, no dólar ou nos mercados.
+- ESTADO DE SÃO PAULO é prioridade (público paulista): obras e investimentos do governo
+  Tarcísio, privatizações e concessões (Sabesp, Metrô, rodovias), segurança com números,
+  emprego, economia paulista, Prefeitura de SP. Sempre com números quando houver.
 
 TIMING (muito importante):
 - Notícia velha não serve. Prefira a mais recente (veja "publicada há").
@@ -90,7 +99,7 @@ Responda APENAS com um JSON válido, neste formato:
   "comentario": "<até 120 caracteres: fato complementar da própria notícia, sem opinião; ou \"\">",
   "linha_apoio": "<frase curta para o vídeo, até 80 caracteres, que dê contexto>",
   "busca_imagem": "<2 a 4 palavras EM INGLÊS para buscar uma foto genérica de banco de imagens; nunca nomes de pessoas ou marcas>",
-  "grafico": <"divida", "inflacao", "alimentos", "dolar" ou "selic" SE a notícia escolhida for sobre
+  "grafico": <"divida", "inflacao", "alimentos", "dolar", "selic" ou "desemprego_sp" SE a notícia escolhida for sobre
               esse indicador NO BRASIL e um gráfico histórico dele enriquecer o post; senão null>,
   "pular": <true se nenhuma notícia servir, senão false>
 }}"""

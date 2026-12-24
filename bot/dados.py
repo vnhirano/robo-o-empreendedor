@@ -45,9 +45,37 @@ SERIES = {
         "palavras": ["selic", "copom", "taxa de juros", "juros básicos"],
         "angulo": "custo do dinheiro para empresas e famílias",
     },
+    "desemprego_sp": {
+        "codigo": "4099", "nome": "Desemprego no estado de SP x Brasil", "unidade": "% da força de trabalho",
+        "tipo": "sidra_uf", "decimais": 1, "sufixo": "%", "marco": "Governo Tarcísio",
+        "palavras": ["desemprego em são paulo", "desemprego em sp", "emprego em são paulo"],
+        "angulo": "desemprego no estado de São Paulo comparado com a média do Brasil",
+    },
 }
 
 INICIO_LULA3 = date(2023, 1, 1)
+COMPARACAO: dict[str, list] = {}   # série de comparação (ex.: Brasil) desenhada em cinza
+
+
+def _sidra_uf(tabela: str, variavel: str, desde: date) -> tuple[list, list]:
+    """PNAD trimestral (IBGE/SIDRA): devolve (São Paulo, Brasil)."""
+    url = (f"https://apisidra.ibge.gov.br/values/t/{tabela}/n1/all/n3/35/v/{variavel}/p/all")
+    for tentativa in range(3):
+        try:
+            r = requests.get(url, headers=NAVEGADOR, timeout=40)
+            r.raise_for_status()
+            sp, br = [], []
+            for x in r.json()[1:]:
+                per = x["D3C"]
+                d = date(int(per[:4]), (int(per[4:]) - 1) * 3 + 3, 1)   # fim do trimestre
+                if d < desde or x["V"] in ("...", "-", ""):
+                    continue
+                (sp if x["D1C"] == "35" else br).append((d, float(x["V"])))
+            return sorted(sp), sorted(br)
+        except Exception as erro:
+            print(f"Dados: SIDRA {tabela} tentativa {tentativa + 1} falhou: {erro}")
+            time.sleep(3)
+    return [], []
 
 
 def _baixar(codigo: int, desde: date) -> list[tuple[date, float]]:
@@ -95,6 +123,10 @@ def serie(chave: str, anos: int = 8) -> list[tuple[date, float]]:
     desde = date(date.today().year - anos, 1, 1)
     if info["tipo"] == "mensal_var":
         desde = date(desde.year - 1, 1, 1)
+    if info["tipo"] == "sidra_uf":
+        pontos, brasil = _sidra_uf("4099", info["codigo"], desde)
+        COMPARACAO[chave] = brasil
+        return pontos
     pontos = _baixar(info["codigo"], desde)
     if info["tipo"] == "diario":
         pontos = _mensal(pontos)
@@ -111,6 +143,23 @@ def fmt(chave: str, v: float) -> str:
 
 def resumo(chave: str, pontos: list[tuple[date, float]]) -> dict:
     """Números já calculados que a IA pode usar (e só eles)."""
+    if SERIES[chave]["tipo"] == "sidra_uf":
+        rot_t = lambda d: f"{(d.month - 1) // 3 + 1}º tri/{d.year}"
+        br = dict(COMPARACAO.get(chave, []))
+        fim = pontos[-1]
+        maior = max(pontos, key=lambda p: p[1]); menor = min(pontos, key=lambda p: p[1])
+        r = {"serie": SERIES[chave]["nome"], "unidade": SERIES[chave]["unidade"],
+             "fonte": "IBGE (PNAD Contínua)",
+             "sp_ultimo": f"{fmt(chave, fim[1])} no {rot_t(fim[0])}",
+             "sp_maior": f"{fmt(chave, maior[1])} no {rot_t(maior[0])}",
+             "sp_menor": f"{fmt(chave, menor[1])} no {rot_t(menor[0])}",
+             "sp_inicio_grafico": f"{fmt(chave, pontos[0][1])} no {rot_t(pontos[0][0])}"}
+        if fim[0] in br:
+            r["brasil_mesmo_periodo"] = f"{fmt(chave, br[fim[0]])} no {rot_t(fim[0])}"
+        antes = [p for p in pontos if p[0] < INICIO_LULA3]
+        if antes:
+            r["sp_antes_do_governo_tarcisio"] = f"{fmt(chave, antes[-1][1])} no {rot_t(antes[-1][0])}"
+        return r
     meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
     rot = lambda d: f"{meses[d.month - 1]}/{d.year}"
     ini, fim = pontos[0], pontos[-1]
