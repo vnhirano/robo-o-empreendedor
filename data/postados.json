@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Posse presidencial: Senacon diz que encontrou diárias em Brasília até 8.000% acima do valor de mercado",
-   "nicho": "POLÍTICA",
-   "manchete": "SENACON ENCONTRA DIÁRIAS EM BRASÍLIA ATÉ 8.000% ACIMA DO VALOR DE MERCADO PARA A POSSE PRESIDENCIAL, COM VALOR DE ATÉ R$ 67,5 MIL",
-   "fonte": "g1",
-   "quando": "2026-12-11 00:33"
-  },
-  {
    "titulo": "Diplomação de Lula no TSE reúne mais de 50 ministros e políticos",
    "nicho": "POLÍTICA",
    "manchete": "DIPLOMAÇÃO DE LULA NO TSE REÚNE MAIS DE 50 MINISTROS E POLÍTICOS EM CERIMÔNIA NA SEDE DO TRIBUNAL",
@@ -3499,6 +3492,13 @@
    "manchete": "UCRÂNIA LANÇA SEU PRIMEIRO MÍSSIL BALÍSTICO DE FABRICAÇÃO PRÓPRIA, O FP-7, EM MEIO À GUERRA COM A RÚSSIA",
    "fonte": "Al Jazeera",
    "quando": "2026-12-24 10:47"
+  },
+  {
+   "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
+   "nicho": "ECONOMIA",
+   "manchete": "TRUMP SANCIONA PACOTE AGRÍCOLA DE US$ 1,4 TRILHÃO E AMPLIA SUBSÍDIOS AOS PRODUTORES RURAIS NOS EUA",
+   "fonte": "g1",
+   "quando": "2026-12-24 11:17"
   }
  ]
 }
