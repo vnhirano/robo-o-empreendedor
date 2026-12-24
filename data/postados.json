@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
-   "nicho": "PLANTÃO",
-   "manchete": "PETRÓLEO CAI 5% APÓS VOTAÇÃO NA CÂMARA DOS EUA PARA CONTER GUERRA COM O IRÃ, E BRENT FICA ABAIXO DE US$ 85",
-   "fonte": "Reuters",
-   "quando": "2026-12-11 11:47"
-  },
-  {
    "titulo": "Em despedida, GWM Ora 03 vende apenas 6 unidades em novembro",
    "nicho": "AUTOMOTIVO",
    "manchete": "GWM ORA 03 VENDE APENAS 6 UNIDADES EM NOVEMBRO E PERDE 97% DAS VENDAS EM UM MÊS, ENQUANTO CHINESAS JÁ TÊM 23,5% DOS HATCHES",
@@ -3499,6 +3492,13 @@
    "manchete": "FILHO DE MADURO FALA EM \"TRAIÇÃO\" NA CAPTURA DO PAI PELOS EUA E ADMITE DIVERGÊNCIAS COM DELCY RODRÍGUEZ",
    "fonte": "Poder360",
    "quando": "2026-12-24 15:47"
+  },
+  {
+   "titulo": "Gonet pede que caso Master volte para comando de Fachin",
+   "nicho": "POLÍTICA",
+   "manchete": "PGR PEDE QUE FACHIN REASSUMA A RELATORIA E A SUPERVISÃO DE TODOS OS PROCESSOS DO CASO MASTER NO STF",
+   "fonte": "g1",
+   "quando": "2026-12-24 16:18"
   }
  ]
 }
