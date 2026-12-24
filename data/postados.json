@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Exclusivo: última concessionária de carros da JAC no Brasil não tem carros zero km para vender",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "ÚLTIMA CONCESSIONÁRIA DA JAC NO BRASIL NÃO TEM CARROS ZERO KM PARA VENDER",
-   "fonte": "Terra",
-   "quando": "2026-12-11 12:17"
-  },
-  {
    "titulo": "CFMOTO aumenta preços de suas motos e anuncia novo lote",
    "nicho": "AUTOMOTIVO",
    "manchete": "CFMOTO AUMENTA PREÇO DE SUAS MOTOS E CULPA DÓLAR E NOVA REFORMA TRIBUTÁRIA PELOS NOVOS VALORES",
@@ -3499,6 +3492,13 @@
    "manchete": "BOLSONARO PEDE A MORAES AUTORIZAÇÃO PARA RECEBER A VISITA DE SILAS MALAFAIA",
    "fonte": "Poder360",
    "quando": "2026-12-24 16:47"
+  },
+  {
+   "titulo": "Governo concentra Bolsa Família em 4 dias úteis em 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO CONCENTRA BOLSA FAMÍLIA EM 4 DIAS ÚTEIS EM 2027, NO LUGAR DO PRAZO DE 10 DIAS",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 17:17"
   }
  ]
 }
