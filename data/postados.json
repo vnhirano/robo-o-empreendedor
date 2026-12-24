@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
-   "nicho": "ECONOMIA",
-   "manchete": "IPCA DE NOVEMBRO SOBE 0,36%, E CARNE, CEBOLA E TOMATE PUXAM A MAIOR ALTA DO PREÇO DOS ALIMENTOS DESDE 2022",
-   "fonte": "g1",
-   "quando": "2026-12-11 15:47"
-  },
-  {
    "titulo": "Governo prioriza impostos em vez de cortar gastos próprios, diz Efraim",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO PRIORIZA IMPOSTOS EM VEZ DE CORTAR GASTOS PRÓPRIOS, DIZ EFRAIM",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA JÁ CONFIRMOU 18 MINISTROS PARA O 4º MANDATO, DEPOIS DE ANUNCIAR MAIS 10 EM UM ÚNICO DIA",
    "fonte": "Poder360",
    "quando": "2026-12-24 19:34"
+  },
+  {
+   "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+   "nicho": "ECONOMIA",
+   "manchete": "BAYER FECHA ACORDO DE US$ 7,25 BILHÕES PARA ENCERRAR MILHARES DE PROCESSOS SOBRE GLIFOSATO, MAS PACIENTES COM CÂNCER RECORREM À JUSTIÇA DOS EUA",
+   "fonte": "g1",
+   "quando": "2026-12-24 19:48"
   }
  ]
 }
