@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Stock futures fall sharply as AI funding fears ripple through global markets: Live updates",
-   "nicho": "PLANTÃO",
-   "manchete": "DOW JONES DESPENCA QUASE 1.600 PONTOS COM A REALIDADE DE ALTA DE JUROS SOMADA AO MEDO SOBRE IA",
-   "fonte": "CNBC",
-   "quando": "2026-12-11 11:17"
-  },
-  {
    "titulo": "Fachin marca para próxima semana julgamento de ações que questionam regras da escala 5x2",
    "nicho": "POLÍTICA",
    "manchete": "FACHIN MARCA PARA A PRÓXIMA SEGUNDA (14) A RETOMADA DO JULGAMENTO DE 4 AÇÕES QUE QUESTIONAM AS REGRAS DA ESCALA 5X2",
@@ -3499,6 +3492,13 @@
    "manchete": "EX-MINISTRA DE DILMA, HELENA CHAGAS, VAI COMANDAR A COMUNICAÇÃO DE TRABUCO NA EQUIPE DA FAZENDA DO GOVERNO LULA 4",
    "fonte": "Poder360",
    "quando": "2026-12-24 14:48"
+  },
+  {
+   "titulo": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+   "nicho": "EM ALTA",
+   "manchete": "35% DOS BRASILEIROS ESPERAM GOVERNO LULA 4 RUIM OU PÉSSIMO, UM RECORDE NEGATIVO, DIZ DATAFOLHA",
+   "fonte": "Correio Braziliense",
+   "quando": "2026-12-24 15:17"
   }
  ]
 }
