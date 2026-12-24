@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado",
-   "nicho": "MERCADO",
-   "manchete": "SENADO LIMITA AO AGRO REGRA QUE PERMITIA A BANCOS USAR CALOTES PARA PAGAR IMPOSTOS, E BB DEVE SER O MAIOR BENEFICIADO",
-   "fonte": "Money Times",
-   "quando": "2026-12-11 01:17"
-  },
-  {
    "titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
    "nicho": "ECONOMIA",
    "manchete": "PRESIDENTE DO STF SE REÚNE COM TRABUCO, FUTURO MINISTRO DA FAZENDA, E DIZ QUE AJUSTE FISCAL PRECISA RESPEITAR O EQUILÍBRIO INSTITUCIONAL",
@@ -3499,6 +3492,13 @@
    "manchete": "ABONO PIS/PASEP 2026: R$ 263 MILHÕES SEGUEM SEM SAQUE, E MAIS DE 276 MIL TRABALHADORES AINDA NÃO RETIRARAM O DINHEIRO",
    "fonte": "g1",
    "quando": "2026-12-24 11:48"
+  },
+  {
+   "titulo": "Turkiye begins transfer of Russian S-400 missile systems",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TURQUIA INICIA TRANSFERÊNCIA DOS MÍSSEIS RUSSOS S-400 E ABRE CAMINHO PARA O FIM DAS SANÇÕES DOS EUA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-24 12:18"
   }
  ]
 }
