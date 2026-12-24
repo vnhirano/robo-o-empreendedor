@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dino pede a Fachin que paute julgamento de ações sobre fim da 6 X 1",
-   "nicho": "POLÍTICA",
-   "manchete": "DINO PEDE A FACHIN QUE PAUTE NO STF O JULGAMENTO DE 4 AÇÕES CONTRA A REDUÇÃO DA JORNADA 6X1",
-   "fonte": "Poder360",
-   "quando": "2026-12-11 10:47"
-  },
-  {
    "titulo": "Stock futures fall sharply as AI funding fears ripple through global markets: Live updates",
    "nicho": "PLANTÃO",
    "manchete": "DOW JONES DESPENCA QUASE 1.600 PONTOS COM A REALIDADE DE ALTA DE JUROS SOMADA AO MEDO SOBRE IA",
@@ -3499,6 +3492,13 @@
    "manchete": "MERCADO LIVRE REDUZ COMISSÃO DE AFILIADOS E PODE POUPAR ATÉ US$ 100 MILHÕES EM 2027",
    "fonte": "Exame",
    "quando": "2026-12-24 14:17"
+  },
+  {
+   "titulo": "Ex-ministra da Secom de Dilma comandará comunicação de Trabuco",
+   "nicho": "POLÍTICA",
+   "manchete": "EX-MINISTRA DE DILMA, HELENA CHAGAS, VAI COMANDAR A COMUNICAÇÃO DE TRABUCO NA EQUIPE DA FAZENDA DO GOVERNO LULA 4",
+   "fonte": "Poder360",
+   "quando": "2026-12-24 14:48"
   }
  ]
 }
