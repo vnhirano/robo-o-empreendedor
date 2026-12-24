@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "nicho": "MERCADO",
-   "manchete": "COSTCO USA US$ 489 MILHÕES EM REEMBOLSO DE TARIFAS DE TRUMP PARA BAIXAR PREÇO DE CARNE E CAFÉ, MAS BENEFÍCIO PODE ACABAR",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-11 02:17"
-  },
-  {
    "titulo": "O tamanho do ajuste: pacote fiscal de R$ 100 bilhões é desidratado, e economistas veem medidas como insuficientes",
    "nicho": "MERCADO",
    "manchete": "PACOTE FISCAL DE R$ 100 BI DO GOVERNO DEVE MELHORAR AS CONTAS BEM MENOS DO QUE ANUNCIADO, E QUASE NADA SAI DAS DESPESAS DO PRÓPRIO EXECUTIVO, DIZEM ECONOMISTAS",
@@ -3499,6 +3492,13 @@
    "manchete": "CHINA AMEAÇA REAGIR AO CERCO DOS EUA AOS CHIPS UM DIA DEPOIS DE RENOVAR TRÉGUA COMERCIAL",
    "fonte": "Exame",
    "quando": "2026-12-24 12:47"
+  },
+  {
+   "titulo": "ANÁLISE:divida",
+   "nicho": "ANÁLISE",
+   "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL SOBE DE 71,7% DO PIB EM DEZ/2022 PARA 83,3% EM OUT/2026, ALTA DE 11,6 PONTOS",
+   "fonte": "Banco Central",
+   "quando": "2026-12-24 13:17"
   }
  ]
 }
