@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso enfraquece ajuste fiscal e aumenta desafio de Trabuco na Fazenda",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO ENFRAQUECE AJUSTE FISCAL EM VEZ DE ENDURECER E AUMENTA O DESAFIO DE TRABUCO NA FAZENDA",
-   "fonte": "g1",
-   "quando": "2026-12-10 14:18"
-  },
-  {
    "titulo": "PF mira servidor do STF em operação contra suspeitas de corrupção e lavagem de dinheiro",
    "nicho": "POLÍTICA",
    "manchete": "PF MIRA SERVIDOR DO STF EM NOVA FASE DA OPERAÇÃO SISAMNES, QUE APURA SUSPEITA DE VENDA DE DECISÕES JUDICIAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA NOMEIA GLEISI HOFFMANN PARA O MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME DO 4º GOVERNO",
    "fonte": "g1",
    "quando": "2026-12-23 23:47"
+  },
+  {
+   "titulo": "Advogado de Lulinha será ministro da Justiça no governo Lula 4",
+   "nicho": "EM ALTA",
+   "manchete": "ADVOGADO DE LULINHA SERÁ MINISTRO DA JUSTIÇA NO GOVERNO LULA 4",
+   "fonte": "Estadão",
+   "quando": "2026-12-24 00:17"
   }
  ]
 }
