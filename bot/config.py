@@ -47,6 +47,7 @@ NICHOS = {
     ],
     "ECONOMIA": [
         _google_news("economia brasileira OR inflação OR juros OR Selic OR PIB"),
+        _google_news("vendas no varejo OR volume de serviços OR vendas do comércio OR Natal vendas OR shopping vendas OR CNC OR IBGE comércio"),
         "https://g1.globo.com/rss/g1/economia/",
         "https://www.infomoney.com.br/economia/feed/",
     ],
@@ -122,7 +123,7 @@ RAPIDAS_MAX = 4
 
 # ANÁLISE COM GRÁFICO: nestes horários (Brasília) a primeira rodada da hora posta um gráfico
 # com dados oficiais do Banco Central (dívida, inflação, alimentos, dólar, Selic), em rodízio.
-HORAS_ANALISE = [10, 16]
+HORAS_ANALISE = [10, 13, 16]
 
 # Ordem do rodízio de temas (política e economia aparecem mais vezes: são as que mais engajam)
 RODIZIO = ["POLÍTICA", "SÃO PAULO", "ECONOMIA", "MERCADO", "POLÍTICA", "GEOPOLÍTICA",
