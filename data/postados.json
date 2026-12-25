@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Solana antecipa cronograma de proteção criptográfica contra ameaças quânticas",
-   "nicho": "CRIPTO",
-   "manchete": "SOLANA ANTECIPA PARA MARÇO DE 2027 A PROTEÇÃO PÓS-QUÂNTICA DA REDE PRINCIPAL CONTRA AMEAÇAS DE COMPUTADORES QUÂNTICOS",
-   "fonte": "Livecoins",
-   "quando": "2026-12-12 16:17"
-  },
-  {
    "titulo": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
    "nicho": "CRIPTO",
    "manchete": "CEO DA COINBASE DIZ QUE CRIPTO VAI SE TORNAR A MOEDA PREFERIDA DA INTELIGÊNCIA ARTIFICIAL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE SEU GOVERNO TEM RECORDE NO COMBATE AO CRIME E NAS DEPORTAÇÕES, E MINIMIZA DERROTAS DOS REPUBLICANOS NAS MIDTERMS",
    "fonte": "Al Jazeera",
    "quando": "2026-12-25 20:33"
+  },
+  {
+   "titulo": "Paulo Gonet propôs na quinta excluir quatro ministros de eventual sorteio do caso Master",
+   "nicho": "EM ALTA",
+   "manchete": "PGR PROPÕE EXCLUIR QUATRO MINISTROS DO STF DE EVENTUAL SORTEIO NO CASO MASTER",
+   "fonte": "Terra Brasil Notícias",
+   "quando": "2026-12-25 20:47"
   }
  ]
 }
