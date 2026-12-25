@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "O mercado esperava ministros, recebeu Zeca Pagodinho e torcida pelo Palmeiras: o que Lula sinalizou na live",
-   "nicho": "POLÍTICA",
-   "manchete": "MERCADO ESPERAVA ANÚNCIO DE MINISTROS NA LIVE DE LULA, MAS ELE RECEBEU ZECA PAGODINHO E FALOU DE TORCIDA PELO PALMEIRAS",
-   "fonte": "Money Times",
-   "quando": "2026-12-12 18:17"
-  },
-  {
    "titulo": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
    "nicho": "AUTOMOTIVO",
    "manchete": "ZEEKR, MARCA CHINESA DA GEELY, CHEGA A 1 MILHÃO DE ENTREGAS COM VENDAS NO ANO SUBINDO MAIS DE 80% E PREPARA EXPANSÃO NA AMÉRICA DO SUL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRÉGUA DE NATAL ENTRE RÚSSIA E UCRÂNIA ACABA SEM GRANDES ATAQUES, A PRIMEIRA DE TRÊS TRÉGUAS INTERMEDIADAS PELOS EUA",
    "fonte": "BBC",
    "quando": "2026-12-25 22:18"
+  },
+  {
+   "titulo": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "IRÃ AMEAÇA INFRAESTRUTURA DE IA LIGADA AOS EUA EM TODO O GOLFO SE A GUERRA VOLTAR",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-25 22:48"
   }
  ]
 }
