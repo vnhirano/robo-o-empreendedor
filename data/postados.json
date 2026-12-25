@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Flávio critica Michelle por não apoiar Marinho para o Senado",
-   "nicho": "POLÍTICA",
-   "manchete": "FLÁVIO CRITICA MICHELLE POR NÃO APOIAR MARINHO PARA O SENADO E DIZ QUE ELA \"NÃO É TÃO JAIRZISTA ASSIM\"",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 02:17"
-  },
-  {
    "titulo": "Escala 5x2: PGR defende mais tempo para a implementação da redução da jornada de trabalho",
    "nicho": "POLÍTICA",
    "manchete": "PGR DEFENDE MAIS TEMPO PARA REDUZIR A JORNADA DE 44 PARA 42 HORAS SEMANAIS E LEVA O TEMA AO STF",
@@ -3499,6 +3492,13 @@
    "manchete": "BISPO DE FORMOSA CHAMA GOVERNO LULA DE 'PODRE' E 'COMUNISTA' E DIZ QUE GESTÃO QUER 'ARRANCAR ATÉ A ÚLTIMA GOTA DO POVO' COM IMPOSTOS",
    "fonte": "Poder360",
    "quando": "2026-12-25 14:18"
+  },
+  {
+   "titulo": "Moradores de Embu das Artes reclamam de falta de água há mais de 20 dias, inclusive no Natal",
+   "nicho": "SÃO PAULO",
+   "manchete": "MORADORES DE EMBU DAS ARTES RECLAMAM DE FALTA DE ÁGUA HÁ MAIS DE 20 DIAS, INCLUSIVE NO NATAL",
+   "fonte": "G1",
+   "quando": "2026-12-25 14:47"
   }
  ]
 }
