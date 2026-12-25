@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "20 deputados e 8 senadores do PL votaram a favor do pacote de ajuste fiscal; veja quem são",
-   "nicho": "POLÍTICA",
-   "manchete": "20 DEPUTADOS E 8 SENADORES DO PL VOTARAM A FAVOR DO PACOTE DE AJUSTE FISCAL DO GOVERNO LULA",
-   "fonte": "g1",
-   "quando": "2026-12-11 23:17"
-  },
-  {
    "titulo": "BNDES aprova R$ 200 milhões para QI Tech levar ativos financeiros ao blockchain e expandir IA",
    "nicho": "CRIPTO",
    "manchete": "BNDES APROVA R$ 200 MILHÕES PARA A FINTECH QI TECH LEVAR ATIVOS FINANCEIROS AO BLOCKCHAIN E EXPANDIR IA",
@@ -3499,6 +3492,13 @@
    "manchete": "CÂMARA PODE GANHAR BANCADA CRISTÃ COM VOZ E VOTO NO COLÉGIO DE LÍDERES, E ESPECIALISTAS QUESTIONAM SE O PROPÓSITO DO INSTRUMENTO MUDA",
    "fonte": "g1",
    "quando": "2026-12-25 10:48"
+  },
+  {
+   "titulo": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN VOLTA A US$ 50 MIL PELA PRIMEIRA VEZ EM 2 SEMANAS E ATINGE O MAIOR NÍVEL DESDE 10 DE DEZEMBRO NO DIA DE NATAL",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-25 11:17"
   }
  ]
 }
