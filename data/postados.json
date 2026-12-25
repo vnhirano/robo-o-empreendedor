@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo confirma salário mínimo de R$ 1.743 em 2027; veja o que muda com o novo piso",
-   "nicho": "PLANTÃO",
-   "manchete": "GOVERNO CONFIRMA SALÁRIO MÍNIMO DE R$ 1.743 EM 2027, E MUDANÇA VALE PARA QUEM GANHA O PISO",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-11 20:47"
-  },
-  {
    "titulo": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
    "nicho": "ECONOMIA",
    "manchete": "GOVERNO PUBLICA PORTARIA COM REGRAS PARA O FIM DA ESCALA 6X1, PARA MANTER SALÁRIOS E COMPENSAR FOLGAS",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA PROMETE TARIFA ZERO NOS FINS DE SEMANA E MAIS GASTOS SOCIAIS EM 2027, MAS NÃO EXPLICA COMO VAI REDUZIR A DÍVIDA PÚBLICA",
    "fonte": "Poder360",
    "quando": "2026-12-25 00:47"
+  },
+  {
+   "titulo": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "IRÃ DIZ QUE 14 NAVIOS-TANQUE BATERAM EM MINAS NO ESTREITO DE ORMUZ EM DOIS DIAS, MAS EUA CHAMAM A INFORMAÇÃO DE FALSA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-25 01:18"
   }
  ]
 }
