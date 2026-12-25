@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Escala 5x2: PGR defende mais tempo para a implementação da redução da jornada de trabalho",
-   "nicho": "POLÍTICA",
-   "manchete": "PGR DEFENDE MAIS TEMPO PARA REDUZIR A JORNADA DE 44 PARA 42 HORAS SEMANAIS E LEVA O TEMA AO STF",
-   "fonte": "g1",
-   "quando": "2026-12-12 02:47"
-  },
-  {
    "titulo": "Lula deve anunciar 10 ministros em live com Janones",
    "nicho": "POLÍTICA",
    "manchete": "LULA DEVE ANUNCIAR 10 MINISTROS EM LIVE COM JANONES, DEPOIS DE JÁ CONFIRMAR TRABUCO E ALCKMIN PARA O PRÓXIMO GOVERNO",
@@ -3499,6 +3492,13 @@
    "manchete": "MORADORES DE EMBU DAS ARTES RECLAMAM DE FALTA DE ÁGUA HÁ MAIS DE 20 DIAS, INCLUSIVE NO NATAL",
    "fonte": "G1",
    "quando": "2026-12-25 14:47"
+  },
+  {
+   "titulo": "Proconve L8: novas regras de emissões vão pressionar montadoras a mudar motores em 2027",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "NOVAS REGRAS DE EMISSÕES DO PROCONVE L8 VÃO PRESSIONAR MONTADORAS A MUDAR MOTORES EM 2027",
+   "fonte": "Motor1.com Brasil",
+   "quando": "2026-12-25 15:18"
   }
  ]
 }
