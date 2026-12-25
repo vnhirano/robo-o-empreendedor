@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA DIZ QUE ENVIARÁ AO CONGRESSO NA SEGUNDA (14) PROJETO PARA ACABAR COM OS SUPERSALÁRIOS DE SERVIDORES PÚBLICOS",
-   "fonte": "g1",
-   "quando": "2026-12-12 15:17"
-  },
-  {
    "titulo": "Prefeita que defendia tarifa zero aumenta 60% da passagem de ônibus",
    "nicho": "POLÍTICA",
    "manchete": "PREFEITA QUE DEFENDIA TARIFA ZERO AUMENTA 60% A PASSAGEM DE ÔNIBUS",
@@ -3499,6 +3492,13 @@
    "manchete": "AÇÕES CHINESAS TÊM PIOR SEMANA EM DOIS MESES COM RECEIO DE NOVAS RESTRIÇÕES DOS EUA",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-25 19:48"
+  },
+  {
+   "titulo": "Força Nacional inicia missão em MS após chuva deixar mortos e desabrigados",
+   "nicho": "PLANTÃO",
+   "manchete": "FORÇA NACIONAL INICIA MISSÃO EM MS APÓS CHUVAS DEIXAREM MORTOS E 976 PESSOAS FORA DE CASA",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-25 20:17"
   }
  ]
 }
