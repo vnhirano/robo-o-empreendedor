@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Prefeita que defendia tarifa zero aumenta 60% da passagem de ônibus",
-   "nicho": "POLÍTICA",
-   "manchete": "PREFEITA QUE DEFENDIA TARIFA ZERO AUMENTA 60% A PASSAGEM DE ÔNIBUS",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 15:47"
-  },
-  {
    "titulo": "Solana antecipa cronograma de proteção criptográfica contra ameaças quânticas",
    "nicho": "CRIPTO",
    "manchete": "SOLANA ANTECIPA PARA MARÇO DE 2027 A PROTEÇÃO PÓS-QUÂNTICA DA REDE PRINCIPAL CONTRA AMEAÇAS DE COMPUTADORES QUÂNTICOS",
@@ -3499,6 +3492,13 @@
    "manchete": "FORÇA NACIONAL INICIA MISSÃO EM MS APÓS CHUVAS DEIXAREM MORTOS E 976 PESSOAS FORA DE CASA",
    "fonte": "UOL Notícias",
    "quando": "2026-12-25 20:17"
+  },
+  {
+   "titulo": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP DIZ QUE SEU GOVERNO TEM RECORDE NO COMBATE AO CRIME E NAS DEPORTAÇÕES, E MINIMIZA DERROTAS DOS REPUBLICANOS NAS MIDTERMS",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-25 20:33"
   }
  ]
 }
