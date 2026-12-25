@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
-   "nicho": "PLANTÃO",
-   "manchete": "ALCOLUMBRE DECLARA O SENADO INSTITUIÇÃO CIENTÍFICA E TIRA GASTOS DA CASA DO ARCABOUÇO FISCAL",
-   "fonte": "Estadão",
-   "quando": "2026-12-12 00:47"
-  },
-  {
    "titulo": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
    "nicho": "ECONOMIA",
    "manchete": "CEIA DE NATAL FICA MAIS CARA: ALIMENTOS EM CASA SOBEM 8% EM 12 MESES",
@@ -3499,6 +3492,13 @@
    "manchete": "ETFS DE BITCOIN NOS EUA CAPTAM US$ 282 MILHÕES NA VÉSPERA DE NATAL E REVERTEM SAÍDAS DA SEMANA",
    "fonte": "Cointelegraph",
    "quando": "2026-12-25 12:18"
+  },
+  {
+   "titulo": "Venezuelanos protestam contra Delcy depois de apagão no Natal",
+   "nicho": "POLÍTICA",
+   "manchete": "VENEZUELANOS PROTESTAM CONTRA DELCY RODRÍGUEZ APÓS APAGÃO NO NATAL",
+   "fonte": "Poder360",
+   "quando": "2026-12-25 12:47"
   }
  ]
 }
