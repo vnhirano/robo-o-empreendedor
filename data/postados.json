@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "STF deveria ter um depósito para rejeitar bobagem, diz Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA DIZ QUE STF DEVERIA TER UM 'DEPÓSITO PARA REJEITAR BOBAGEM' DEPOIS QUE CNC E CNI ACIONARAM O SUPREMO PARA ADIAR O FIM DA 6X1",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 17:47"
-  },
-  {
    "titulo": "O mercado esperava ministros, recebeu Zeca Pagodinho e torcida pelo Palmeiras: o que Lula sinalizou na live",
    "nicho": "POLÍTICA",
    "manchete": "MERCADO ESPERAVA ANÚNCIO DE MINISTROS NA LIVE DE LULA, MAS ELE RECEBEU ZECA PAGODINHO E FALOU DE TORCIDA PELO PALMEIRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "IBOVESPA FECHA EM ALTA DE 0,63% E CHEGA AOS 166.987 PONTOS NO DIA DE NATAL",
    "fonte": "Jovem Pan",
    "quando": "2026-12-25 21:47"
+  },
+  {
+   "titulo": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRÉGUA DE NATAL ENTRE RÚSSIA E UCRÂNIA ACABA SEM GRANDES ATAQUES, A PRIMEIRA DE TRÊS TRÉGUAS INTERMEDIADAS PELOS EUA",
+   "fonte": "BBC",
+   "quando": "2026-12-25 22:18"
   }
  ]
 }
