@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Confederação Israelita pede à PGR que reveja Roger Waters em posse de Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "CONIB PEDE À PGR QUE REVEJA PARTICIPAÇÃO DE ROGER WATERS NA POSSE DE LULA",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 14:17"
-  },
-  {
    "titulo": "Golpe de R$ 1 milhão em criptomoedas contra idoso de 75 anos leva a 5 prisões e trava de R$ 12 milhões no Mato Grosso",
    "nicho": "CRIPTO",
    "manchete": "GOLPE DE R$ 1 MILHÃO EM CRIPTOMOEDAS CONTRA IDOSO DE 75 ANOS LEVA A 5 PRISÕES E TRAVA R$ 12 MILHÕES NO MATO GROSSO",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA DIZEM QUE BLOQUEIO NAVAL ESTANCA EXPORTAÇÕES DE PETRÓLEO DO IRÃ, MAS TEERÃ BUSCA ROTAS NÃO OFICIAIS",
    "fonte": "Al Jazeera",
    "quando": "2026-12-25 19:03"
+  },
+  {
+   "titulo": "ANÁLISE:servicos",
+   "nicho": "ANÁLISE",
+   "manchete": "VOLUME DE SERVIÇOS DO BRASIL DESACELERA PARA 1,5% EM 12 MESES EM OUT/2026, ANTE 8,3% EM DEZ/2022, ANTES DO GOVERNO LULA 3",
+   "fonte": "Banco Central",
+   "quando": "2026-12-25 19:17"
   }
  ]
 }
