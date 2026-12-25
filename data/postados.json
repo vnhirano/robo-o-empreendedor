@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
-   "nicho": "ECONOMIA",
-   "manchete": "ECONOMISTA ALERTA: REFORMA TRIBUTÁRIA PODE ENCARECER SERVIÇOS E PRESSIONAR A INFLAÇÃO DE 2027",
-   "fonte": "g1",
-   "quando": "2026-12-12 13:17"
-  },
-  {
    "titulo": "Impostos sobem para streamings, mas conta pode chegar para os assinantes; sua Netflix vai ficar mais cara?",
    "nicho": "NEGÓCIOS",
    "manchete": "IMPOSTOS SOBEM PARA STREAMINGS, E A CONTA PODE CHEGAR PARA QUEM ASSINA NETFLIX E CIA",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP VAI SANCIONAR LEI QUE ENDURECE ACESSO DA CHINA A CHIPS DE IA, E PEQUIM ALERTA PARA CONTRAMEDIDAS",
    "fonte": "Money Times",
    "quando": "2026-12-25 18:17"
+  },
+  {
+   "titulo": "Polícia descobre dinheiro de Deolane para loja de blindados de esquema de 'Fuminho' do PCC",
+   "nicho": "PLANTÃO",
+   "manchete": "POLÍCIA DESCOBRE DINHEIRO DE DEOLANE EM LOJA DE BLINDADOS DO ESQUEMA DE 'FUMINHO', LIGADO AO PCC EM SP",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-25 18:47"
   }
  ]
 }
