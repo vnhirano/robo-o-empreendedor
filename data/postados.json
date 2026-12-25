@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-   "nicho": "CRIPTO",
-   "manchete": "CEO DA COINBASE DIZ QUE CRIPTO VAI SE TORNAR A MOEDA PREFERIDA DA INTELIGÊNCIA ARTIFICIAL",
-   "fonte": "Cointelegraph",
-   "quando": "2026-12-12 16:47"
-  },
-  {
    "titulo": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
    "nicho": "ECONOMIA",
    "manchete": "SENADO DOS EUA APROVA PROJETO QUE GARANTE RECURSOS PARA MANTER O GOVERNO FEDERAL EM FUNCIONAMENTO E EVITAR PARALISAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "PGR PROPÕE EXCLUIR QUATRO MINISTROS DO STF DE EVENTUAL SORTEIO NO CASO MASTER",
    "fonte": "Terra Brasil Notícias",
    "quando": "2026-12-25 20:47"
+  },
+  {
+   "titulo": "Superávit comercial do Paraná cai 57% entre janeiro e novembro de 2026",
+   "nicho": "ECONOMIA",
+   "manchete": "SUPERÁVIT COMERCIAL DO PARANÁ CAI 57% ENTRE JANEIRO E NOVEMBRO DE 2026",
+   "fonte": "CBN Curitiba",
+   "quando": "2026-12-25 21:18"
   }
  ]
 }
