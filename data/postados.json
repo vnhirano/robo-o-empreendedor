@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
-   "nicho": "ECONOMIA",
-   "manchete": "ANEEL APROVA 'TARIFA HORA CERTA': CONTA DE LUZ VAI VARIAR CONFORME O HORÁRIO EM QUE VOCÊ CONSOME ENERGIA",
-   "fonte": "g1",
-   "quando": "2026-12-11 21:47"
-  },
-  {
    "titulo": "Banco Central do Brasil tem 2 listas de empresas de criptomoedas e dá 30 dias para reprovadas fecharem",
    "nicho": "CRIPTO",
    "manchete": "BANCO CENTRAL TEM 2 LISTAS DE EMPRESAS DE CRIPTO E DÁ 30 DIAS PARA AS REPROVADAS FECHAREM",
@@ -3499,6 +3492,13 @@
    "manchete": "TARCÍSIO RESERVA R$ 1 BI A MAIS PARA PPPS DO QUE PARA OBRAS DO GOVERNO EM 2027",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-25 02:17"
+  },
+  {
+   "titulo": "Trump diz que vai aprovar projeto de lei que restringe as exportações de chips",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP DIZ QUE VAI APROVAR PROJETO DE LEI QUE RESTRINGE EXPORTAÇÕES DE CHIPS, EM NOVO CERCO TECNOLÓGICO À CHINA",
+   "fonte": "Estadão",
+   "quando": "2026-12-25 02:48"
   }
  ]
 }
