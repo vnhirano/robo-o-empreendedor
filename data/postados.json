@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "RÚSSIA E UCRÂNIA SINALIZAM APOIO A CESSAR-FOGO DE NATAL E ANO-NOVO PROPOSTO POR TRUMP",
-   "fonte": "BBC",
-   "quando": "2026-12-12 11:17"
-  },
-  {
    "titulo": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
    "nicho": "POLÍTICA",
    "manchete": "VALDEMAR SE ENCONTRA COM FLÁVIO E EDUARDO BOLSONARO NOS EUA, EM MEIO AO RACHA DO CLÃ COM O PL, E FILHOS DEFENDEM PARTIDO MAIS IDEOLÓGICO",
@@ -3499,6 +3492,13 @@
    "manchete": "AO MENOS CINCO MARCAS ESTREARAM NO BRASIL EM 2026, E A PRESSÃO CHINESA FEZ ATÉ AS VETERANAS MUDAREM SEUS PLANOS",
    "fonte": "Motor1",
    "quando": "2026-12-25 16:18"
+  },
+  {
+   "titulo": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
+   "nicho": "MERCADO",
+   "manchete": "GOVERNO APROVA ANTIDUMPING INTEGRAL SOBRE RESINAS DE POLIETILENO DOS EUA E CANADÁ ATÉ ABRIL DE 2031",
+   "fonte": "Money Times",
+   "quando": "2026-12-25 16:48"
   }
  ]
 }
