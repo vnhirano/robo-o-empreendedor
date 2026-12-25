@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "BNDES aprova R$ 200 milhões para QI Tech levar ativos financeiros ao blockchain e expandir IA",
-   "nicho": "CRIPTO",
-   "manchete": "BNDES APROVA R$ 200 MILHÕES PARA A FINTECH QI TECH LEVAR ATIVOS FINANCEIROS AO BLOCKCHAIN E EXPANDIR IA",
-   "fonte": "Livecoins",
-   "quando": "2026-12-11 23:48"
-  },
-  {
    "titulo": "Projeto de lei propõe retirar stablecoins da definição de ativos virtuais no Brasil",
    "nicho": "CRIPTO",
    "manchete": "PL TIRA STABLECOINS DA DEFINIÇÃO DE ATIVOS VIRTUAIS NO BRASIL E CRIA CATEGORIA PRÓPRIA PARA ELAS",
@@ -3499,6 +3492,13 @@
    "manchete": "BITCOIN VOLTA A US$ 50 MIL PELA PRIMEIRA VEZ EM 2 SEMANAS E ATINGE O MAIOR NÍVEL DESDE 10 DE DEZEMBRO NO DIA DE NATAL",
    "fonte": "Cointelegraph",
    "quando": "2026-12-25 11:17"
+  },
+  {
+   "titulo": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP DIZ QUE CUBA NÃO TEM PETRÓLEO E MINIMIZA BENEFÍCIOS ECONÔMICOS DE UMA INTERVENÇÃO MILITAR NA ILHA",
+   "fonte": "Poder360",
+   "quando": "2026-12-25 11:47"
   }
  ]
 }
