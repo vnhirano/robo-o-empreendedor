@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula deve anunciar 10 ministros em live com Janones",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA DEVE ANUNCIAR 10 MINISTROS EM LIVE COM JANONES, DEPOIS DE JÁ CONFIRMAR TRABUCO E ALCKMIN PARA O PRÓXIMO GOVERNO",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 10:17"
-  },
-  {
    "titulo": "Mercado vai de euforia pós-Trabuco a frustração com pacote de Lula",
    "nicho": "POLÍTICA",
    "manchete": "MERCADO VAI DE EUFORIA PÓS-TRABUCO A FRUSTRAÇÃO COM O PACOTE DE LULA",
@@ -3499,6 +3492,13 @@
    "manchete": "NOVAS REGRAS DE EMISSÕES DO PROCONVE L8 VÃO PRESSIONAR MONTADORAS A MUDAR MOTORES EM 2027",
    "fonte": "Motor1.com Brasil",
    "quando": "2026-12-25 15:18"
+  },
+  {
+   "titulo": "Sóstenes critica possível ida de advogado de Lulinha para a Justiça",
+   "nicho": "POLÍTICA",
+   "manchete": "ADVOGADO DE LULINHA É COGITADO PARA O MINISTÉRIO DA JUSTIÇA DE LULA, E LÍDER DO PL VÊ 'CONFLITO DE INTERESSES'",
+   "fonte": "Poder360",
+   "quando": "2026-12-25 15:48"
   }
  ]
 }
