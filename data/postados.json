@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
-   "nicho": "POLÍTICA",
-   "manchete": "VALDEMAR SE ENCONTRA COM FLÁVIO E EDUARDO BOLSONARO NOS EUA, EM MEIO AO RACHA DO CLÃ COM O PL, E FILHOS DEFENDEM PARTIDO MAIS IDEOLÓGICO",
-   "fonte": "g1",
-   "quando": "2026-12-12 11:47"
-  },
-  {
    "titulo": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
    "nicho": "GEOPOLÍTICA",
    "manchete": "PARTIDO ALTERNATIVA PARA A ALEMANHA (AFD), CLASSIFICADO PELA IMPRENSA COMO EXTREMA DIREITA, CONQUISTA O CONTROLE DO ESTADO DA SAXÔNIA-ANHALT",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO APROVA ANTIDUMPING INTEGRAL SOBRE RESINAS DE POLIETILENO DOS EUA E CANADÁ ATÉ ABRIL DE 2031",
    "fonte": "Money Times",
    "quando": "2026-12-25 16:48"
+  },
+  {
+   "titulo": "Eleições no Senado: Marinho fará giro pelo país para ampliar apoio",
+   "nicho": "POLÍTICA",
+   "manchete": "MARINHO VAI PERCORRER AS 5 REGIÕES DO PAÍS PARA AMPLIAR APOIO NA DISPUTA NO SENADO, E EFRAIM FILHO DIZ JÁ TER CONTABILIZADO OS 41 VOTOS NECESSÁRIOS PARA VENCER",
+   "fonte": "Poder360",
+   "quando": "2026-12-25 17:18"
   }
  ]
 }
