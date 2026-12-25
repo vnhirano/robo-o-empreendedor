@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Grupo que discute reforma do Judiciário adia apresentação de proposta para abril",
-   "nicho": "POLÍTICA",
-   "manchete": "GRUPO QUE DISCUTE REFORMA DO JUDICIÁRIO ADIA PARA ABRIL DE 2027 A CONCLUSÃO DOS TRABALHOS E A PROPOSTA AO STF",
-   "fonte": "g1",
-   "quando": "2026-12-11 19:47"
-  },
-  {
    "titulo": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CONGRESSISTAS AMERICANOS INVESTIGAM ACORDO DE US$ 300 MILHÕES COM O TIKTOK USADO PARA FINANCIAR PROJETOS DE TRUMP EM WASHINGTON",
@@ -3499,6 +3492,13 @@
    "manchete": "4 REGIÕES DE SP ENTRAM EM ESTADO DE ATENÇÃO E 103 MIL IMÓVEIS FICAM SEM LUZ",
    "fonte": "UOL Notícias",
    "quando": "2026-12-24 23:47"
+  },
+  {
+   "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA ADMITE EM PRONUNCIAMENTO DE NATAL QUE O CUSTO DE VIDA 'AINDA ESTÁ ALTO' E PROMETE ENFRENTAR FILAS DO SUS EM 2027",
+   "fonte": "g1",
+   "quando": "2026-12-25 00:18"
   }
  ]
 }
