@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Impostos sobem para streamings, mas conta pode chegar para os assinantes; sua Netflix vai ficar mais cara?",
-   "nicho": "NEGÓCIOS",
-   "manchete": "IMPOSTOS SOBEM PARA STREAMINGS, E A CONTA PODE CHEGAR PARA QUEM ASSINA NETFLIX E CIA",
-   "fonte": "Seu Dinheiro",
-   "quando": "2026-12-12 13:47"
-  },
-  {
    "titulo": "Confederação Israelita pede à PGR que reveja Roger Waters em posse de Lula",
    "nicho": "POLÍTICA",
    "manchete": "CONIB PEDE À PGR QUE REVEJA PARTICIPAÇÃO DE ROGER WATERS NA POSSE DE LULA",
@@ -3499,6 +3492,13 @@
    "manchete": "POLÍCIA DESCOBRE DINHEIRO DE DEOLANE EM LOJA DE BLINDADOS DO ESQUEMA DE 'FUMINHO', LIGADO AO PCC EM SP",
    "fonte": "CNN Brasil",
    "quando": "2026-12-25 18:47"
+  },
+  {
+   "titulo": "How is Iran exporting oil despite the US naval blockade?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA DIZEM QUE BLOQUEIO NAVAL ESTANCA EXPORTAÇÕES DE PETRÓLEO DO IRÃ, MAS TEERÃ BUSCA ROTAS NÃO OFICIAIS",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-25 19:03"
   }
  ]
 }
