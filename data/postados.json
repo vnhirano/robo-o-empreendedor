@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "PARTIDO ALTERNATIVA PARA A ALEMANHA (AFD), CLASSIFICADO PELA IMPRENSA COMO EXTREMA DIREITA, CONQUISTA O CONTROLE DO ESTADO DA SAXÔNIA-ANHALT",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-12 12:17"
-  },
-  {
    "titulo": "Como os EUA enviaram meio bilhão de dólares em espécie à Venezuela após captura de Maduro",
    "nicho": "GEOPOLÍTICA",
    "manchete": "EUA ENVIARAM MEIO BILHÃO DE DÓLARES EM ESPÉCIE À VENEZUELA APÓS CAPTURA DE MADURO",
@@ -3499,6 +3492,13 @@
    "manchete": "MARINHO VAI PERCORRER AS 5 REGIÕES DO PAÍS PARA AMPLIAR APOIO NA DISPUTA NO SENADO, E EFRAIM FILHO DIZ JÁ TER CONTABILIZADO OS 41 VOTOS NECESSÁRIOS PARA VENCER",
    "fonte": "Poder360",
    "quando": "2026-12-25 17:18"
+  },
+  {
+   "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+   "nicho": "POLÍTICA",
+   "manchete": "DATAFOLHA: 32% AVALIAM O TRABALHO DO CONGRESSO COMO RUIM OU PÉSSIMO, CONTRA 20% QUE DIZEM ÓTIMO OU BOM",
+   "fonte": "g1",
+   "quando": "2026-12-25 17:47"
   }
  ]
 }
