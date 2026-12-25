@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
-   "nicho": "ECONOMIA",
-   "manchete": "SENADO DOS EUA APROVA PROJETO QUE GARANTE RECURSOS PARA MANTER O GOVERNO FEDERAL EM FUNCIONAMENTO E EVITAR PARALISAÇÃO",
-   "fonte": "g1",
-   "quando": "2026-12-12 17:17"
-  },
-  {
    "titulo": "STF deveria ter um depósito para rejeitar bobagem, diz Lula",
    "nicho": "POLÍTICA",
    "manchete": "LULA DIZ QUE STF DEVERIA TER UM 'DEPÓSITO PARA REJEITAR BOBAGEM' DEPOIS QUE CNC E CNI ACIONARAM O SUPREMO PARA ADIAR O FIM DA 6X1",
@@ -3499,6 +3492,13 @@
    "manchete": "SUPERÁVIT COMERCIAL DO PARANÁ CAI 57% ENTRE JANEIRO E NOVEMBRO DE 2026",
    "fonte": "CBN Curitiba",
    "quando": "2026-12-25 21:18"
+  },
+  {
+   "titulo": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
+   "nicho": "MERCADO",
+   "manchete": "IBOVESPA FECHA EM ALTA DE 0,63% E CHEGA AOS 166.987 PONTOS NO DIA DE NATAL",
+   "fonte": "Jovem Pan",
+   "quando": "2026-12-25 21:47"
   }
  ]
 }
