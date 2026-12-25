@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Projeto de lei propõe retirar stablecoins da definição de ativos virtuais no Brasil",
-   "nicho": "CRIPTO",
-   "manchete": "PL TIRA STABLECOINS DA DEFINIÇÃO DE ATIVOS VIRTUAIS NO BRASIL E CRIA CATEGORIA PRÓPRIA PARA ELAS",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-12 00:17"
-  },
-  {
    "titulo": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
    "nicho": "PLANTÃO",
    "manchete": "ALCOLUMBRE DECLARA O SENADO INSTITUIÇÃO CIENTÍFICA E TIRA GASTOS DA CASA DO ARCABOUÇO FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE CUBA NÃO TEM PETRÓLEO E MINIMIZA BENEFÍCIOS ECONÔMICOS DE UMA INTERVENÇÃO MILITAR NA ILHA",
    "fonte": "Poder360",
    "quando": "2026-12-25 11:47"
+  },
+  {
+   "titulo": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "nicho": "CRIPTO",
+   "manchete": "ETFS DE BITCOIN NOS EUA CAPTAM US$ 282 MILHÕES NA VÉSPERA DE NATAL E REVERTEM SAÍDAS DA SEMANA",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-25 12:18"
   }
  ]
 }
