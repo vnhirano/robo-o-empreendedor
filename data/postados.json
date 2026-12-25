@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso promulga emenda do governo Lula com limite de gastos",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO PROMULGA EMENDA DE LULA COM LIMITE DE GASTOS, COM CORTES MENORES EM EMENDAS E AUTORIZAÇÃO PARA DOAÇÕES EMPRESARIAIS A CAMPANHAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-11 21:17"
-  },
-  {
    "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
    "nicho": "ECONOMIA",
    "manchete": "ANEEL APROVA 'TARIFA HORA CERTA': CONTA DE LUZ VAI VARIAR CONFORME O HORÁRIO EM QUE VOCÊ CONSOME ENERGIA",
@@ -3499,6 +3492,13 @@
    "manchete": "MURO CAI SOBRE ADUTORA DA SABESP EM GUARULHOS E AFETA MAIS DE 80 MIL IMÓVEIS NA VÉSPERA DE NATAL",
    "fonte": "UOL",
    "quando": "2026-12-25 01:47"
+  },
+  {
+   "titulo": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027",
+   "nicho": "SÃO PAULO",
+   "manchete": "TARCÍSIO RESERVA R$ 1 BI A MAIS PARA PPPS DO QUE PARA OBRAS DO GOVERNO EM 2027",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-25 02:17"
   }
  ]
 }
