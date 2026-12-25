@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-   "nicho": "ECONOMIA",
-   "manchete": "PACOTE DO AJUSTE FISCAL CRIA NOVO TRIBUTO DE 5% PARA BIG TECHS, A CIDE DIGITAL, E CONGRESSO REDUZ A ECONOMIA PREVISTA PELO GOVERNO",
-   "fonte": "g1",
-   "quando": "2026-12-12 01:47"
-  },
-  {
    "titulo": "Flávio critica Michelle por não apoiar Marinho para o Senado",
    "nicho": "POLÍTICA",
    "manchete": "FLÁVIO CRITICA MICHELLE POR NÃO APOIAR MARINHO PARA O SENADO E DIZ QUE ELA \"NÃO É TÃO JAIRZISTA ASSIM\"",
@@ -3499,6 +3492,13 @@
    "manchete": "COINBASE CONFIRMA EXPLORAÇÃO DE FALHA NO NATAL, EM MEIO A RELATOS DE SAQUES DE US$ 80 MILHÕES",
    "fonte": "cointelegraph.com.br",
    "quando": "2026-12-25 13:48"
+  },
+  {
+   "titulo": "Bispo de Formosa chama governo Lula de “podre” e “comunista”",
+   "nicho": "POLÍTICA",
+   "manchete": "BISPO DE FORMOSA CHAMA GOVERNO LULA DE 'PODRE' E 'COMUNISTA' E DIZ QUE GESTÃO QUER 'ARRANCAR ATÉ A ÚLTIMA GOTA DO POVO' COM IMPOSTOS",
+   "fonte": "Poder360",
+   "quando": "2026-12-25 14:18"
   }
  ]
 }
