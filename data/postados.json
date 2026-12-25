@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Como os EUA enviaram meio bilhão de dólares em espécie à Venezuela após captura de Maduro",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "EUA ENVIARAM MEIO BILHÃO DE DÓLARES EM ESPÉCIE À VENEZUELA APÓS CAPTURA DE MADURO",
-   "fonte": "VEJA",
-   "quando": "2026-12-12 12:47"
-  },
-  {
    "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
    "nicho": "ECONOMIA",
    "manchete": "ECONOMISTA ALERTA: REFORMA TRIBUTÁRIA PODE ENCARECER SERVIÇOS E PRESSIONAR A INFLAÇÃO DE 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "DATAFOLHA: 32% AVALIAM O TRABALHO DO CONGRESSO COMO RUIM OU PÉSSIMO, CONTRA 20% QUE DIZEM ÓTIMO OU BOM",
    "fonte": "g1",
    "quando": "2026-12-25 17:47"
+  },
+  {
+   "titulo": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para contramedidas",
+   "nicho": "MERCADO",
+   "manchete": "TRUMP VAI SANCIONAR LEI QUE ENDURECE ACESSO DA CHINA A CHIPS DE IA, E PEQUIM ALERTA PARA CONTRAMEDIDAS",
+   "fonte": "Money Times",
+   "quando": "2026-12-25 18:17"
   }
  ]
 }
