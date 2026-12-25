@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "ZEEKR, MARCA CHINESA DA GEELY, CHEGA A 1 MILHÃO DE ENTREGAS COM VENDAS NO ANO SUBINDO MAIS DE 80% E PREPARA EXPANSÃO NA AMÉRICA DO SUL",
-   "fonte": "Electrek",
-   "quando": "2026-12-12 18:47"
-  },
-  {
    "titulo": "AGU pede ao Supremo que rejeite ação sobre o fim da 6 X 1",
    "nicho": "POLÍTICA",
    "manchete": "AGU PEDE AO STF QUE REJEITE AÇÃO DA CNI CONTRA O FIM DA 6X1 E JORNADA CAI PARA 42 HORAS SEMANAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ AMEAÇA INFRAESTRUTURA DE IA LIGADA AOS EUA EM TODO O GOLFO SE A GUERRA VOLTAR",
    "fonte": "Al Jazeera",
    "quando": "2026-12-25 22:48"
+  },
+  {
+   "titulo": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "nicho": "CRIPTO",
+   "manchete": "OPERADORA DA LIDO VAI SAIR DOS VALIDADORES DO ETHEREUM APÓS FALHA DE SEGURANÇA; US$ 289 MI EM ETHER PARARAM DOIS DIAS ANTES DO ANÚNCIO",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-25 23:18"
   }
  ]
 }
