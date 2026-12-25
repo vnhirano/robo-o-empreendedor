@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Por que a nova regra fiscal de Lula pode se tornar inviável em 2030, segundo economista",
-   "nicho": "ECONOMIA",
-   "manchete": "ECONOMISTA DIZ QUE NOVA REGRA FISCAL DE LULA PODE SE TORNAR INVIÁVEL EM 2030",
-   "fonte": "VEJA",
-   "quando": "2026-12-12 01:17"
-  },
-  {
    "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
    "nicho": "ECONOMIA",
    "manchete": "PACOTE DO AJUSTE FISCAL CRIA NOVO TRIBUTO DE 5% PARA BIG TECHS, A CIDE DIGITAL, E CONGRESSO REDUZ A ECONOMIA PREVISTA PELO GOVERNO",
@@ -3499,6 +3492,13 @@
    "manchete": "VAREJO BRASILEIRO CRESCE 1,7% EM 12 MESES ATÉ OUT/2026, ENQUANTO SÃO PAULO SOBE APENAS 0,2% NO MESMO PERÍODO",
    "fonte": "Banco Central",
    "quando": "2026-12-25 13:17"
+  },
+  {
+   "titulo": "Coinbase confirma exploit em meio a relatos de saques de US$ 80 milhões",
+   "nicho": "CRIPTO",
+   "manchete": "COINBASE CONFIRMA EXPLORAÇÃO DE FALHA NO NATAL, EM MEIO A RELATOS DE SAQUES DE US$ 80 MILHÕES",
+   "fonte": "cointelegraph.com.br",
+   "quando": "2026-12-25 13:48"
   }
  ]
 }
