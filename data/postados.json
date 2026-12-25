@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mercado vai de euforia pós-Trabuco a frustração com pacote de Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "MERCADO VAI DE EUFORIA PÓS-TRABUCO A FRUSTRAÇÃO COM O PACOTE DE LULA",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 10:47"
-  },
-  {
    "titulo": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
    "nicho": "GEOPOLÍTICA",
    "manchete": "RÚSSIA E UCRÂNIA SINALIZAM APOIO A CESSAR-FOGO DE NATAL E ANO-NOVO PROPOSTO POR TRUMP",
@@ -3499,6 +3492,13 @@
    "manchete": "ADVOGADO DE LULINHA É COGITADO PARA O MINISTÉRIO DA JUSTIÇA DE LULA, E LÍDER DO PL VÊ 'CONFLITO DE INTERESSES'",
    "fonte": "Poder360",
    "quando": "2026-12-25 15:48"
+  },
+  {
+   "titulo": "Do Argo X ao Yaris Cross: os 10 lançamentos que marcaram 2026",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "AO MENOS CINCO MARCAS ESTREARAM NO BRASIL EM 2026, E A PRESSÃO CHINESA FEZ ATÉ AS VETERANAS MUDAREM SEUS PLANOS",
+   "fonte": "Motor1",
+   "quando": "2026-12-25 16:18"
   }
  ]
 }
