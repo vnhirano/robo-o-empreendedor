@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Reforma tributária deve encarecer serviços e baratear alimentos em 2027, estima Itaú BBA",
-   "nicho": "ECONOMIA",
-   "manchete": "REFORMA TRIBUTÁRIA DEVE ENCARECER SERVIÇOS E BARATEAR ALIMENTOS EM 2027, ESTIMA ITAÚ BBA",
-   "fonte": "Exame",
-   "quando": "2026-12-13 16:47"
-  },
-  {
    "titulo": "Forget the Trump vs. Powell Feud: The Next 2 Years of Donald Trump vs. Kevin Warsh Will Be a Doozy for Wall Street",
    "nicho": "MERCADO",
    "manchete": "DOIS ANOS DE BRIGA ENTRE TRUMP E KEVIN WARSH DEVEM SER TURBULENTOS PARA WALL STREET",
@@ -3499,6 +3492,13 @@
    "manchete": "SPACEX VALE US$ 2 TRILHÕES, MAS AINDA NÃO ENTRA NO S&P 500; VEJA O QUE ELA PRECISA PARA ENTRAR",
    "fonte": "Yahoo Finance",
    "quando": "2026-12-26 20:47"
+  },
+  {
+   "titulo": "Can the US block China’s access to AI chips?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP DIZ QUE VAI ASSINAR LEI QUE ENDURECE CONTROLE DE EXPORTAÇÃO DE CHIPS DE IA E LIMITA ACESSO DA CHINA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-26 21:17"
   }
  ]
 }
