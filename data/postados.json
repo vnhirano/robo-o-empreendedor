@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trump diz que “algo acontecerá” com Cuba em breve",
-   "nicho": "POLÍTICA",
-   "manchete": "TRUMP DIZ QUE 'ALGO ACONTECERÁ' COM CUBA EM BREVE, MAS DESCARTA AÇÃO MILITAR 'POR ENQUANTO'",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 14:17"
-  },
-  {
    "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
    "nicho": "MERCADO",
    "manchete": "COPOM MANTÉM SELIC EM 13,75% AO ANO, E A ATA DA DECISÃO SAI NA TERÇA-FEIRA (15), DIA 15 DE DEZEMBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA CONFIRMA VOLTA AO FÓRUM DE DAVOS APÓS 20 ANOS E DIZ: 'ESTOU VOLTANDO AO FÓRUM DOS GRÃ-FINOS'",
    "fonte": "Money Times",
    "quando": "2026-12-26 18:18"
+  },
+  {
+   "titulo": "Buffett's children remain in control at Berkshire... for now",
+   "nicho": "MERCADO",
+   "manchete": "ESPÓLIO DE WARREN BUFFETT PASSA A SER O DONO OFICIAL DE AÇÕES QUE REPRESENTAM QUASE 30% DO PODER DE VOTO NA BERKSHIRE HATHAWAY",
+   "fonte": "CNBC",
+   "quando": "2026-12-26 18:47"
   }
  ]
 }
