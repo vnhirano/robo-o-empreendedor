@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Primeiro-ministro da Bélgica renuncia ao cargo",
-   "nicho": "POLÍTICA",
-   "manchete": "PRIMEIRO-MINISTRO DA BÉLGICA RENUNCIA AO CARGO APÓS IMPASSE SOBRE CORTE DE GASTOS E AUMENTO DE IMPOSTOS",
-   "fonte": "Poder360",
-   "quando": "2026-12-12 23:17"
-  },
-  {
    "titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
    "nicho": "POLÍTICA",
    "manchete": "CORTE DE 20% DE BENEFÍCIOS PODE VIRAR A MEDIDA MAIS POTENTE DA PEC DO AJUSTE FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "NAVIO DE GUERRA DOS EUA É AVISTADO PERTO DE CUBA EM MEIO AO TEMOR DE ATAQUE, E TRUMP NÃO DESCARTA AÇÃO MILITAR CONTRA A ILHA",
    "fonte": "Al Jazeera",
    "quando": "2026-12-26 02:48"
+  },
+  {
+   "titulo": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "BOKO HARAM MATA 56 SOLDADOS DO CHADE NA REGIÃO DO LAGO CHADE, PERTO DA FRONTEIRA COM O NÍGER",
+   "fonte": "BBC",
+   "quando": "2026-12-26 10:18"
   }
  ]
 }
