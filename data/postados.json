@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin (BTC) segura os US$ 47 mil, mas ainda acumula perdas de 30% em um mês; veja preços hoje (13)",
-   "nicho": "MERCADO",
-   "manchete": "BITCOIN SEGURA US$ 47 MIL, MAS ACUMULA PERDAS DE 30% EM UM MÊS, APESAR DE ALTA DE 6,1% NA SEMANA",
-   "fonte": "Money Times",
-   "quando": "2026-12-13 13:17"
-  },
-  {
    "titulo": "5 apps para gerenciamento de rotina que você pode criar com o Muse",
    "nicho": "IA",
    "manchete": "META LANÇA NO BRASIL O MUSE, AGENTE PESSOAL DE IA QUE CRIA APLICATIVOS SEM NENHUM CONHECIMENTO DE PROGRAMAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "SABESP BATE RECORDE DE PRODUÇÃO DE ÁGUA EM SP DURANTE ONDA DE CALOR",
    "fonte": "UOL Notícias",
    "quando": "2026-12-26 17:18"
+  },
+  {
+   "titulo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "FINLÂNDIA ACUSA RÚSSIA DE NOVA VIOLAÇÃO DO ESPAÇO AÉREO, DIAS DEPOIS DE ABATER OBJETO SUSPEITO DE SER MÍSSIL",
+   "fonte": "BBC",
+   "quando": "2026-12-26 17:48"
   }
  ]
 }
