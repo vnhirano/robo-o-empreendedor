@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Hyundai deixa de fabricar carro no Brasil após 13 anos",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "HYUNDAI DEIXA DE FABRICAR CARROS NO BRASIL DEPOIS DE 13 ANOS DE PRODUÇÃO NO PAÍS",
-   "fonte": "Terra",
-   "quando": "2026-12-12 20:17"
-  },
-  {
    "titulo": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
    "nicho": "MERCADO",
    "manchete": "GUERRA NO IRÃ CUSTA US$ 2.340 POR FAMÍLIA AMERICANA, E ALTA DE JUROS DO FED PODE PIORAR A CONTA",
@@ -3499,6 +3492,13 @@
    "manchete": "RÚSSIA LANÇA ATAQUE DE MÍSSEIS CONTRA KYIV LOGO APÓS FIM DA TRÉGUA DE NATAL",
    "fonte": "BBC",
    "quando": "2026-12-26 00:18"
+  },
+  {
+   "titulo": "Otan diz que reforçará defesas após Finlândia abater objeto aéreo",
+   "nicho": "POLÍTICA",
+   "manchete": "OTAN VAI REFORÇAR DEFESAS APÓS FINLÂNDIA ABATER OBJETO AÉREO QUE, SEGUNDO O PRESIDENTE FINLANDÊS, É ALTAMENTE PROVÁVEL SER UM MÍSSIL DE CRUZEIRO RUSSO COM EXPLOSIVOS",
+   "fonte": "Poder360",
+   "quando": "2026-12-26 00:48"
   }
  ]
 }
