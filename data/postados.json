@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Magnata venezuelano do petróleo ajudou Trump a capturar Nicolás Maduro e levar Delcy ao poder",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "MAGNATA DO PETRÓLEO VENEZUELANO AJUDOU TRUMP A CAPTURAR MADURO E LEVAR DELCY AO PODER",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-13 02:47"
-  },
-  {
    "titulo": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
    "nicho": "POLÍTICA",
    "manchete": "MINISTROS DO STF JÁ PREVEEM QUE REDUÇÃO DA MAIORIDADE PENAL, SE APROVADA PELO CONGRESSO, VAI PARAR NA CORTE",
@@ -3499,6 +3492,13 @@
    "manchete": "STELLANTIS ALCANÇA 900 MIL VEÍCULOS VENDIDOS NA AMÉRICA DO SUL EM 2026, COM BRASIL À FRENTE",
    "fonte": "Terra",
    "quando": "2026-12-26 13:47"
+  },
+  {
+   "titulo": "Investidor estrangeiro retira US$ 700 milhões da Bolsa brasileira em uma semana, aponta Goldman Sachs",
+   "nicho": "MERCADO",
+   "manchete": "INVESTIDOR ESTRANGEIRO TIRA US$ 666 MI DA BOLSA EM UMA SEMANA E BRASIL LIDERA VENDAS ENTRE EMERGENTES FORA DA ÁSIA",
+   "fonte": "Money Times",
+   "quando": "2026-12-26 14:17"
   }
  ]
 }
