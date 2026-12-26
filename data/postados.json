@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "5 apps para gerenciamento de rotina que você pode criar com o Muse",
-   "nicho": "IA",
-   "manchete": "META LANÇA NO BRASIL O MUSE, AGENTE PESSOAL DE IA QUE CRIA APLICATIVOS SEM NENHUM CONHECIMENTO DE PROGRAMAÇÃO",
-   "fonte": "Canaltech",
-   "quando": "2026-12-13 13:47"
-  },
-  {
    "titulo": "Trump diz que “algo acontecerá” com Cuba em breve",
    "nicho": "POLÍTICA",
    "manchete": "TRUMP DIZ QUE 'ALGO ACONTECERÁ' COM CUBA EM BREVE, MAS DESCARTA AÇÃO MILITAR 'POR ENQUANTO'",
@@ -3499,6 +3492,13 @@
    "manchete": "FINLÂNDIA ACUSA RÚSSIA DE NOVA VIOLAÇÃO DO ESPAÇO AÉREO, DIAS DEPOIS DE ABATER OBJETO SUSPEITO DE SER MÍSSIL",
    "fonte": "BBC",
    "quando": "2026-12-26 17:48"
+  },
+  {
+   "titulo": "Lula confirma retorno ao Fórum de Davos após 20 anos: ‘estou voltando ao fórum dos grã-finos’",
+   "nicho": "MERCADO",
+   "manchete": "LULA CONFIRMA VOLTA AO FÓRUM DE DAVOS APÓS 20 ANOS E DIZ: 'ESTOU VOLTANDO AO FÓRUM DOS GRÃ-FINOS'",
+   "fonte": "Money Times",
+   "quando": "2026-12-26 18:18"
   }
  ]
 }
