@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Carros importados podem ficar inviáveis no Brasil em 2027 com nova taxação",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "NOVA TAXAÇÃO PODE TORNAR CARROS IMPORTADOS INVIÁVEIS NO BRASIL EM 2027",
-   "fonte": "CNN Brasil",
-   "quando": "2026-12-13 10:47"
-  },
-  {
    "titulo": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
    "nicho": "ECONOMIA",
    "manchete": "CARNE BOVINA PERDE ESPAÇO E FRANGO GANHA MAIS LUGAR NO PRATO DOS BRASILEIROS EM 2027, SEGUNDO RELATÓRIO DO ITAÚ BBA",
@@ -3499,6 +3492,13 @@
    "manchete": "AVALIAÇÃO NEGATIVA DO STF CAI DE 47% PARA 40% EM UM PERÍODO, SEGUNDO DATAFOLHA",
    "fonte": "Poder360",
    "quando": "2026-12-26 14:48"
+  },
+  {
+   "titulo": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
+   "nicho": "POLÍTICA",
+   "manchete": "INCÊNDIO EM LAR DE IDOSOS EM PORTO BELO (SC) DEIXA PELO MENOS 14 MORTOS E FERIDOS; LULA PROMETE REFORÇAR FISCALIZAÇÃO",
+   "fonte": "g1",
+   "quando": "2026-12-26 15:18"
   }
  ]
 }
