@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
-   "nicho": "MERCADO",
-   "manchete": "QUEDA NAS BOLSAS É 'RECURSO, NÃO BUG' DA ALTA DE JUROS DO FED, QUE PRECISA DE EFEITO NEGATIVO NA RIQUEZA PARA ESFRIAR A ECONOMIA",
-   "fonte": "Fortune",
-   "quando": "2026-12-12 21:47"
-  },
-  {
    "titulo": "Justiça mantém demissão por justa causa a funcionária grávida que falsificou atestado usando ChatGPT",
    "nicho": "IA",
    "manchete": "JUSTIÇA MANTÉM DEMISSÃO POR JUSTA CAUSA DE FUNCIONÁRIA GRÁVIDA QUE FALSIFICOU ATESTADO USANDO CHATGPT",
@@ -3499,6 +3492,13 @@
    "manchete": "PERDÃO DE DÍVIDAS DO MEI COMEÇA EM JANEIRO E ATINGE CERCA DE 4 MILHÕES DE PAGADORES DE IMPOSTOS",
    "fonte": "Poder360",
    "quando": "2026-12-26 01:47"
+  },
+  {
+   "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+   "nicho": "POLÍTICA",
+   "manchete": "RECEITA FEDERAL DIZ QUE ESTAVA PRONTA, E ADIAMENTO DA REFORMA TRIBUTÁRIA FOI UM 'GESTO' A SETORES, SEGUNDO CERON",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-26 02:17"
   }
  ]
 }
