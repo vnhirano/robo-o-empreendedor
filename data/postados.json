@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
-   "nicho": "MERCADO",
-   "manchete": "COPOM MANTÉM SELIC EM 13,75% AO ANO, E A ATA DA DECISÃO SAI NA TERÇA-FEIRA (15), DIA 15 DE DEZEMBRO",
-   "fonte": "Money Times",
-   "quando": "2026-12-13 14:47"
-  },
-  {
    "titulo": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
    "nicho": "POLÍTICA",
    "manchete": "LULA EMBARCA NESTE DOMINGO PARA O G20 NOS EUA, ONDE TERÁ REUNIÕES COM XI JINPING E SINDICALISTAS AMERICANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "ESPÓLIO DE WARREN BUFFETT PASSA A SER O DONO OFICIAL DE AÇÕES QUE REPRESENTAM QUASE 30% DO PODER DE VOTO NA BERKSHIRE HATHAWAY",
    "fonte": "CNBC",
    "quando": "2026-12-26 18:47"
+  },
+  {
+   "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA CONFIRMA GILBERTO KASSAB, PRESIDENTE DO PSD, COMO MINISTRO DAS CIDADES NO PRÓXIMO MANDATO, A PARTIR DE JANEIRO",
+   "fonte": "g1",
+   "quando": "2026-12-26 19:18"
   }
  ]
 }
