@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
-   "nicho": "POLÍTICA",
-   "manchete": "CORTE DE 20% DE BENEFÍCIOS PODE VIRAR A MEDIDA MAIS POTENTE DA PEC DO AJUSTE FISCAL",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-12 23:47"
-  },
-  {
    "titulo": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CANADÁ E ÍNDIA FECHAM ACORDO DE LIVRE COMÉRCIO, E MODI REPETE A MENSAGEM DE CARNEY EM DAVOS SOBRE ABERTURA DE MERCADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "BOKO HARAM MATA 56 SOLDADOS DO CHADE NA REGIÃO DO LAGO CHADE, PERTO DA FRONTEIRA COM O NÍGER",
    "fonte": "BBC",
    "quando": "2026-12-26 10:18"
+  },
+  {
+   "titulo": "De Casas Bahia a Raízen: as gigantes que entraram em recuperação judicial ou extrajudicial em 2026",
+   "nicho": "MERCADO",
+   "manchete": "CASAS BAHIA, RAÍZEN E OUTRAS GIGANTES ENTRARAM EM RECUPERAÇÃO EM 2026, COM JUROS ALTOS E ENDIVIDAMENTO ENTRE OS MOTIVOS",
+   "fonte": "Money Times",
+   "quando": "2026-12-26 11:17"
   }
  ]
 }
