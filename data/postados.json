@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula recebe ministros e visitantes para Natal no Alvorada",
-   "nicho": "POLÍTICA",
-   "manchete": "PETROBRAS E BB SEGUROS PATROCINAM NATAL NO ALVORADA DE LULA, EVENTO IDEALIZADO POR JANJA QUE FICA ABERTO AO PÚBLICO ATÉ 5 DE JANEIRO",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 00:47"
-  },
-  {
    "titulo": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
    "nicho": "GEOPOLÍTICA",
    "manchete": "BLOQUEIO DOS EUA CORTA EXPORTAÇÕES DE PETRÓLEO DO IRÃ PARA A CHINA, ENQUANTO TEERÃ DIZ TER RECONSTRUÍDO SUA DEFESA AÉREA",
@@ -3499,6 +3492,13 @@
    "manchete": "PAULO GONET NÃO CITOU LEI NO PEDIDO DE 24 DE DEZEMBRO PARA TROCAR O RELATOR DO CASO MASTER, DIZ JORNAL",
    "fonte": "Terra Brasil Notícias",
    "quando": "2026-12-26 11:47"
+  },
+  {
+   "titulo": "BYD cresce 80% na Itália e vende mais que BMW e Renault",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "BYD CRESCE 80% NA ITÁLIA, EMPLACA 6.353 CARROS EM NOVEMBRO E SUPERA BMW E RENAULT, COM RECORDE DA MARCA CHINESA",
+   "fonte": "Motor1",
+   "quando": "2026-12-26 12:17"
   }
  ]
 }
