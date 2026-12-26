@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Justiça mantém demissão por justa causa a funcionária grávida que falsificou atestado usando ChatGPT",
-   "nicho": "IA",
-   "manchete": "JUSTIÇA MANTÉM DEMISSÃO POR JUSTA CAUSA DE FUNCIONÁRIA GRÁVIDA QUE FALSIFICOU ATESTADO USANDO CHATGPT",
-   "fonte": "Estadão",
-   "quando": "2026-12-12 22:17"
-  },
-  {
    "titulo": "Primeiro-ministro da Bélgica renuncia ao cargo",
    "nicho": "POLÍTICA",
    "manchete": "PRIMEIRO-MINISTRO DA BÉLGICA RENUNCIA AO CARGO APÓS IMPASSE SOBRE CORTE DE GASTOS E AUMENTO DE IMPOSTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "RECEITA FEDERAL DIZ QUE ESTAVA PRONTA, E ADIAMENTO DA REFORMA TRIBUTÁRIA FOI UM 'GESTO' A SETORES, SEGUNDO CERON",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-26 02:17"
+  },
+  {
+   "titulo": "US warship spotted off Cuban coast as fears of strike grow",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "NAVIO DE GUERRA DOS EUA É AVISTADO PERTO DE CUBA EM MEIO AO TEMOR DE ATAQUE, E TRUMP NÃO DESCARTA AÇÃO MILITAR CONTRA A ILHA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-26 02:48"
   }
  ]
 }
