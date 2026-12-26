@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Iran says five tankers hit naval mines in Strait of Hormuz",
-   "nicho": "PLANTÃO",
-   "manchete": "SEGUNDO O IRÃ, CINCO PETROLEIROS BATERAM EM MINAS NAVAIS NO ESTREITO DE ORMUZ, POR ONDE PASSA BOA PARTE DO PETRÓLEO DO MUNDO",
-   "fonte": "Reuters",
-   "quando": "2026-12-13 18:47"
-  },
-  {
    "titulo": "Justiça decreta prisão de 9 por rede de até bilhões com apostas ilegais e criptomoedas",
    "nicho": "CRIPTO",
    "manchete": "JUSTIÇA DECRETA PRISÃO DE 9 POR REDE DE ATÉ BILHÕES COM APOSTAS ILEGAIS E CRIPTOMOEDAS, COM 2.939 BOLETINS DE OCORRÊNCIA LIGADOS A CRIMES PATRIMONIAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "POLÔNIA E FINLÂNDIA RELATAM NOVAS VIOLAÇÕES DO ESPAÇO AÉREO PELA RÚSSIA, EM MEIO AO TEMOR DE QUE A GUERRA SE ESPALHE PARA A OTAN",
    "fonte": "Al Jazeera",
    "quando": "2026-12-26 22:48"
+  },
+  {
+   "titulo": "Governo adia metas ambientais do Mover até 2030, mas aperta cerco a autopeças importadas",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "GOVERNO ADIA METAS AMBIENTAIS DO MOVER ATÉ 2030, MAS APERTA O CERCO A AUTOPEÇAS IMPORTADAS",
+   "fonte": "Quatro Rodas",
+   "quando": "2026-12-26 23:18"
   }
  ]
 }
