@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
-   "nicho": "POLÍTICA",
-   "manchete": "MINISTROS DO STF JÁ PREVEEM QUE REDUÇÃO DA MAIORIDADE PENAL, SE APROVADA PELO CONGRESSO, VAI PARAR NA CORTE",
-   "fonte": "g1",
-   "quando": "2026-12-13 10:17"
-  },
-  {
    "titulo": "Carros importados podem ficar inviáveis no Brasil em 2027 com nova taxação",
    "nicho": "AUTOMOTIVO",
    "manchete": "NOVA TAXAÇÃO PODE TORNAR CARROS IMPORTADOS INVIÁVEIS NO BRASIL EM 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "INVESTIDOR ESTRANGEIRO TIRA US$ 666 MI DA BOLSA EM UMA SEMANA E BRASIL LIDERA VENDAS ENTRE EMERGENTES FORA DA ÁSIA",
    "fonte": "Money Times",
    "quando": "2026-12-26 14:17"
+  },
+  {
+   "titulo": "Avaliação negativa do STF cai para 40%, diz Datafolha",
+   "nicho": "POLÍTICA",
+   "manchete": "AVALIAÇÃO NEGATIVA DO STF CAI DE 47% PARA 40% EM UM PERÍODO, SEGUNDO DATAFOLHA",
+   "fonte": "Poder360",
+   "quando": "2026-12-26 14:48"
   }
  ]
 }
