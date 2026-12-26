@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "CANADÁ E ÍNDIA FECHAM ACORDO DE LIVRE COMÉRCIO, E MODI REPETE A MENSAGEM DE CARNEY EM DAVOS SOBRE ABERTURA DE MERCADOS",
-   "fonte": "AP News",
-   "quando": "2026-12-13 00:17"
-  },
-  {
    "titulo": "Lula recebe ministros e visitantes para Natal no Alvorada",
    "nicho": "POLÍTICA",
    "manchete": "PETROBRAS E BB SEGUROS PATROCINAM NATAL NO ALVORADA DE LULA, EVENTO IDEALIZADO POR JANJA QUE FICA ABERTO AO PÚBLICO ATÉ 5 DE JANEIRO",
@@ -3499,6 +3492,13 @@
    "manchete": "CASAS BAHIA, RAÍZEN E OUTRAS GIGANTES ENTRARAM EM RECUPERAÇÃO EM 2026, COM JUROS ALTOS E ENDIVIDAMENTO ENTRE OS MOTIVOS",
    "fonte": "Money Times",
    "quando": "2026-12-26 11:17"
+  },
+  {
+   "titulo": "Paulo Gonet não citou lei em pedido de 24 de dezembro para trocar relator do Master, diz jornal",
+   "nicho": "EM ALTA",
+   "manchete": "PAULO GONET NÃO CITOU LEI NO PEDIDO DE 24 DE DEZEMBRO PARA TROCAR O RELATOR DO CASO MASTER, DIZ JORNAL",
+   "fonte": "Terra Brasil Notícias",
+   "quando": "2026-12-26 11:47"
   }
  ]
 }
