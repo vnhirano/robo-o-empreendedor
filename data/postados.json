@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Justiça decreta prisão de 9 por rede de até bilhões com apostas ilegais e criptomoedas",
-   "nicho": "CRIPTO",
-   "manchete": "JUSTIÇA DECRETA PRISÃO DE 9 POR REDE DE ATÉ BILHÕES COM APOSTAS ILEGAIS E CRIPTOMOEDAS, COM 2.939 BOLETINS DE OCORRÊNCIA LIGADOS A CRIMES PATRIMONIAIS",
-   "fonte": "Livecoins",
-   "quando": "2026-12-13 19:02"
-  },
-  {
    "titulo": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
    "nicho": "ECONOMIA",
    "manchete": "PRESIDENTE DO IBGE DEFENDE 'BIG TECH PÚBLICA' COM CORREIOS, TELEBRAS, SERPRO E DATAPREV PARA O BRASIL DEPENDER MENOS DE EMPRESAS ESTRANGEIRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO ADIA METAS AMBIENTAIS DO MOVER ATÉ 2030, MAS APERTA O CERCO A AUTOPEÇAS IMPORTADAS",
    "fonte": "Quatro Rodas",
    "quando": "2026-12-26 23:18"
+  },
+  {
+   "titulo": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "nicho": "IA",
+   "manchete": "HACKERS NORTE-COREANOS TERIAM USADO IA E ENGENHARIA SOCIAL EM ROUBOS DE CRIPTO, SEGUNDO RELATO, APÓS HACK DE US$ 6,3 BI",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-26 23:48"
   }
  ]
 }
