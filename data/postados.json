@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
-   "nicho": "POLÍTICA",
-   "manchete": "OAB ACIONA O STF CONTRA NOVAS REGRAS DE PRECATÓRIOS E AÇÕES PREVIDENCIÁRIAS NO AJUSTE FISCAL DO GOVERNO",
-   "fonte": "G1",
-   "quando": "2026-12-13 01:47"
-  },
-  {
    "titulo": "Filho de Eduardo vai se chamar Olavo em homenagem a escritor",
    "nicho": "POLÍTICA",
    "manchete": "FILHO DE EDUARDO BOLSONARO VAI SE CHAMAR OLAVO, EM HOMENAGEM A ESCRITOR QUE 'MUDOU PARA SEMPRE OS RUMOS DO BRASIL'",
@@ -3499,6 +3492,13 @@
    "manchete": "MILÍCIA APOIADA PELO IRÃ AFIRMA TER ATACADO BASE DOS EUA NO KUWAIT",
    "fonte": "Forbes Brasil",
    "quando": "2026-12-26 12:48"
+  },
+  {
+   "titulo": "ANÁLISE:desemprego_sp",
+   "nicho": "ANÁLISE",
+   "manchete": "DESEMPREGO EM SP CAI PARA 5,4% NO 3º TRI/2026, CONTRA 7,7% NO 4º TRI/2022 E 14,1% NO 1º TRI/2018",
+   "fonte": "Banco Central",
+   "quando": "2026-12-26 13:17"
   }
  ]
 }
