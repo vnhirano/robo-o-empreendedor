@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "France’s Greens vote to back Melenchon for president",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "LÍDER DOS VERDES DA FRANÇA, MARINE TONDELIER, DESISTE DA CORRIDA PRESIDENCIAL E APOIA MÉLENCHON PARA BARRAR A EXTREMA DIREITA",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-13 18:17"
-  },
-  {
    "titulo": "Iran says five tankers hit naval mines in Strait of Hormuz",
    "nicho": "PLANTÃO",
    "manchete": "SEGUNDO O IRÃ, CINCO PETROLEIROS BATERAM EM MINAS NAVAIS NO ESTREITO DE ORMUZ, POR ONDE PASSA BOA PARTE DO PETRÓLEO DO MUNDO",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA VOLTA A DAVOS APÓS 20 ANOS E DIZ: 'ESTOU VOLTANDO AO FÓRUM DOS GRÃ-FINOS'",
    "fonte": "Poder360",
    "quando": "2026-12-26 22:18"
+  },
+  {
+   "titulo": "Poland and Finland report new Russian military airspace violations",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "POLÔNIA E FINLÂNDIA RELATAM NOVAS VIOLAÇÕES DO ESPAÇO AÉREO PELA RÚSSIA, EM MEIO AO TEMOR DE QUE A GUERRA SE ESPALHE PARA A OTAN",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-26 22:48"
   }
  ]
 }
