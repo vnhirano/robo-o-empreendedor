@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Pochmann defende criação de big tech pública brasileira no governo Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "PRESIDENTE DO IBGE DEFENDE 'BIG TECH PÚBLICA' NO GOVERNO LULA PARA O BRASIL DEPENDER MENOS DE EMPRESAS ESTRANGEIRAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 17:47"
-  },
-  {
    "titulo": "France’s Greens vote to back Melenchon for president",
    "nicho": "GEOPOLÍTICA",
    "manchete": "LÍDER DOS VERDES DA FRANÇA, MARINE TONDELIER, DESISTE DA CORRIDA PRESIDENCIAL E APOIA MÉLENCHON PARA BARRAR A EXTREMA DIREITA",
@@ -3499,6 +3492,13 @@
    "manchete": "ISRAEL ATACA COMANDANTE MILITAR MAIS ALTO DO HEZBOLLAH EM BOMBARDEIO AÉREO",
    "fonte": "BBC",
    "quando": "2026-12-26 21:48"
+  },
+  {
+   "titulo": "Lula diz que voltará ao Fórum Econômico Mundial, em Davos",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA VOLTA A DAVOS APÓS 20 ANOS E DIZ: 'ESTOU VOLTANDO AO FÓRUM DOS GRÃ-FINOS'",
+   "fonte": "Poder360",
+   "quando": "2026-12-26 22:18"
   }
  ]
 }
