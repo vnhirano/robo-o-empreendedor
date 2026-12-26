@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula diz que quer um governo de coalizão e ‘o mais democrático possível’",
-   "nicho": "MERCADO",
-   "manchete": "LULA DIZ QUE QUER GOVERNO DE COALIZÃO 'O MAIS DEMOCRÁTICO POSSÍVEL' E ATÉ COM QUEM 'TRABALHOU CONTRA' SUA VITÓRIA",
-   "fonte": "Money Times",
-   "quando": "2026-12-13 12:17"
-  },
-  {
    "titulo": "Republicans win last two House seats of midterms following Louisiana runoffs",
    "nicho": "GEOPOLÍTICA",
    "manchete": "REPUBLICANOS GANHAM AS DUAS ÚLTIMAS CADEIRAS DA CÂMARA DAS MIDTERMS NOS EUA APÓS SEGUNDO TURNO NA LOUISIANA",
@@ -3499,6 +3492,13 @@
    "manchete": "APÓS NEGAR NOVOS ANÚNCIOS, LULA CITA KASSAB E DOMINGOS NETO PARA O 4º MANDATO",
    "fonte": "Poder360",
    "quando": "2026-12-26 16:18"
+  },
+  {
+   "titulo": "Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA ANUNCIA A GOVERNADORA DO RN, FÁTIMA BEZERRA (PT), COMO NOVA MINISTRA DAS MULHERES NO PRÓXIMO MANDATO",
+   "fonte": "g1",
+   "quando": "2026-12-26 16:48"
   }
  ]
 }
