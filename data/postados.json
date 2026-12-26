@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "nicho": "MERCADO",
-   "manchete": "GUERRA NO IRÃ CUSTA US$ 2.340 POR FAMÍLIA AMERICANA, E ALTA DE JUROS DO FED PODE PIORAR A CONTA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-12 20:47"
-  },
-  {
    "titulo": "Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência",
    "nicho": "MERCADO",
    "manchete": "LULA DEFENDE AJUSTE FISCAL PARA TER 'MAIS DINHEIRO SOBRANDO' E DESCARTA MEXER NA PREVIDÊNCIA",
@@ -3499,6 +3492,13 @@
    "manchete": "OTAN VAI REFORÇAR DEFESAS APÓS FINLÂNDIA ABATER OBJETO AÉREO QUE, SEGUNDO O PRESIDENTE FINLANDÊS, É ALTAMENTE PROVÁVEL SER UM MÍSSIL DE CRUZEIRO RUSSO COM EXPLOSIVOS",
    "fonte": "Poder360",
    "quando": "2026-12-26 00:48"
+  },
+  {
+   "titulo": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "ATAQUE AÉREO ATINGE NAVIO NO PORTO DE RAS ISA, CONTROLADO PELOS HUTHIS, E MINAS DEIXAM DOIS PETROLEIROS EM CHAMAS PERTO DE ORMUZ",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-26 01:17"
   }
  ]
 }
