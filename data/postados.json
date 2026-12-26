@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Toyota Hilux 2027 estreia com mais tecnologia, conforto e preço menor",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "TOYOTA HILUX 2027 ESTREIA COM REDUÇÃO DE QUASE R$ 27 MIL NA VERSÃO TOPO DE LINHA E MAIS TECNOLOGIA",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-12 19:47"
-  },
-  {
    "titulo": "Hyundai deixa de fabricar carro no Brasil após 13 anos",
    "nicho": "AUTOMOTIVO",
    "manchete": "HYUNDAI DEIXA DE FABRICAR CARROS NO BRASIL DEPOIS DE 13 ANOS DE PRODUÇÃO NO PAÍS",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA ANUNCIA LIVE COM JANONES NO SÁBADO PARA REVELAR NOVOS MINISTROS, E NOMES DO LULA 3 APARECEM ENTRE OS CONFIRMADOS",
    "fonte": "Poder360",
    "quando": "2026-12-25 23:48"
+  },
+  {
+   "titulo": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "RÚSSIA LANÇA ATAQUE DE MÍSSEIS CONTRA KYIV LOGO APÓS FIM DA TRÉGUA DE NATAL",
+   "fonte": "BBC",
+   "quando": "2026-12-26 00:18"
   }
  ]
 }
