@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência",
-   "nicho": "MERCADO",
-   "manchete": "LULA DEFENDE AJUSTE FISCAL PARA TER 'MAIS DINHEIRO SOBRANDO' E DESCARTA MEXER NA PREVIDÊNCIA",
-   "fonte": "Money Times",
-   "quando": "2026-12-12 21:17"
-  },
-  {
    "titulo": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
    "nicho": "MERCADO",
    "manchete": "QUEDA NAS BOLSAS É 'RECURSO, NÃO BUG' DA ALTA DE JUROS DO FED, QUE PRECISA DE EFEITO NEGATIVO NA RIQUEZA PARA ESFRIAR A ECONOMIA",
@@ -3499,6 +3492,13 @@
    "manchete": "ATAQUE AÉREO ATINGE NAVIO NO PORTO DE RAS ISA, CONTROLADO PELOS HUTHIS, E MINAS DEIXAM DOIS PETROLEIROS EM CHAMAS PERTO DE ORMUZ",
    "fonte": "Al Jazeera",
    "quando": "2026-12-26 01:17"
+  },
+  {
+   "titulo": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
+   "nicho": "POLÍTICA",
+   "manchete": "PERDÃO DE DÍVIDAS DO MEI COMEÇA EM JANEIRO E ATINGE CERCA DE 4 MILHÕES DE PAGADORES DE IMPOSTOS",
+   "fonte": "Poder360",
+   "quando": "2026-12-26 01:47"
   }
  ]
 }
