@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Forget the Trump vs. Powell Feud: The Next 2 Years of Donald Trump vs. Kevin Warsh Will Be a Doozy for Wall Street",
-   "nicho": "MERCADO",
-   "manchete": "DOIS ANOS DE BRIGA ENTRE TRUMP E KEVIN WARSH DEVEM SER TURBULENTOS PARA WALL STREET",
-   "fonte": "Yahoo Finance",
-   "quando": "2026-12-13 17:17"
-  },
-  {
    "titulo": "Pochmann defende criação de big tech pública brasileira no governo Lula",
    "nicho": "POLÍTICA",
    "manchete": "PRESIDENTE DO IBGE DEFENDE 'BIG TECH PÚBLICA' NO GOVERNO LULA PARA O BRASIL DEPENDER MENOS DE EMPRESAS ESTRANGEIRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE VAI ASSINAR LEI QUE ENDURECE CONTROLE DE EXPORTAÇÃO DE CHIPS DE IA E LIMITA ACESSO DA CHINA",
    "fonte": "Al Jazeera",
    "quando": "2026-12-26 21:17"
+  },
+  {
+   "titulo": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "ISRAEL ATACA COMANDANTE MILITAR MAIS ALTO DO HEZBOLLAH EM BOMBARDEIO AÉREO",
+   "fonte": "BBC",
+   "quando": "2026-12-26 21:48"
   }
  ]
 }
