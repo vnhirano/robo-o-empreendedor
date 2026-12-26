@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA EMBARCA NESTE DOMINGO PARA O G20 NOS EUA, ONDE TERÁ REUNIÕES COM XI JINPING E SINDICALISTAS AMERICANOS",
-   "fonte": "g1",
-   "quando": "2026-12-13 15:17"
-  },
-  {
    "titulo": "MPE pede rejeição de contas de Jair Renan e devolução de R$ 558,4 mil",
    "nicho": "POLÍTICA",
    "manchete": "MPE PEDE REJEIÇÃO DAS CONTAS DE JAIR RENAN E DEVOLUÇÃO DE R$ 558,4 MIL EM GASTOS DE CAMPANHA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA CONFIRMA GILBERTO KASSAB, PRESIDENTE DO PSD, COMO MINISTRO DAS CIDADES NO PRÓXIMO MANDATO, A PARTIR DE JANEIRO",
    "fonte": "g1",
    "quando": "2026-12-26 19:18"
+  },
+  {
+   "titulo": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "UCRÂNIA ACUSA RÚSSIA DE DISPARAR MÍSSEIS NORTE-COREANOS CONTRA USINA DE ENERGIA EM KYIV",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-26 19:48"
   }
  ]
 }
