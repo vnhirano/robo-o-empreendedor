@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "MPE pede rejeição de contas de Jair Renan e devolução de R$ 558,4 mil",
-   "nicho": "POLÍTICA",
-   "manchete": "MPE PEDE REJEIÇÃO DAS CONTAS DE JAIR RENAN E DEVOLUÇÃO DE R$ 558,4 MIL EM GASTOS DE CAMPANHA",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 15:47"
-  },
-  {
    "titulo": "MPE cita omissão e pede rejeição de contas de Sônia Guajajara",
    "nicho": "POLÍTICA",
    "manchete": "MPE PEDE REJEIÇÃO DAS CONTAS DE SÔNIA GUAJAJARA, DIZ QUE PRESTAÇÃO OMITIU R$ 518,2 MIL EM DESPESAS E PEDE DEVOLUÇÃO DE R$ 29.122,72",
@@ -3499,6 +3492,13 @@
    "manchete": "UCRÂNIA ACUSA RÚSSIA DE DISPARAR MÍSSEIS NORTE-COREANOS CONTRA USINA DE ENERGIA EM KYIV",
    "fonte": "Al Jazeera",
    "quando": "2026-12-26 19:48"
+  },
+  {
+   "titulo": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA JÁ CONFIRMOU 20 NOMES PARA OS 41 MINISTÉRIOS DE 2027, O MAIOR NÚMERO DE MINISTROS DA HISTÓRIA",
+   "fonte": "Poder360",
+   "quando": "2026-12-26 20:18"
   }
  ]
 }
