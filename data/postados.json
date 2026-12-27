@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Xi Concedes EU Trade Imbalances as G20 Diplomacy Begins",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "XI JINPING ADMITE DESEQUILÍBRIOS COMERCIAIS DA CHINA COM A UNIÃO EUROPEIA NO INÍCIO DA DIPLOMACIA DO G20",
-   "fonte": "Bloomberg",
-   "quando": "2026-12-14 12:47"
-  },
-  {
    "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
    "nicho": "ECONOMIA",
    "manchete": "GOVERNO VAI ENVIAR AO CONGRESSO NESTA SEGUNDA PROJETO PARA COMBATER SUPERSALÁRIOS, DIZ MINISTRO DA FAZENDA, DARIO DURIGAN",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE VAI PROIBIR ENVIO DE DINHEIRO DOS EUA PARA A SOMÁLIA E AFIRMA QUE VALORES CHEGAM FREQUENTEMENTE A \"CRIMINOSOS, TERRORISTAS E JIHADISTAS RADICAIS\"",
    "fonte": "Poder360",
    "quando": "2026-12-27 19:48"
+  },
+  {
+   "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
+   "nicho": "POLÍTICA",
+   "manchete": "ATLETA BRASILEIRA PRESA NA RÚSSIA DESDE JULHO DE 2025 VOLTA AO BRASIL APÓS ACORDO QUE EXTRADITOU CIDADÃO RUSSO",
+   "fonte": "g1",
+   "quando": "2026-12-27 20:17"
   }
  ]
 }
