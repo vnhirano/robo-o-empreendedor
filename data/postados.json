@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "nicho": "CRIPTO",
-   "manchete": "BITCOIN ENCERRA SEQUÊNCIA DE 9 SEMANAS DE QUEDAS E SOBE QUASE 3%",
-   "fonte": "Cointelegraph",
-   "quando": "2026-12-14 00:17"
-  },
-  {
    "titulo": "Senado aprova corte em emendas e retoma doações de empresas",
    "nicho": "ECONOMIA",
    "manchete": "SENADO APROVA CORTE EM EMENDAS E RETOMA DOAÇÕES DE EMPRESAS",
@@ -3499,6 +3492,13 @@
    "manchete": "SATISFAÇÃO EM VIVER NO BRASIL CAI PARA O NÍVEL MAIS BAIXO DESDE 2018, SEGUNDO DATAFOLHA",
    "fonte": "Poder360",
    "quando": "2026-12-27 14:18"
+  },
+  {
+   "titulo": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "nicho": "MERCADO",
+   "manchete": "WALL STREET TEME QUE O PAPAI NOEL FIQUE DE FORA DA ALTA DE FIM DE ANO PELO 4º ANO SEGUIDO",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-27 14:47"
   }
  ]
 }
