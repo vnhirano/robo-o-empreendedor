@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-   "nicho": "ECONOMIA",
-   "manchete": "TRUMP, ENFRAQUECIDO EM CASA APÓS PERDER O CONTROLE DO CONGRESSO NAS MIDTERMS, ABRE CÚPULA DO G20 EM SEU RESORT DE GOLFE EM MIAMI",
-   "fonte": "g1",
-   "quando": "2026-12-14 01:17"
-  },
-  {
    "titulo": "Senadores querem ouvir Vorcaro antes do recesso do Congresso",
    "nicho": "POLÍTICA",
    "manchete": "SENADORES QUEREM OUVIR VORCARO, FUNDADOR DO MASTER QUE ESTÁ NA CADEIA, ANTES DO RECESSO DO CONGRESSO",
@@ -3499,6 +3492,13 @@
    "manchete": "GUERRA COM O IRÃ ENGOLFA O ESTREITO DE ORMUZ: MARINHEIROS MORTOS E MANCHAS DE ÓLEO SE ACUMULAM ENQUANTO NAVIOS SOFREM ATAQUES",
    "fonte": "Al Jazeera",
    "quando": "2026-12-27 15:18"
+  },
+  {
+   "titulo": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA E CHINA RENOVAM POR SEIS MESES A PAUSA COMERCIAL ENTRE AS DUAS MAIORES ECONOMIAS DO MUNDO",
+   "fonte": "WSJ",
+   "quando": "2026-12-27 15:48"
   }
  ]
 }
