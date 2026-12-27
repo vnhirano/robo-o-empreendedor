@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Como o Brasil caminha para ser um dos três países com mais desenvolvedores no GitHub",
-   "nicho": "IA",
-   "manchete": "BRASIL CHEGA AO QUARTO PAÍS COM MAIS DESENVOLVEDORES NO GITHUB, COM MAIS DE 10,2 MILHÕES DE PERFIS CADASTRADOS",
-   "fonte": "Canaltech",
-   "quando": "2026-12-13 22:17"
-  },
-  {
    "titulo": "Após 13 e 11 anos, Hyundai e Renault encerram produção de dois veículos no Brasil",
    "nicho": "AUTOMOTIVO",
    "manchete": "HYUNDAI E RENAULT ENCERRAM PRODUÇÃO DE DOIS VEÍCULOS NO BRASIL APÓS 13 E 11 ANOS",
@@ -3499,6 +3492,13 @@
    "manchete": "DESTROÇOS DE MÍSSIL INTERCEPTADO DOS HOUTHIS MATAM DUAS MULHERES EM RIAD, NA ARÁBIA SAUDITA",
    "fonte": "BBC",
    "quando": "2026-12-27 12:18"
+  },
+  {
+   "titulo": "Quem ganha e quem perde poder no segundo mandato de Tarcísio de Freitas",
+   "nicho": "SÃO PAULO",
+   "manchete": "QUEM GANHA E QUEM PERDE PODER NO SEGUNDO MANDATO DE TARCÍSIO DE FREITAS",
+   "fonte": "Estadão",
+   "quando": "2026-12-27 12:47"
   }
  ]
 }
