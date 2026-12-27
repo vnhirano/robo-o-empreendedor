@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Cade abre processo contra Meta por restrições a concorrentes de IA",
-   "nicho": "POLÍTICA",
-   "manchete": "CADE ABRE PROCESSO CONTRA META E INVESTIGA RESTRIÇÕES A CONCORRENTES DE IA NO WHATSAPP",
-   "fonte": "Poder360",
-   "quando": "2026-12-14 11:32"
-  },
-  {
    "titulo": "Why has Iran struck Kuwait’s airbase again?",
    "nicho": "GEOPOLÍTICA",
    "manchete": "IRÃ ATACA DE NOVO BASE AÉREA DO KUWAIT E MIRA INFRAESTRUTURA MILITAR DOS EUA EM MEIO À DISPUTA SOBRE ORMUZ",
@@ -3499,6 +3492,13 @@
    "manchete": "BITCOIN PERDE QUASE METADE DO VALOR EM 2026, ENQUANTO CRIPTOS DE IA, PRIVACIDADE E DEFI DISPARAM, COM UMA CHEGANDO A 1.706% DE ALTA",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-27 18:18"
+  },
+  {
+   "titulo": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
+   "nicho": "CRIPTO",
+   "manchete": "DEPUTADO PROPÕE ATÉ 10 ANOS DE PRISÃO PARA PIRÂMIDES COM CRIPTOMOEDAS E MULTA PARA CORRETORAS QUE ATRASAREM BLOQUEIOS",
+   "fonte": "Livecoins",
+   "quando": "2026-12-27 18:48"
   }
  ]
 }
