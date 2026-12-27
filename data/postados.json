@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ato na Paulista contra Tarcísio pede fim de privatizações",
-   "nicho": "POLÍTICA",
-   "manchete": "ATO NA PAULISTA CONTRA TARCÍSIO PEDE FIM DAS PRIVATIZAÇÕES E ACENDE DEBATE SOBRE O PAPEL DO ESTADO EM SÃO PAULO",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 19:47"
-  },
-  {
    "titulo": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
    "nicho": "GEOPOLÍTICA",
    "manchete": "EXPLOSÃO EM FÁBRICA DE EXPLOSIVOS PERTO DE BELGRADO, NA SÉRVIA, DEIXA PELO MENOS 13 MORTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "REPÚBLICA DOMINICANA APREENDE CARREGAMENTO DE DIESEL COM DESTINO A CUBA, COM AJUDA DE DUAS AGÊNCIAS DO GOVERNO DOS EUA",
    "fonte": "Al Jazeera",
    "quando": "2026-12-27 00:18"
+  },
+  {
+   "titulo": "Republicanos começará 2027 governando o maior eleitorado do país",
+   "nicho": "POLÍTICA",
+   "manchete": "REPUBLICANOS COMEÇA 2027 COM O MAIOR ELEITORADO DO PAÍS: 4 ESTADOS CONCENTRAM 56,1 MILHÕES DE VOTANTES",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 10:18"
   }
  ]
 }
