@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Aval à embaixador dos EUA pode depender de reunião Lula-Trump no G20",
-   "nicho": "POLÍTICA",
-   "manchete": "AVAL DO BRASIL AO EMBAIXADOR DOS EUA PODE FICAR PARA 2027 E DEPENDER DE REUNIÃO LULA-TRUMP NO G20",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 21:47"
-  },
-  {
    "titulo": "Como o Brasil caminha para ser um dos três países com mais desenvolvedores no GitHub",
    "nicho": "IA",
    "manchete": "BRASIL CHEGA AO QUARTO PAÍS COM MAIS DESENVOLVEDORES NO GITHUB, COM MAIS DE 10,2 MILHÕES DE PERFIS CADASTRADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "JUSTIÇA DO DF GANHA CRÉDITO ESPECIAL DE R$ 2,28 MILHÕES PARA PAGAR JUÍZES APOSENTADOS, E 97% DO VALOR VAI PARA O TRIBUNAL DO DISTRITO FEDERAL",
    "fonte": "Poder360",
    "quando": "2026-12-27 11:47"
+  },
+  {
+   "titulo": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "DESTROÇOS DE MÍSSIL INTERCEPTADO DOS HOUTHIS MATAM DUAS MULHERES EM RIAD, NA ARÁBIA SAUDITA",
+   "fonte": "BBC",
+   "quando": "2026-12-27 12:18"
   }
  ]
 }
