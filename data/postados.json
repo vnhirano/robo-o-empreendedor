@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dino antecipa voto e propõe manter início da escala 5x2 para dia 16, com jornada de 8 horas e 24 minutos durante transição",
-   "nicho": "POLÍTICA",
-   "manchete": "DINO ANTECIPA VOTO NO STF E PROPÕE MANTER INÍCIO DA ESCALA 5X2 PARA DIA 16, COM JORNADA DE 8 HORAS E 24 MINUTOS NA TRANSIÇÃO",
-   "fonte": "g1",
-   "quando": "2026-12-13 21:17"
-  },
-  {
    "titulo": "Aval à embaixador dos EUA pode depender de reunião Lula-Trump no G20",
    "nicho": "POLÍTICA",
    "manchete": "AVAL DO BRASIL AO EMBAIXADOR DOS EUA PODE FICAR PARA 2027 E DEPENDER DE REUNIÃO LULA-TRUMP NO G20",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA MOBILIZAM AVIÕES MILITARES PERTO DE CUBA E ELEVAM TENSÃO",
    "fonte": "DW.com",
    "quando": "2026-12-27 11:17"
+  },
+  {
+   "titulo": "Justiça do DF terá R$ 2,22 milhões para pagar juízes aposentados",
+   "nicho": "POLÍTICA",
+   "manchete": "JUSTIÇA DO DF GANHA CRÉDITO ESPECIAL DE R$ 2,28 MILHÕES PARA PAGAR JUÍZES APOSENTADOS, E 97% DO VALOR VAI PARA O TRIBUNAL DO DISTRITO FEDERAL",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 11:47"
   }
  ]
 }
