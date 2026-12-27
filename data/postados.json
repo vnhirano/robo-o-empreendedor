@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Gabinete de Moraes se converteu em cartório e delegacia, diz Fux",
-   "nicho": "POLÍTICA",
-   "manchete": "FUX DIZ QUE GABINETE DE MORAES 'SE CONVERTEU EM CARTÓRIO E DELEGACIA' AO REJEITAR PROIBIÇÃO DE POLICIAIS",
-   "fonte": "Poder360",
-   "quando": "2026-12-14 14:17"
-  },
-  {
    "titulo": "China summons GM after CEO Mary Barra backs U.S. ban on Chinese cars",
    "nicho": "NEGÓCIOS",
    "manchete": "CHINA CONVOCA A GM DEPOIS QUE A CEO MARY BARRA APOIOU A PROIBIÇÃO AMERICANA DE CARROS CHINESES NOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOOGLE VAI ADICIONAR TRAVAS AO GEMINI PARA IMPEDIR QUE A IA ENFRAQUEÇA A CRIPTOGRAFIA",
    "fonte": "TechCrunch",
    "quando": "2026-12-27 21:18"
+  },
+  {
+   "titulo": "CNMP receberá R$ 223 mil para despesas com funcionários",
+   "nicho": "POLÍTICA",
+   "manchete": "LEI LIBERA R$ 223 MIL PARA DESPESAS COM FUNCIONÁRIOS DO CNMP, APÓS PROJETO APROVADO PELO CONGRESSO",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 21:48"
   }
  ]
 }
