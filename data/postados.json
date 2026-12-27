@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ICE usa Papai Noel para ameaçar imigrantes em situação ilegal",
-   "nicho": "POLÍTICA",
-   "manchete": "ICE USA PAPAI NOEL PARA AMEAÇAR IMIGRANTES EM SITUAÇÃO ILEGAL E INCENTIVAR A AUTODEPORTAÇÃO",
-   "fonte": "Poder360",
-   "quando": "2026-12-13 23:17"
-  },
-  {
    "titulo": "Computação quântica pode acabar com o Bitcoin? Entenda o que realmente está em risco",
    "nicho": "CRIPTO",
    "manchete": "AVANÇOS EM COMPUTAÇÃO QUÂNTICA PODEM COMPROMETER OS MECANISMOS DE SEGURANÇA QUE PROTEGEM O BITCOIN",
@@ -3499,6 +3492,13 @@
    "manchete": "FACHIN NEGA ACORDÃO COM CONGRESSO E DIZ QUE INVESTIGAÇÃO SOBRE MINISTROS SERÁ APRECIADA ATÉ MARÇO",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-27 13:17"
+  },
+  {
+   "titulo": "Beirut flights to resume after street protests stopped air travel",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "PROTESTOS EM BEIRUTE PARALISAM VOOS E VIAJANTES ARRASTAM MALAS A PÉ EM MEIO AO PIOR CONFRONTO ENTRE HEZBOLLAH E GOVERNO EM ANOS",
+   "fonte": "BBC",
+   "quando": "2026-12-27 13:48"
   }
  ]
 }
