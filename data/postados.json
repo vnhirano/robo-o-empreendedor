@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Após 13 e 11 anos, Hyundai e Renault encerram produção de dois veículos no Brasil",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "HYUNDAI E RENAULT ENCERRAM PRODUÇÃO DE DOIS VEÍCULOS NO BRASIL APÓS 13 E 11 ANOS",
-   "fonte": "Terra",
-   "quando": "2026-12-13 22:47"
-  },
-  {
    "titulo": "ICE usa Papai Noel para ameaçar imigrantes em situação ilegal",
    "nicho": "POLÍTICA",
    "manchete": "ICE USA PAPAI NOEL PARA AMEAÇAR IMIGRANTES EM SITUAÇÃO ILEGAL E INCENTIVAR A AUTODEPORTAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "QUEM GANHA E QUEM PERDE PODER NO SEGUNDO MANDATO DE TARCÍSIO DE FREITAS",
    "fonte": "Estadão",
    "quando": "2026-12-27 12:47"
+  },
+  {
+   "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
+   "nicho": "EM ALTA",
+   "manchete": "FACHIN NEGA ACORDÃO COM CONGRESSO E DIZ QUE INVESTIGAÇÃO SOBRE MINISTROS SERÁ APRECIADA ATÉ MARÇO",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-27 13:17"
   }
  ]
 }
