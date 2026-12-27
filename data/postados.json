@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Economistas melhoram previsões para déficit fiscal, mas esperam dívida pública maior, mostra Prisma",
-   "nicho": "POLÍTICA",
-   "manchete": "ECONOMISTAS MELHORAM PREVISÕES PARA O DÉFICIT FISCAL, MAS PASSAM A ESPERAR UMA DÍVIDA PÚBLICA MAIOR",
-   "fonte": "Terra",
-   "quando": "2026-12-14 15:47"
-  },
-  {
    "titulo": "Receita Federal publica regras para tributação de serviços de criptomoedas; veja o que muda",
    "nicho": "CRIPTO",
    "manchete": "RECEITA FEDERAL PUBLICA REGRAS PARA TRIBUTAR CRIPTOMOEDAS E CORRETORAS PASSAM A TER NOVAS OBRIGAÇÕES FISCAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP RECUA E DIZ QUE NÃO ASSINARÁ LEI QUE RESTRINGE VENDA DE CHIPS À CHINA",
    "fonte": "g1",
    "quando": "2026-12-27 22:48"
+  },
+  {
+   "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
+   "nicho": "POLÍTICA",
+   "manchete": "ADIAMENTO DA REFORMA PRORROGA CNPJ TÉCNICO PARA MARÇO, BENEFICIANDO AUTÔNOMOS DE ALTA RENDA; NANOEMPREENDEDORES, PRODUTORES RURAIS E CAMINHONEIROS FICAM PARA 2029",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 23:17"
   }
  ]
 }
