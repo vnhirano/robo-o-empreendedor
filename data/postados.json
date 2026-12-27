@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-   "nicho": "MERCADO",
-   "manchete": "PADRÃO RARO DO NASDAQ-100 APARECEU EM APENAS QUATRO QUEDAS DE MERCADO DESDE 1990, E AGORA A APPLE MOSTRA SINAIS DE QUEBRA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-14 10:17"
-  },
-  {
    "titulo": "Fachin vota para proibir delegados em gabinetes do STF; Mendonça vê direcionamento e suspende julgamento",
    "nicho": "POLÍTICA",
    "manchete": "FACHIN VOTA PARA PROIBIR DELEGADOS, POLICIAIS E MILITARES NOS GABINETES DO STF; MENDONÇA VÊ 'DIRECIONAMENTO' E SUSPENDE JULGAMENTO",
@@ -3499,6 +3492,13 @@
    "manchete": "JUSTIÇA FEDERAL DÁ PRAZO DE 72 HORAS PARA A EBC ESCLARECER SEU PAPEL NA TRANSMISSÃO DO SHOW DE ROGER WATERS NA POSSE DE LULA",
    "fonte": "Poder360",
    "quando": "2026-12-27 16:47"
+  },
+  {
+   "titulo": "Russian attacks kill at least 12 across Ukraine",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "RÚSSIA MATA PELO MENOS 12 PESSOAS NA UCRÂNIA EM NOVOS ATAQUES COM DRONES E BOMBAS AÉREAS",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-27 17:17"
   }
  ]
 }
