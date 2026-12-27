@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "China summons GM after CEO Mary Barra backs U.S. ban on Chinese cars",
-   "nicho": "NEGÓCIOS",
-   "manchete": "CHINA CONVOCA A GM DEPOIS QUE A CEO MARY BARRA APOIOU A PROIBIÇÃO AMERICANA DE CARROS CHINESES NOS EUA",
-   "fonte": "Fortune",
-   "quando": "2026-12-14 14:47"
-  },
-  {
    "titulo": "Resposta da PGR para relatórios da PF sobre ministros do STF deve ficar para fevereiro, após o recesso",
    "nicho": "POLÍTICA",
    "manchete": "PGR SÓ VAI ANALISAR RELATÓRIOS DA PF QUE CITAM 4 MINISTROS DO STF NO CASO MASTER EM FEVEREIRO, DEPOIS DO RECESSO",
@@ -3499,6 +3492,13 @@
    "manchete": "LEI LIBERA R$ 223 MIL PARA DESPESAS COM FUNCIONÁRIOS DO CNMP, APÓS PROJETO APROVADO PELO CONGRESSO",
    "fonte": "Poder360",
    "quando": "2026-12-27 21:48"
+  },
+  {
+   "titulo": "Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "MUSK DIZ QUE MODEL Y É 'O CARRO MAIS VENDIDO DO MUNDO' E EUROPA JÁ CONCORDA; ENTREGAS DO 4º TRIMESTRE DEVEM MOSTRAR ISSO",
+   "fonte": "Yahoo Finance",
+   "quando": "2026-12-27 22:18"
   }
  ]
 }
