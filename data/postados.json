@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado aprova corte em emendas e retoma doações de empresas",
-   "nicho": "ECONOMIA",
-   "manchete": "SENADO APROVA CORTE EM EMENDAS E RETOMA DOAÇÕES DE EMPRESAS",
-   "fonte": "Estadão",
-   "quando": "2026-12-14 00:47"
-  },
-  {
    "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
    "nicho": "ECONOMIA",
    "manchete": "TRUMP, ENFRAQUECIDO EM CASA APÓS PERDER O CONTROLE DO CONGRESSO NAS MIDTERMS, ABRE CÚPULA DO G20 EM SEU RESORT DE GOLFE EM MIAMI",
@@ -3499,6 +3492,13 @@
    "manchete": "WALL STREET TEME QUE O PAPAI NOEL FIQUE DE FORA DA ALTA DE FIM DE ANO PELO 4º ANO SEGUIDO",
    "fonte": "MarketWatch",
    "quando": "2026-12-27 14:47"
+  },
+  {
+   "titulo": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "GUERRA COM O IRÃ ENGOLFA O ESTREITO DE ORMUZ: MARINHEIROS MORTOS E MANCHAS DE ÓLEO SE ACUMULAM ENQUANTO NAVIOS SOFREM ATAQUES",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-27 15:18"
   }
  ]
 }
