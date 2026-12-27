@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Why has Iran struck Kuwait’s airbase again?",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "IRÃ ATACA DE NOVO BASE AÉREA DO KUWAIT E MIRA INFRAESTRUTURA MILITAR DOS EUA EM MEIO À DISPUTA SOBRE ORMUZ",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-14 11:47"
-  },
-  {
    "titulo": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
    "nicho": "GEOPOLÍTICA",
    "manchete": "GOVERNO DE ISRAEL APROVA INQUÉRITO SOBRE O ATAQUE DE 7 DE OUTUBRO E VAI INVESTIGAR FALHAS DAS PRÓPRIAS AUTORIDADES QUE PERMITIRAM O ATAQUE DO HAMAS",
@@ -3499,6 +3492,13 @@
    "manchete": "DEPUTADO PROPÕE ATÉ 10 ANOS DE PRISÃO PARA PIRÂMIDES COM CRIPTOMOEDAS E MULTA PARA CORRETORAS QUE ATRASAREM BLOQUEIOS",
    "fonte": "Livecoins",
    "quando": "2026-12-27 18:48"
+  },
+  {
+   "titulo": "Acidente no Rio Cubatão deixa 4 cidades sem água por 48h; saiba quais",
+   "nicho": "SÃO PAULO",
+   "manchete": "ACIDENTE NO RIO CUBATÃO DEIXA 4 CIDADES SEM ÁGUA POR 48 HORAS",
+   "fonte": "Band",
+   "quando": "2026-12-27 19:18"
   }
  ]
 }
