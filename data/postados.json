@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Resposta da PGR para relatórios da PF sobre ministros do STF deve ficar para fevereiro, após o recesso",
-   "nicho": "POLÍTICA",
-   "manchete": "PGR SÓ VAI ANALISAR RELATÓRIOS DA PF QUE CITAM 4 MINISTROS DO STF NO CASO MASTER EM FEVEREIRO, DEPOIS DO RECESSO",
-   "fonte": "g1",
-   "quando": "2026-12-14 15:17"
-  },
-  {
    "titulo": "Economistas melhoram previsões para déficit fiscal, mas esperam dívida pública maior, mostra Prisma",
    "nicho": "POLÍTICA",
    "manchete": "ECONOMISTAS MELHORAM PREVISÕES PARA O DÉFICIT FISCAL, MAS PASSAM A ESPERAR UMA DÍVIDA PÚBLICA MAIOR",
@@ -3499,6 +3492,13 @@
    "manchete": "MUSK DIZ QUE MODEL Y É 'O CARRO MAIS VENDIDO DO MUNDO' E EUROPA JÁ CONCORDA; ENTREGAS DO 4º TRIMESTRE DEVEM MOSTRAR ISSO",
    "fonte": "Yahoo Finance",
    "quando": "2026-12-27 22:18"
+  },
+  {
+   "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+   "nicho": "ECONOMIA",
+   "manchete": "TRUMP RECUA E DIZ QUE NÃO ASSINARÁ LEI QUE RESTRINGE VENDA DE CHIPS À CHINA",
+   "fonte": "g1",
+   "quando": "2026-12-27 22:48"
   }
  ]
 }
