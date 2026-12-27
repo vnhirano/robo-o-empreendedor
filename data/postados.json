@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Receita Federal publica regras para tributação de serviços de criptomoedas; veja o que muda",
-   "nicho": "CRIPTO",
-   "manchete": "RECEITA FEDERAL PUBLICA REGRAS PARA TRIBUTAR CRIPTOMOEDAS E CORRETORAS PASSAM A TER NOVAS OBRIGAÇÕES FISCAIS",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-14 16:17"
-  },
-  {
    "titulo": "Tether diz ter congelado mais de US$ 3,7 bilhões em USDT em 2026",
    "nicho": "CRIPTO",
    "manchete": "TETHER DIZ TER CONGELADO MAIS DE US$ 3,7 BILHÕES EM USDT SÓ EM 2026, COM TRAVAS EM CONTRATO INTELIGENTE PARA IMPEDIR MOVIMENTAÇÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "ADIAMENTO DA REFORMA PRORROGA CNPJ TÉCNICO PARA MARÇO, BENEFICIANDO AUTÔNOMOS DE ALTA RENDA; NANOEMPREENDEDORES, PRODUTORES RURAIS E CAMINHONEIROS FICAM PARA 2029",
    "fonte": "Poder360",
    "quando": "2026-12-27 23:17"
+  },
+  {
+   "titulo": "Espião russo devolvido pelo Brasil escondeu equipamentos em mata de SP",
+   "nicho": "EM ALTA",
+   "manchete": "ESPIÃO RUSSO DEVOLVIDO PELO BRASIL ESCONDEU EQUIPAMENTOS EM MATA DE SÃO PAULO",
+   "fonte": "Metrópoles",
+   "quando": "2026-12-27 23:47"
   }
  ]
 }
