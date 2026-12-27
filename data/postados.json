@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Computação quântica pode acabar com o Bitcoin? Entenda o que realmente está em risco",
-   "nicho": "CRIPTO",
-   "manchete": "AVANÇOS EM COMPUTAÇÃO QUÂNTICA PODEM COMPROMETER OS MECANISMOS DE SEGURANÇA QUE PROTEGEM O BITCOIN",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-13 23:47"
-  },
-  {
    "titulo": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "nicho": "CRIPTO",
    "manchete": "BITCOIN ENCERRA SEQUÊNCIA DE 9 SEMANAS DE QUEDAS E SOBE QUASE 3%",
@@ -3499,6 +3492,13 @@
    "manchete": "PROTESTOS EM BEIRUTE PARALISAM VOOS E VIAJANTES ARRASTAM MALAS A PÉ EM MEIO AO PIOR CONFRONTO ENTRE HEZBOLLAH E GOVERNO EM ANOS",
    "fonte": "BBC",
    "quando": "2026-12-27 13:48"
+  },
+  {
+   "titulo": "Satisfação em viver no Brasil é a pior desde 2018, diz Datafolha",
+   "nicho": "POLÍTICA",
+   "manchete": "SATISFAÇÃO EM VIVER NO BRASIL CAI PARA O NÍVEL MAIS BAIXO DESDE 2018, SEGUNDO DATAFOLHA",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 14:18"
   }
  ]
 }
