@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Cuba prioriza preparo militar contra eventual ataque dos EUA",
-   "nicho": "POLÍTICA",
-   "manchete": "CUBA PRIORIZA PREPARO MILITAR CONTRA EVENTUAL ATAQUE DOS EUA, DEPOIS QUE MÍDIA AMERICANA NOTICIOU PLANO DE INVASÃO DE TRUMP À ILHA",
-   "fonte": "Poder360",
-   "quando": "2026-12-14 02:17"
-  },
-  {
    "titulo": "Primeiro-ministro britânico promete confrontar Putin sobre guerra na Ucrânia caso ele participe do G20",
    "nicho": "GEOPOLÍTICA",
    "manchete": "PREMIÊ BRITÂNICO PROMETE CONFRONTAR PUTIN SOBRE A GUERRA NA UCRÂNIA CASO ELE PARTICIPE DO G20",
@@ -3499,6 +3492,13 @@
    "manchete": "INCÊNDIO EM CASA DE REPOUSO NO BRASIL MATA PELO MENOS 14 PESSOAS NO DIA DE NATAL",
    "fonte": "Reuters",
    "quando": "2026-12-27 16:17"
+  },
+  {
+   "titulo": "Hezbollah confirma morte de comandante em ataque de Israel",
+   "nicho": "POLÍTICA",
+   "manchete": "HEZBOLLAH CONFIRMA MORTE DE COMANDANTE ABU ISSA EM ATAQUE AÉREO DE ISRAEL",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 16:32"
   }
  ]
 }
