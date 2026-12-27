@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fachin vota para proibir delegados em gabinetes do STF; Mendonça vê direcionamento e suspende julgamento",
-   "nicho": "POLÍTICA",
-   "manchete": "FACHIN VOTA PARA PROIBIR DELEGADOS, POLICIAIS E MILITARES NOS GABINETES DO STF; MENDONÇA VÊ 'DIRECIONAMENTO' E SUSPENDE JULGAMENTO",
-   "fonte": "g1",
-   "quando": "2026-12-14 10:47"
-  },
-  {
    "titulo": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
    "nicho": "PLANTÃO",
    "manchete": "FED DOS EUA SOBE JUROS E WARSH DIZ QUE MERCADO PODE SE ASSUSTAR, MAS O BANCO CENTRAL NÃO VAI CORRER PARA SALVAR A BOLSA",
@@ -3499,6 +3492,13 @@
    "manchete": "RÚSSIA MATA PELO MENOS 12 PESSOAS NA UCRÂNIA EM NOVOS ATAQUES COM DRONES E BOMBAS AÉREAS",
    "fonte": "Al Jazeera",
    "quando": "2026-12-27 17:17"
+  },
+  {
+   "titulo": "Governo deve arrecadar R$ 429 mi com apostas da Mega da Virada",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO DEVE ARRECADAR R$ 429 MI COM APOSTAS DA MEGA DA VIRADA, COM 30% DE IMPOSTO DE RENDA SOBRE O PRÊMIO BRUTO",
+   "fonte": "Poder360",
+   "quando": "2026-12-27 17:47"
   }
  ]
 }
