@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
-   "nicho": "ECONOMIA",
-   "manchete": "GOVERNO VAI ENVIAR AO CONGRESSO NESTA SEGUNDA PROJETO PARA COMBATER SUPERSALÁRIOS, DIZ MINISTRO DA FAZENDA, DARIO DURIGAN",
-   "fonte": "g1",
-   "quando": "2026-12-14 13:17"
-  },
-  {
    "titulo": "Faturamento real de PMEs no último trimestre de 2026 caminha para retração, aponta índice Omie",
    "nicho": "NEGÓCIOS",
    "manchete": "FATURAMENTO REAL DAS PMES CAMINHA PARA RETRAÇÃO NO ÚLTIMO TRIMESTRE DE 2026, APONTA ÍNDICE OMIE",
@@ -3499,6 +3492,13 @@
    "manchete": "ATLETA BRASILEIRA PRESA NA RÚSSIA DESDE JULHO DE 2025 VOLTA AO BRASIL APÓS ACORDO QUE EXTRADITOU CIDADÃO RUSSO",
    "fonte": "g1",
    "quando": "2026-12-27 20:17"
+  },
+  {
+   "titulo": "Carro pelo preço de um tênis? Leilão de bens do tráfico tem lances a partir de R$ 500",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "LEILÃO DE BENS DO TRÁFICO TEM 26 LOTES COM CARROS, MOTOS, LANCHA E AVIÃO, E LANCES A PARTIR DE R$ 500 NO TOCANTINS",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-27 20:48"
   }
  ]
 }
