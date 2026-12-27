@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Faturamento real de PMEs no último trimestre de 2026 caminha para retração, aponta índice Omie",
-   "nicho": "NEGÓCIOS",
-   "manchete": "FATURAMENTO REAL DAS PMES CAMINHA PARA RETRAÇÃO NO ÚLTIMO TRIMESTRE DE 2026, APONTA ÍNDICE OMIE",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-14 13:47"
-  },
-  {
    "titulo": "Gabinete de Moraes se converteu em cartório e delegacia, diz Fux",
    "nicho": "POLÍTICA",
    "manchete": "FUX DIZ QUE GABINETE DE MORAES 'SE CONVERTEU EM CARTÓRIO E DELEGACIA' AO REJEITAR PROIBIÇÃO DE POLICIAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "LEILÃO DE BENS DO TRÁFICO TEM 26 LOTES COM CARROS, MOTOS, LANCHA E AVIÃO, E LANCES A PARTIR DE R$ 500 NO TOCANTINS",
    "fonte": "AutoPapo",
    "quando": "2026-12-27 20:48"
+  },
+  {
+   "titulo": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "nicho": "IA",
+   "manchete": "GOOGLE VAI ADICIONAR TRAVAS AO GEMINI PARA IMPEDIR QUE A IA ENFRAQUEÇA A CRIPTOGRAFIA",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-27 21:18"
   }
  ]
 }
