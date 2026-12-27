@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
-   "nicho": "PLANTÃO",
-   "manchete": "FED DOS EUA SOBE JUROS E WARSH DIZ QUE MERCADO PODE SE ASSUSTAR, MAS O BANCO CENTRAL NÃO VAI CORRER PARA SALVAR A BOLSA",
-   "fonte": "WSJ",
-   "quando": "2026-12-14 11:17"
-  },
-  {
    "titulo": "Cade abre processo contra Meta por restrições a concorrentes de IA",
    "nicho": "POLÍTICA",
    "manchete": "CADE ABRE PROCESSO CONTRA META E INVESTIGA RESTRIÇÕES A CONCORRENTES DE IA NO WHATSAPP",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO DEVE ARRECADAR R$ 429 MI COM APOSTAS DA MEGA DA VIRADA, COM 30% DE IMPOSTO DE RENDA SOBRE O PRÊMIO BRUTO",
    "fonte": "Poder360",
    "quando": "2026-12-27 17:47"
+  },
+  {
+   "titulo": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN PERDE QUASE METADE DO VALOR EM 2026, ENQUANTO CRIPTOS DE IA, PRIVACIDADE E DEFI DISPARAM, COM UMA CHEGANDO A 1.706% DE ALTA",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2026-12-27 18:18"
   }
  ]
 }
