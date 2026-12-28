@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
-   "nicho": "MERCADO",
-   "manchete": "NVIDIA DÁ À AMAZON 364 DIAS PARA PAGAR BILHÕES EM CHIPS DE IA, SEGUNDO RELATO, EM TESTE AO BOOM DA INTELIGÊNCIA ARTIFICIAL",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-15 12:47"
-  },
-  {
    "titulo": "Bitcoin (BTC) luta para sustentar US$ 45 mil com ‘selloff’ global e temor sobre liquidez; veja preços das criptomoedas hoje",
    "nicho": "MERCADO",
    "manchete": "BITCOIN CAI 3,93% E LUTA PARA SE SUSTENTAR EM US$ 45 MIL COM 'SELLOFF' GLOBAL; ETHEREUM RECUA 5,56%, PARA US$ 1.378,53",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO ADIA DECISÃO SOBRE IMPOSTO QUE PODE ENCARECER CARROS IMPORTADOS EM ATÉ 45%",
    "fonte": "Motor1.com Brasil",
    "quando": "2026-12-28 20:48"
+  },
+  {
+   "titulo": "BYD supera Hyundai e Kia e alcança marco inédito em vendas na Europa",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "BYD SUPERA HYUNDAI E KIA E ALCANÇA MARCO INÉDITO NAS VENDAS NA EUROPA, COM 34,3 MIL CARROS ELETRIFICADOS EM NOVEMBRO",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-28 21:18"
   }
  ]
 }
