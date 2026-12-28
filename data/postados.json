@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Entenda em dez pontos como a nova regra para uso de créditos tributários dividiu os bancos",
-   "nicho": "POLÍTICA",
-   "manchete": "NOVA REGRA PARA USO DE CRÉDITOS TRIBUTÁRIOS DIVIDE OS BANCOS; O GLOBO EXPLICA EM DEZ PONTOS",
-   "fonte": "O GLOBO",
-   "quando": "2026-12-14 18:17"
-  },
-  {
    "titulo": "Cacique Raoni, uma das maiores lideranças indígenas do país, morre em Mato Grosso",
    "nicho": "PLANTÃO",
    "manchete": "MORRE CACIQUE RAONI, AOS 94 ANOS, UMA DAS MAIORES LIDERANÇAS INDÍGENAS DO BRASIL, EM MATO GROSSO",
@@ -3499,6 +3492,13 @@
    "manchete": "ONU ALERTA QUE CUBA VIVE O ANO MAIS DIFÍCIL DA HISTÓRIA RECENTE, COM CRISE NA SAÚDE QUE SE AGRAVA SOB O EMBARGO DE COMBUSTÍVEL DE TRUMP",
    "fonte": "Al Jazeera",
    "quando": "2026-12-28 01:48"
+  },
+  {
+   "titulo": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "nicho": "IA",
+   "manchete": "MENSAGEM EM NOME DE TRUMP ALERTA REPUBLICANOS QUE PROJETO SOBRE EXPORTAÇÃO DE CHIPS PODE LEVAR A ATAQUE A TAIWAN 'INEVITÁVEL'",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-28 02:18"
   }
  ]
 }
