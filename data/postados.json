@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
-   "nicho": "ECONOMIA",
-   "manchete": "MERCADO LIVRE AUMENTA EM ATÉ 40% O PREÇO DAS ASSINATURAS DO MELI+; VEJA QUANTO VAI CUSTAR CADA PLANO",
-   "fonte": "g1",
-   "quando": "2026-12-14 23:17"
-  },
-  {
    "titulo": "Trabuco participou por videoconferência de reunião da Fazenda com governadora do DF sobre o BRB",
    "nicho": "MERCADO",
    "manchete": "TRABUCO, FUTURO MINISTRO DA FAZENDA, PARTICIPA DE REUNIÃO SOBRE SOCORRO AO BRB COM A GOVERNADORA DO DF",
@@ -3499,6 +3492,13 @@
    "manchete": "PIB DE CUBA DEVE DESPENCAR MAIS DE 10% EM 2026, EM MEIO A UMA ECONOMIA QUE JÁ VIVE SUA PIOR FASE",
    "fonte": "CNN Brasil",
    "quando": "2026-12-28 13:48"
+  },
+  {
+   "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
+   "nicho": "POLÍTICA",
+   "manchete": "FACHIN PROPÕE NOVA REGRA PARA ACABAR COM A GUERRA DE LIMINARES NO STF, IMPEDINDO MINISTROS DE DERRUBAR DECISÕES DE COLEGAS",
+   "fonte": "g1",
+   "quando": "2026-12-28 14:18"
   }
  ]
 }
