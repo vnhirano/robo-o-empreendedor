@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Gigante dos supermercados com 5 mil funcionários vai fechar mais cedo e aos domingos com fim da 6x1",
-   "nicho": "EM ALTA",
-   "manchete": "GIGANTE DOS SUPERMERCADOS COM 5 MIL FUNCIONÁRIOS VAI FECHAR MAIS CEDO E AOS DOMINGOS COM O FIM DA 6X1",
-   "fonte": "Exame",
-   "quando": "2026-12-15 10:47"
-  },
-  {
    "titulo": "Colômbia corta relações diplomáticas com Cuba e Nicarágua, anuncia de la Espriella",
    "nicho": "EM ALTA",
    "manchete": "COLÔMBIA CORTA RELAÇÕES DIPLOMÁTICAS COM CUBA E NICARÁGUA, ANUNCIA DE LA ESPRIELLA",
@@ -3499,6 +3492,13 @@
    "manchete": "PREÇO DOS IMÓVEIS SOBE MAIS QUE O DOBRO DO ALUGUEL; VEJA AS ALTAS",
    "fonte": "Money Times",
    "quando": "2026-12-28 18:17"
+  },
+  {
+   "titulo": "Moraes nega visita de Malafaia a Bolsonaro, mas libera a de padre",
+   "nicho": "POLÍTICA",
+   "manchete": "MORAES NEGA VISITA DE MALAFAIA A BOLSONARO, MAS LIBERA A DE PADRE; MINISTRO DIZ QUE ENCONTRO TERIA FINALIDADE POLÍTICA",
+   "fonte": "Poder360",
+   "quando": "2026-12-28 18:47"
   }
  ]
 }
