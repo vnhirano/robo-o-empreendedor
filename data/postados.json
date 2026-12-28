@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
-   "nicho": "POLÍTICA",
-   "manchete": "PGR PEDE BLOQUEIO DE MAIS DE R$ 15 BILHÕES EM FUNDOS LIGADOS AO BANCO MASTER, COM DINHEIRO RASTREADO A PARTIR DE COLABORAÇÃO PREMIADA",
-   "fonte": "g1",
-   "quando": "2026-12-15 11:17"
-  },
-  {
    "titulo": "Ata do Copom, inflação nos EUA e outros destaques desta terça-feira",
    "nicho": "PLANTÃO",
    "manchete": "ATA DO COPOM VÊ INFLAÇÃO ACELERANDO E MERCADO MAIS NEGATIVO SOBRE A ATIVIDADE ECONÔMICA DO PAÍS",
@@ -3499,6 +3492,13 @@
    "manchete": "FIM DO IPI ZERO PARA COMPACTOS: DECRETO QUE ZERA O IMPOSTO VENCE EM 31 DE DEZEMBRO E CARRO NOVO PODE FICAR MAIS CARO EM JANEIRO",
    "fonte": "Motor1",
    "quando": "2026-12-28 19:18"
+  },
+  {
+   "titulo": "Economia de Cuba vai ter o pior desempenho desde 1993: PIB cubano vai cair 11,5%",
+   "nicho": "ECONOMIA",
+   "manchete": "PIB DE CUBA DEVE CAIR 11,5%, O PIOR DESEMPENHO DESDE 1993, EM MEIO AO EMBARGO DE COMBUSTÍVEL DOS EUA E AOS ATAQUES A HAVANA",
+   "fonte": "CNN Portugal",
+   "quando": "2026-12-28 19:48"
   }
  ]
 }
