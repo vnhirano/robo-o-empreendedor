@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-   "nicho": "IA",
-   "manchete": "PERPLEXITY CAPTA NOVOS RECURSOS COM AVALIAÇÃO DE US$ 35 BI E PARTICIPAÇÃO DA NVIDIA, EM MEIO À VIRADA PARA IA CORPORATIVA",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-14 21:17"
-  },
-  {
    "titulo": "Lula lamenta morte do cacique Raoni e decreta luto oficial de três dias; ministério destaca atuação na defesa da Amazônia",
    "nicho": "POLÍTICA",
    "manchete": "MORRE CACIQUE RAONI, AOS 94 ANOS, UMA DAS MAIORES LIDERANÇAS INDÍGENAS DO BRASIL, E LULA DECRETA LUTO OFICIAL DE TRÊS DIAS",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA ATACAM CUBA: TRUMP DIZ QUE FEZ 'ATAQUE DE PRECISÃO' EM HAVANA E TESTEMUNHAS RELATAM DRONES E EXPLOSÕES",
    "fonte": "BBC",
    "quando": "2026-12-28 12:17"
+  },
+  {
+   "titulo": "Estados Unidos bombardeiam principal porto de Cuba",
+   "nicho": "EM ALTA",
+   "manchete": "ESTADOS UNIDOS BOMBARDEIAM PRINCIPAL PORTO DE CUBA, DEPOIS DO ATAQUE A HAVANA",
+   "fonte": "Agência Brasil",
+   "quando": "2026-12-28 12:47"
   }
  ]
 }
