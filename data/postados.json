@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
-   "nicho": "POLÍTICA",
-   "manchete": "NO G20, LULA CHAMA TARIFAÇO DE TRUMP DE ARMA COMERCIAL EM FALA DE 6 MINUTOS E CONTRAPÕE O PRESIDENTE AMERICANO",
-   "fonte": "Poder360",
-   "quando": "2026-12-14 18:02"
-  },
-  {
    "titulo": "Entenda em dez pontos como a nova regra para uso de créditos tributários dividiu os bancos",
    "nicho": "POLÍTICA",
    "manchete": "NOVA REGRA PARA USO DE CRÉDITOS TRIBUTÁRIOS DIVIDE OS BANCOS; O GLOBO EXPLICA EM DEZ PONTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "FLÁVIO CRITICA PROJETO DO PETISTA PAULO TEIXEIRA PARA TIRAR DE CIRCULAÇÃO NOTAS DE R$ 50 A R$ 200",
    "fonte": "Poder360",
    "quando": "2026-12-28 01:17"
+  },
+  {
+   "titulo": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "ONU ALERTA QUE CUBA VIVE O ANO MAIS DIFÍCIL DA HISTÓRIA RECENTE, COM CRISE NA SAÚDE QUE SE AGRAVA SOB O EMBARGO DE COMBUSTÍVEL DE TRUMP",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-28 01:48"
   }
  ]
 }
