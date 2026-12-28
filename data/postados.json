@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Moraes nega suspender denúncia contra Flávio por calúnia a Lula; senador negocia acordo com PGR",
-   "nicho": "POLÍTICA",
-   "manchete": "MORAES NEGA SUSPENDER DENÚNCIA CONTRA FLÁVIO BOLSONARO POR CALÚNIA A LULA, E SENADOR NEGOCIA ACORDO COM A PGR",
-   "fonte": "g1",
-   "quando": "2026-12-15 00:47"
-  },
-  {
    "titulo": "Ibovespa (IBOV): Santander corta projeção para 2027; veja o que esperar",
    "nicho": "MERCADO",
    "manchete": "SANTANDER CORTA DE 206 MIL PARA 195 MIL PONTOS A PROJEÇÃO DO IBOVESPA PARA O FIM DE 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "COINBASE PERDE US$ 86 MILHÕES EM HACK NO NATAL, APÓS INVASORES EXPLORAREM FALHA NO PROCESSAMENTO DE DEPÓSITOS",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-28 15:18"
+  },
+  {
+   "titulo": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
+   "nicho": "PLANTÃO",
+   "manchete": "ONDA DE CALOR: INMET EMITE NOVO AVISO VERMELHO DE GRANDE PERIGO PARA 15 ESTADOS E O DF",
+   "fonte": "G1",
+   "quando": "2026-12-28 15:48"
   }
  ]
 }
