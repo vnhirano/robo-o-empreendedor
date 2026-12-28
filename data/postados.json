@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Colômbia corta relações diplomáticas com Cuba e Nicarágua, anuncia de la Espriella",
-   "nicho": "EM ALTA",
-   "manchete": "COLÔMBIA CORTA RELAÇÕES DIPLOMÁTICAS COM CUBA E NICARÁGUA, ANUNCIA DE LA ESPRIELLA",
-   "fonte": "Euronews.com",
-   "quando": "2026-12-15 11:02"
-  },
-  {
    "titulo": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
    "nicho": "POLÍTICA",
    "manchete": "PGR PEDE BLOQUEIO DE MAIS DE R$ 15 BILHÕES EM FUNDOS LIGADOS AO BANCO MASTER, COM DINHEIRO RASTREADO A PARTIR DE COLABORAÇÃO PREMIADA",
@@ -3499,6 +3492,13 @@
    "manchete": "MORAES NEGA VISITA DE MALAFAIA A BOLSONARO, MAS LIBERA A DE PADRE; MINISTRO DIZ QUE ENCONTRO TERIA FINALIDADE POLÍTICA",
    "fonte": "Poder360",
    "quando": "2026-12-28 18:47"
+  },
+  {
+   "titulo": "Carro novo pode ficar mais caro em janeiro com fim do IPI zero",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "FIM DO IPI ZERO PARA COMPACTOS: DECRETO QUE ZERA O IMPOSTO VENCE EM 31 DE DEZEMBRO E CARRO NOVO PODE FICAR MAIS CARO EM JANEIRO",
+   "fonte": "Motor1",
+   "quando": "2026-12-28 19:18"
   }
  ]
 }
