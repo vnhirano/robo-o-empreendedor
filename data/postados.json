@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Jéssica Sant'Ana: Orçamento de 2027 ganha R$ 15,1 bilhões em receita após pacote fiscal",
-   "nicho": "POLÍTICA",
-   "manchete": "ORÇAMENTO DE 2027 GANHA R$ 15,1 BILHÕES EM RECEITA APÓS PACOTE FISCAL DO GOVERNO",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-14 19:17"
-  },
-  {
    "titulo": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
    "nicho": "POLÍTICA",
    "manchete": "APÓS DECISÃO DO STF SOBRE PENDURICALHOS, SALÁRIOS DE JUÍZES SOBEM EM 23 DOS 40 TRIBUNAIS ANALISADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "IMPOSTO DO PECADO PODE ENCARECER CARROS EM 2027, INCLUSIVE ELÉTRICOS, E ATINGE PRODUTOS ESCOLHIDOS PELO GOVERNO LULA",
    "fonte": "G1",
    "quando": "2026-12-28 10:17"
+  },
+  {
+   "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
+   "nicho": "MERCADO",
+   "manchete": "DÓLAR COMEÇA 2026 NA CASA DE R$ 5,50, MAS ULTRAPASSA R$ 6 NO SEGUNDO SEMESTRE COM PRESSÃO DOMÉSTICA",
+   "fonte": "Money Times",
+   "quando": "2026-12-28 10:32"
   }
  ]
 }
