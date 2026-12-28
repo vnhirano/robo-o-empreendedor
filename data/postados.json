@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tether diz ter congelado mais de US$ 3,7 bilhões em USDT em 2026",
-   "nicho": "CRIPTO",
-   "manchete": "TETHER DIZ TER CONGELADO MAIS DE US$ 3,7 BILHÕES EM USDT SÓ EM 2026, COM TRAVAS EM CONTRATO INTELIGENTE PARA IMPEDIR MOVIMENTAÇÕES",
-   "fonte": "Livecoins",
-   "quando": "2026-12-14 16:47"
-  },
-  {
    "titulo": "Ações da Raízen sobem mais de 20% após empresa detalhar plano para renegociar dívida de R$ 61,4 bilhões",
    "nicho": "ECONOMIA",
    "manchete": "RAÍZEN E PÃO DE AÇÚCAR ENTRAM EM RECUPERAÇÃO EXTRAJUDICIAL COM DÍVIDA DE R$ 61,4 BI; AÇÕES DA RAÍZEN SOBEM MAIS DE 20%",
@@ -3499,6 +3492,13 @@
    "manchete": "ESPIÃO RUSSO DEVOLVIDO PELO BRASIL ESCONDEU EQUIPAMENTOS EM MATA DE SÃO PAULO",
    "fonte": "Metrópoles",
    "quando": "2026-12-27 23:47"
+  },
+  {
+   "titulo": "Airbag rasgado e nota zero: picape e SUV chineses à venda no Brasil são reprovados em teste de segurança",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "PICAPE E SUV CHINESES À VENDA NO BRASIL LEVAM NOTA ZERO EM TESTE DE SEGURANÇA NA AUSTRÁLIA, COM AIRBAG RASGADO; NOTA NÃO VALE PARA AS VERSÕES BRASILEIRAS",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-28 00:18"
   }
  ]
 }
