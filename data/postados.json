@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Mercado de eletrificados cresce em novembro, e BYD Atto 2 dispara no ranking",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "MERCADO DE ELETRIFICADOS CRESCE EM NOVEMBRO COM 64 MIL UNIDADES, E BYD ATTO 2 DISPARA NO RANKING",
-   "fonte": "Motor1",
-   "quando": "2026-12-14 20:17"
-  },
-  {
    "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
    "nicho": "PLANTÃO",
    "manchete": "FUNDADOR DA REAG DIZ EM DELAÇÃO QUE JAQUES WAGNER RECEBIA PROPINA MENSAL",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR SOBE E FUTUROS RECUAM APÓS ATAQUE DOS EUA A CUBA",
    "fonte": "ISTOÉ DINHEIRO",
    "quando": "2026-12-28 10:47"
+  },
+  {
+   "titulo": "STF deve decidir sobre Moraes, Master, Bolsonaro e bets em 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "STF DEVE DECIDIR EM 2027 SOBRE INVESTIGAÇÃO DE MORAES, CASO MASTER, PENA DE BOLSONARO E NORMAS DAS BETS",
+   "fonte": "Poder360",
+   "quando": "2026-12-28 11:18"
   }
  ]
 }
