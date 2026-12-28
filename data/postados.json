@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
-   "nicho": "PLANTÃO",
-   "manchete": "FUNDADOR DA REAG DIZ EM DELAÇÃO QUE JAQUES WAGNER RECEBIA PROPINA MENSAL",
-   "fonte": "Estadão",
-   "quando": "2026-12-14 20:47"
-  },
-  {
    "titulo": "Dólar fecha em alta de 0,41% com pressão fiscal no Brasil e expectativa de aperto monetário nos EUA",
    "nicho": "MERCADO",
    "manchete": "DÓLAR FECHA EM ALTA DE 0,41%, COTADO A R$ 5,7739, COM DÚVIDAS SOBRE A DÍVIDA PÚBLICA BRASILEIRA E NOVOS JUROS NOS EUA NO RADAR",
@@ -3499,6 +3492,13 @@
    "manchete": "STF DEVE DECIDIR EM 2027 SOBRE INVESTIGAÇÃO DE MORAES, CASO MASTER, PENA DE BOLSONARO E NORMAS DAS BETS",
    "fonte": "Poder360",
    "quando": "2026-12-28 11:18"
+  },
+  {
+   "titulo": "Lula busca Centrão em Congresso hostil",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA BUSCA APOIO DO CENTRÃO EM UM CONGRESSO HOSTIL AO GOVERNO",
+   "fonte": "Valor Econômico",
+   "quando": "2026-12-28 11:47"
   }
  ]
 }
