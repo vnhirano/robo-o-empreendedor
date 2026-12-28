@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "'A gente está disposto a cooperar', diz Tarcísio ao elogiar novo Ministério da Segurança Pública de Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "TARCÍSIO ELOGIA NOVO MINISTÉRIO DA SEGURANÇA DE LULA E DIZ ESTAR 'DISPOSTO A COOPERAR' COM O GOVERNO FEDERAL",
-   "fonte": "g1",
-   "quando": "2026-12-15 02:47"
-  },
-  {
    "titulo": "Aluguel sobe menos em novembro, mas capitais nordestinas lideram altas; veja ranking",
    "nicho": "MERCADO",
    "manchete": "ALUGUEL SOBE 0,25% EM NOVEMBRO, MENOS QUE OS 0,49% DE OUTUBRO, E FICA ABAIXO DO IPCA DE 0,36%",
@@ -3499,6 +3492,13 @@
    "manchete": "BITCOIN CAI PARA US$ 48 MIL APÓS ATAQUE DOS EUA A CUBA, E OURO E BOLSAS TAMBÉM RECUAM NESTA SEGUNDA",
    "fonte": "Portal do Bitcoin",
    "quando": "2026-12-28 17:18"
+  },
+  {
+   "titulo": "World encerra escaneamento de íris na Argentina e retira Orbs das ruas após quase 3 milhões de cadastros",
+   "nicho": "CRIPTO",
+   "manchete": "WORLD, DO SAM ALTMAN, ENCERRA ESCANEAMENTO DE ÍRIS NA ARGENTINA E RETIRA ORBS DAS RUAS APÓS QUASE 3 MILHÕES DE CADASTROS",
+   "fonte": "Livecoins",
+   "quando": "2026-12-28 17:48"
   }
  ]
 }
