@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout",
-   "nicho": "MERCADO",
-   "manchete": "JPMORGAN DIZ QUE O FED É O MAIOR RISCO PARA AS BOLSAS, QUE PODEM TER QUEDA POTENCIAL DE 20%",
-   "fonte": "Yahoo Finance",
-   "quando": "2026-12-15 12:17"
-  },
-  {
    "titulo": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
    "nicho": "MERCADO",
    "manchete": "NVIDIA DÁ À AMAZON 364 DIAS PARA PAGAR BILHÕES EM CHIPS DE IA, SEGUNDO RELATO, EM TESTE AO BOOM DA INTELIGÊNCIA ARTIFICIAL",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA VIA ATAQUE DOS EUA A CUBA COMO PROVÁVEL E NÃO TEM MEIOS DE REAGIR",
    "fonte": "Poder360",
    "quando": "2026-12-28 20:33"
+  },
+  {
+   "titulo": "Governo adia decisão sobre imposto que pode encarecer carros importados em até 45%",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "GOVERNO ADIA DECISÃO SOBRE IMPOSTO QUE PODE ENCARECER CARROS IMPORTADOS EM ATÉ 45%",
+   "fonte": "Motor1.com Brasil",
+   "quando": "2026-12-28 20:48"
   }
  ]
 }
