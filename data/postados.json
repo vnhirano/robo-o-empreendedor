@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ibovespa (IBOV): Santander corta projeção para 2027; veja o que esperar",
-   "nicho": "MERCADO",
-   "manchete": "SANTANDER CORTA DE 206 MIL PARA 195 MIL PONTOS A PROJEÇÃO DO IBOVESPA PARA O FIM DE 2027",
-   "fonte": "Money Times",
-   "quando": "2026-12-15 01:17"
-  },
-  {
    "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
    "nicho": "POLÍTICA",
    "manchete": "SKAF RESPONDE LULA E DIZ: 'PODE ME LIGAR ÀS 4H DA MANHÃ TODOS OS DIAS'",
@@ -3499,6 +3492,13 @@
    "manchete": "ONDA DE CALOR: INMET EMITE NOVO AVISO VERMELHO DE GRANDE PERIGO PARA 15 ESTADOS E O DF",
    "fonte": "G1",
    "quando": "2026-12-28 15:48"
+  },
+  {
+   "titulo": "Cuba rompe relações com os EUA após ataques",
+   "nicho": "POLÍTICA",
+   "manchete": "CUBA ROMPE RELAÇÕES COM OS EUA APÓS ATAQUES E MANDA DIPLOMATAS AMERICANOS DEIXAREM A ILHA",
+   "fonte": "Poder360",
+   "quando": "2026-12-28 16:04"
   }
  ]
 }
