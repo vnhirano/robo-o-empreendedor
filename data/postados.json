@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dólar fecha em alta de 0,41% com pressão fiscal no Brasil e expectativa de aperto monetário nos EUA",
-   "nicho": "MERCADO",
-   "manchete": "DÓLAR FECHA EM ALTA DE 0,41%, COTADO A R$ 5,7739, COM DÚVIDAS SOBRE A DÍVIDA PÚBLICA BRASILEIRA E NOVOS JUROS NOS EUA NO RADAR",
-   "fonte": "Money Times",
-   "quando": "2026-12-14 21:02"
-  },
-  {
    "titulo": "Perplexity raises at $35 billion valuation with participation from Nvidia",
    "nicho": "IA",
    "manchete": "PERPLEXITY CAPTA NOVOS RECURSOS COM AVALIAÇÃO DE US$ 35 BI E PARTICIPAÇÃO DA NVIDIA, EM MEIO À VIRADA PARA IA CORPORATIVA",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA BUSCA APOIO DO CENTRÃO EM UM CONGRESSO HOSTIL AO GOVERNO",
    "fonte": "Valor Econômico",
    "quando": "2026-12-28 11:47"
+  },
+  {
+   "titulo": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA ATACAM CUBA: TRUMP DIZ QUE FEZ 'ATAQUE DE PRECISÃO' EM HAVANA E TESTEMUNHAS RELATAM DRONES E EXPLOSÕES",
+   "fonte": "BBC",
+   "quando": "2026-12-28 12:17"
   }
  ]
 }
