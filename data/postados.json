@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Salário mínimo: como ficam BPC, seguro-desemprego e pensão do INSS",
-   "nicho": "PLANTÃO",
-   "manchete": "SALÁRIO MÍNIMO DE 2027 SERÁ DE R$ 1.743 E DEVE RENDER R$ 1.586 A MAIS POR ANO A APOSENTADOS",
-   "fonte": "SBT News",
-   "quando": "2026-12-14 17:47"
-  },
-  {
    "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
    "nicho": "POLÍTICA",
    "manchete": "NO G20, LULA CHAMA TARIFAÇO DE TRUMP DE ARMA COMERCIAL EM FALA DE 6 MINUTOS E CONTRAPÕE O PRESIDENTE AMERICANO",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE O FED É O 'INIMIGO MAIS PERIGOSO' DOS EUA, À FRENTE DE CHINA E RÚSSIA, E COBRA JUROS MENORES",
    "fonte": "g1",
    "quando": "2026-12-28 00:47"
+  },
+  {
+   "titulo": "Flávio critica projeto de petista para tirar notas de R$ 50 a R$ 200",
+   "nicho": "POLÍTICA",
+   "manchete": "FLÁVIO CRITICA PROJETO DO PETISTA PAULO TEIXEIRA PARA TIRAR DE CIRCULAÇÃO NOTAS DE R$ 50 A R$ 200",
+   "fonte": "Poder360",
+   "quando": "2026-12-28 01:17"
   }
  ]
 }
