@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ibaneis Rocha, ex-governador do DF, é alvo da Polícia Federal em nova fase da operação Compliance Zero",
-   "nicho": "MERCADO",
-   "manchete": "PF MIRA IBANEIS ROCHA, EX-GOVERNADOR DO DF, NA 12ª FASE DA OPERAÇÃO COMPLIANCE ZERO, COM 11 MANDADOS DE BUSCA E APREENSÃO",
-   "fonte": "Money Times",
-   "quando": "2026-12-15 12:02"
-  },
-  {
    "titulo": "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout",
    "nicho": "MERCADO",
    "manchete": "JPMORGAN DIZ QUE O FED É O MAIOR RISCO PARA AS BOLSAS, QUE PODEM TER QUEDA POTENCIAL DE 20%",
@@ -3499,6 +3492,13 @@
    "manchete": "NOVAS REGRAS DO PIX: BC EXIGE CONSENTIMENTO E IMPÕE ESPERA DE 24 HORAS PARA CRÉDITO, COM MUDANÇAS PREVISTAS PARA 2027",
    "fonte": "InfoMoney",
    "quando": "2026-12-28 20:17"
+  },
+  {
+   "titulo": "Governo Lula via ataque a Cuba como provável e sem meios de reagir",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO LULA VIA ATAQUE DOS EUA A CUBA COMO PROVÁVEL E NÃO TEM MEIOS DE REAGIR",
+   "fonte": "Poder360",
+   "quando": "2026-12-28 20:33"
   }
  ]
 }
