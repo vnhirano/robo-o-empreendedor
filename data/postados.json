@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
-   "nicho": "POLÍTICA",
-   "manchete": "APÓS DECISÃO DO STF SOBRE PENDURICALHOS, SALÁRIOS DE JUÍZES SOBEM EM 23 DOS 40 TRIBUNAIS ANALISADOS",
-   "fonte": "g1",
-   "quando": "2026-12-14 19:47"
-  },
-  {
    "titulo": "Mercado de eletrificados cresce em novembro, e BYD Atto 2 dispara no ranking",
    "nicho": "AUTOMOTIVO",
    "manchete": "MERCADO DE ELETRIFICADOS CRESCE EM NOVEMBRO COM 64 MIL UNIDADES, E BYD ATTO 2 DISPARA NO RANKING",
@@ -3499,6 +3492,13 @@
    "manchete": "DÓLAR COMEÇA 2026 NA CASA DE R$ 5,50, MAS ULTRAPASSA R$ 6 NO SEGUNDO SEMESTRE COM PRESSÃO DOMÉSTICA",
    "fonte": "Money Times",
    "quando": "2026-12-28 10:32"
+  },
+  {
+   "titulo": "Dólar sobe e futuros recuam após ataque dos EUA a Cuba",
+   "nicho": "MERCADO",
+   "manchete": "DÓLAR SOBE E FUTUROS RECUAM APÓS ATAQUE DOS EUA A CUBA",
+   "fonte": "ISTOÉ DINHEIRO",
+   "quando": "2026-12-28 10:47"
   }
  ]
 }
