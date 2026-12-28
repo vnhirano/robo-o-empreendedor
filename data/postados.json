@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Skydive: nova IA da OpenAI consegue controlar seu PC por texto ou áudio",
-   "nicho": "IA",
-   "manchete": "OPENAI LANÇA SKYDIVE, RECURSO QUE PERMITE AO CHATGPT CONTROLAR O COMPUTADOR POR COMANDO DE VOZ OU TEXTO",
-   "fonte": "Canaltech",
-   "quando": "2026-12-15 14:02"
-  },
-  {
    "titulo": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
    "nicho": "IA",
    "manchete": "REINO UNIDO OBRIGA WHATSAPP A PERMITIR AGENTES DE IA RIVAIS APÓS A META BLOQUEAR O INSTINCT",
@@ -3499,6 +3492,13 @@
    "manchete": "AÇÕES DA MAGAZINE LUIZA (MGLU3) DISPARAM 9,15% APÓS VAREJISTA ENTRAR NA MIRA DE GIGANTE CHINESA E REVERTEM QUEDA DE 7% NA ABERTURA",
    "fonte": "Money Times",
    "quando": "2026-12-28 22:19"
+  },
+  {
+   "titulo": "Vendido no Brasil, Blazer EV pode sair de linha após tombo nas vendas nos EUA",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "BLAZER EV, VENDIDO NO BRASIL, PODE SAIR DE LINHA APÓS TOMBO NAS VENDAS NOS EUA E DISPUTA INTERNA COM O EQUINOX EV",
+   "fonte": "AutoPapo",
+   "quando": "2026-12-28 22:48"
   }
  ]
 }
