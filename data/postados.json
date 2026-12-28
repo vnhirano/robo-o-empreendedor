@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin (BTC) luta para sustentar US$ 45 mil com ‘selloff’ global e temor sobre liquidez; veja preços das criptomoedas hoje",
-   "nicho": "MERCADO",
-   "manchete": "BITCOIN CAI 3,93% E LUTA PARA SE SUSTENTAR EM US$ 45 MIL COM 'SELLOFF' GLOBAL; ETHEREUM RECUA 5,56%, PARA US$ 1.378,53",
-   "fonte": "Money Times",
-   "quando": "2026-12-15 13:17"
-  },
-  {
    "titulo": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says - ABC News",
    "nicho": "PLANTÃO",
    "manchete": "IRÃ ATACA VÁRIOS PETROLEIROS NO ESTREITO DE ORMUZ, SEGUNDO O UKMTO, E MÍSSIL HOUTHI É DERRUBADO PERTO DE RIAD",
@@ -3499,6 +3492,13 @@
    "manchete": "BYD SUPERA HYUNDAI E KIA E ALCANÇA MARCO INÉDITO NAS VENDAS NA EUROPA, COM 34,3 MIL CARROS ELETRIFICADOS EM NOVEMBRO",
    "fonte": "AutoPapo",
    "quando": "2026-12-28 21:18"
+  },
+  {
+   "titulo": "Foro de São Paulo articula reunião extraordinária sobre Cuba e PT vai enviar comitiva a Havana",
+   "nicho": "EM ALTA",
+   "manchete": "FORO DE SÃO PAULO ARTICULA REUNIÃO EXTRAORDINÁRIA SOBRE CUBA E PT VAI ENVIAR COMITIVA A HAVANA",
+   "fonte": "Gazeta do Povo",
+   "quando": "2026-12-28 21:47"
   }
  ]
 }
