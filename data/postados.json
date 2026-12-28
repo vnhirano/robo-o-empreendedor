@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Diários Associados prepara 166 demissões no “Estado de Minas”",
-   "nicho": "POLÍTICA",
-   "manchete": "DIÁRIOS ASSOCIADOS PREPARA 166 DEMISSÕES NO “ESTADO DE MINAS”: 112 DA ÁREA ADMINISTRATIVA E 54 JORNALISTAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-14 22:47"
-  },
-  {
    "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
    "nicho": "ECONOMIA",
    "manchete": "MERCADO LIVRE AUMENTA EM ATÉ 40% O PREÇO DAS ASSINATURAS DO MELI+; VEJA QUANTO VAI CUSTAR CADA PLANO",
@@ -3499,6 +3492,13 @@
    "manchete": "ANALISTAS PREVEEM INFLAÇÃO MAIOR E PIB MENOR EM 2026, NA ÚLTIMA PESQUISA FOCUS DO ANO",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-28 13:18"
+  },
+  {
+   "titulo": "Como está a economia de Cuba atualmente? PIB do país deve despencar mais de 10% em 2026",
+   "nicho": "ECONOMIA",
+   "manchete": "PIB DE CUBA DEVE DESPENCAR MAIS DE 10% EM 2026, EM MEIO A UMA ECONOMIA QUE JÁ VIVE SUA PIOR FASE",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-28 13:48"
   }
  ]
 }
