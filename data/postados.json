@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says - ABC News",
-   "nicho": "PLANTÃO",
-   "manchete": "IRÃ ATACA VÁRIOS PETROLEIROS NO ESTREITO DE ORMUZ, SEGUNDO O UKMTO, E MÍSSIL HOUTHI É DERRUBADO PERTO DE RIAD",
-   "fonte": "ABC News - Breaking News, Latest News and Videos",
-   "quando": "2026-12-15 13:47"
-  },
-  {
    "titulo": "Skydive: nova IA da OpenAI consegue controlar seu PC por texto ou áudio",
    "nicho": "IA",
    "manchete": "OPENAI LANÇA SKYDIVE, RECURSO QUE PERMITE AO CHATGPT CONTROLAR O COMPUTADOR POR COMANDO DE VOZ OU TEXTO",
@@ -3499,6 +3492,13 @@
    "manchete": "FORO DE SÃO PAULO ARTICULA REUNIÃO EXTRAORDINÁRIA SOBRE CUBA E PT VAI ENVIAR COMITIVA A HAVANA",
    "fonte": "Gazeta do Povo",
    "quando": "2026-12-28 21:47"
+  },
+  {
+   "titulo": "Ações do Magazine Luiza (MGLU3) disparam mais de 9% após varejista entrar na mira de gigante chinesa; entenda",
+   "nicho": "MERCADO",
+   "manchete": "AÇÕES DA MAGAZINE LUIZA (MGLU3) DISPARAM 9,15% APÓS VAREJISTA ENTRAR NA MIRA DE GIGANTE CHINESA E REVERTEM QUEDA DE 7% NA ABERTURA",
+   "fonte": "Money Times",
+   "quando": "2026-12-28 22:19"
   }
  ]
 }
