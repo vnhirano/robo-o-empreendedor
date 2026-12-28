@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Pacote fiscal não freia dívida, que passará de 100% do PIB, diz estudo de consultoria da Câmara",
-   "nicho": "POLÍTICA",
-   "manchete": "PACOTE FISCAL NÃO FREIA DÍVIDA, QUE VAI PASSAR DE 100% DO PIB, DIZ ESTUDO DE CONSULTORIA DA CÂMARA",
-   "fonte": "Estadão",
-   "quando": "2026-12-15 14:47"
-  },
-  {
    "titulo": "Enxurrada arrasta ônibus com cerca de 40 pessoas na BR-459, no Sul de Minas",
    "nicho": "PLANTÃO",
    "manchete": "ENXURRADA ARRASTA ÔNIBUS COM CERCA DE 40 PESSOAS NA BR-459, NO SUL DE MINAS",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA COMEÇA A TIRAR DESONERAÇÃO DA GASOLINA, MAS AMPLIA PRÓ-TRANSPORTE PARA R$ 8,3 BI E PRORROGA SUBVENÇÃO DO DIESEL",
    "fonte": "UOL Economia",
    "quando": "2026-12-28 23:17"
+  },
+  {
+   "titulo": "Com ajuda de efeito contábil, Casas Bahia (BHIA3) reduz prejuízo em outubro; confira os números",
+   "nicho": "MERCADO",
+   "manchete": "CASAS BAHIA (BHIA3) REDUZ PREJUÍZO DE R$ 1,82 BI EM SETEMBRO PARA R$ 661,2 MI EM OUTUBRO, QUEDA DE 64%, MAS ACUMULA R$ 16,2 BI NO ANO EM RECUPERAÇÃO JUDICIAL",
+   "fonte": "Money Times",
+   "quando": "2026-12-28 23:32"
   }
  ]
 }
