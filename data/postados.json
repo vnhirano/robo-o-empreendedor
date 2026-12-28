@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Enxurrada arrasta ônibus com cerca de 40 pessoas na BR-459, no Sul de Minas",
-   "nicho": "PLANTÃO",
-   "manchete": "ENXURRADA ARRASTA ÔNIBUS COM CERCA DE 40 PESSOAS NA BR-459, NO SUL DE MINAS",
-   "fonte": "Terra do Mandu",
-   "quando": "2026-12-15 15:17"
-  },
-  {
    "titulo": "Diálogo cita aval de Moraes para Viviane atuar em ação de Vorcaro",
    "nicho": "POLÍTICA",
    "manchete": "DIÁLOGO CITA AVAL DE MORAES PARA VIVIANE ATUAR EM AÇÃO DE VORCARO, E FÁBIO FARIA DISSE TER DÚVIDAS SOBRE A AUTORIZAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "CASAS BAHIA (BHIA3) REDUZ PREJUÍZO DE R$ 1,82 BI EM SETEMBRO PARA R$ 661,2 MI EM OUTUBRO, QUEDA DE 64%, MAS ACUMULA R$ 16,2 BI NO ANO EM RECUPERAÇÃO JUDICIAL",
    "fonte": "Money Times",
    "quando": "2026-12-28 23:32"
+  },
+  {
+   "titulo": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "nicho": "MERCADO",
+   "manchete": "TRUMP CHAMA O FED DE 'MAIOR INIMIGO DA AMÉRICA', MAS WALL STREET IGNORA OS ATAQUES DO PRESIDENTE AO BANCO CENTRAL DOS EUA",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-28 23:48"
   }
  ]
 }
