@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Desaceleração da economia deve levar PIB brasileiro a crescer 0,8% em 2027, diz Santander",
-   "nicho": "ECONOMIA",
-   "manchete": "SANTANDER PREVÊ PIB DE APENAS 0,8% EM 2027 COM DESACELERAÇÃO DA ECONOMIA BRASILEIRA",
-   "fonte": "VEJA",
-   "quando": "2026-12-14 22:18"
-  },
-  {
    "titulo": "Diários Associados prepara 166 demissões no “Estado de Minas”",
    "nicho": "POLÍTICA",
    "manchete": "DIÁRIOS ASSOCIADOS PREPARA 166 DEMISSÕES NO “ESTADO DE MINAS”: 112 DA ÁREA ADMINISTRATIVA E 54 JORNALISTAS",
@@ -3499,6 +3492,13 @@
    "manchete": "INADIMPLÊNCIA E ENDIVIDAMENTO BATEM RECORDE, E O RATIO DO CARTÃO DE CRÉDITO CHEGA A R$ 425 BILHÕES, MARCA INÉDITA ATÉ NOVEMBRO",
    "fonte": "g1",
    "quando": "2026-12-28 13:03"
+  },
+  {
+   "titulo": "Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano",
+   "nicho": "ECONOMIA",
+   "manchete": "ANALISTAS PREVEEM INFLAÇÃO MAIOR E PIB MENOR EM 2026, NA ÚLTIMA PESQUISA FOCUS DO ANO",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-28 13:18"
   }
  ]
 }
