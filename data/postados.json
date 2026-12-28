@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "nicho": "IA",
-   "manchete": "REINO UNIDO OBRIGA WHATSAPP A PERMITIR AGENTES DE IA RIVAIS APÓS A META BLOQUEAR O INSTINCT",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-15 14:17"
-  },
-  {
    "titulo": "Pacote fiscal não freia dívida, que passará de 100% do PIB, diz estudo de consultoria da Câmara",
    "nicho": "POLÍTICA",
    "manchete": "PACOTE FISCAL NÃO FREIA DÍVIDA, QUE VAI PASSAR DE 100% DO PIB, DIZ ESTUDO DE CONSULTORIA DA CÂMARA",
@@ -3499,6 +3492,13 @@
    "manchete": "BLAZER EV, VENDIDO NO BRASIL, PODE SAIR DE LINHA APÓS TOMBO NAS VENDAS NOS EUA E DISPUTA INTERNA COM O EQUINOX EV",
    "fonte": "AutoPapo",
    "quando": "2026-12-28 22:48"
+  },
+  {
+   "titulo": "Jéssica Sant'Ana: Governo dará início à retirada gradual da desoneração da gasolina",
+   "nicho": "PLANTÃO",
+   "manchete": "GOVERNO LULA COMEÇA A TIRAR DESONERAÇÃO DA GASOLINA, MAS AMPLIA PRÓ-TRANSPORTE PARA R$ 8,3 BI E PRORROGA SUBVENÇÃO DO DIESEL",
+   "fonte": "UOL Economia",
+   "quando": "2026-12-28 23:17"
   }
  ]
 }
