@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Pode me ligar às 4h da manhã todos os dias, diz Skaf a Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "SKAF RESPONDE LULA E DIZ: 'PODE ME LIGAR ÀS 4H DA MANHÃ TODOS OS DIAS'",
-   "fonte": "Poder360",
-   "quando": "2026-12-15 01:47"
-  },
-  {
    "titulo": "Why Oracle’s earnings beat could bring good news for the AI trade",
    "nicho": "MERCADO",
    "manchete": "ORACLE SUPERA EXPECTATIVAS NO SEGUNDO TRIMESTRE E MOSTRA AVANÇO NA CONSTRUÇÃO DE DATA CENTERS, PODENDO TRAZER BOAS NOTÍCIAS PARA O MERCADO DE IA",
@@ -3499,6 +3492,13 @@
    "manchete": "CUBA ROMPE RELAÇÕES COM OS EUA APÓS ATAQUES E MANDA DIPLOMATAS AMERICANOS DEIXAREM A ILHA",
    "fonte": "Poder360",
    "quando": "2026-12-28 16:04"
+  },
+  {
+   "titulo": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "nicho": "CRIPTO",
+   "manchete": "STRATEGY, DE MICHAEL SAYLOR, CAPTA US$ 300 MILHÕES COM VENDA DE AÇÕES, PAUSA COMPRAS DE BITCOIN E RECOMPRA US$ 243 MILHÕES EM AÇÕES PREFERENCIAIS",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-28 16:47"
   }
  ]
 }
