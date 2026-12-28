@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ata do Copom, inflação nos EUA e outros destaques desta terça-feira",
-   "nicho": "PLANTÃO",
-   "manchete": "ATA DO COPOM VÊ INFLAÇÃO ACELERANDO E MERCADO MAIS NEGATIVO SOBRE A ATIVIDADE ECONÔMICA DO PAÍS",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-15 11:47"
-  },
-  {
    "titulo": "Ibaneis Rocha, ex-governador do DF, é alvo da Polícia Federal em nova fase da operação Compliance Zero",
    "nicho": "MERCADO",
    "manchete": "PF MIRA IBANEIS ROCHA, EX-GOVERNADOR DO DF, NA 12ª FASE DA OPERAÇÃO COMPLIANCE ZERO, COM 11 MANDADOS DE BUSCA E APREENSÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "PIB DE CUBA DEVE CAIR 11,5%, O PIOR DESEMPENHO DESDE 1993, EM MEIO AO EMBARGO DE COMBUSTÍVEL DOS EUA E AOS ATAQUES A HAVANA",
    "fonte": "CNN Portugal",
    "quando": "2026-12-28 19:48"
+  },
+  {
+   "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
+   "nicho": "PLANTÃO",
+   "manchete": "NOVAS REGRAS DO PIX: BC EXIGE CONSENTIMENTO E IMPÕE ESPERA DE 24 HORAS PARA CRÉDITO, COM MUDANÇAS PREVISTAS PARA 2027",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-28 20:17"
   }
  ]
 }
