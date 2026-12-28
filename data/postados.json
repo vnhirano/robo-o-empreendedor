@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula lamenta morte do cacique Raoni e decreta luto oficial de três dias; ministério destaca atuação na defesa da Amazônia",
-   "nicho": "POLÍTICA",
-   "manchete": "MORRE CACIQUE RAONI, AOS 94 ANOS, UMA DAS MAIORES LIDERANÇAS INDÍGENAS DO BRASIL, E LULA DECRETA LUTO OFICIAL DE TRÊS DIAS",
-   "fonte": "g1",
-   "quando": "2026-12-14 21:48"
-  },
-  {
    "titulo": "Desaceleração da economia deve levar PIB brasileiro a crescer 0,8% em 2027, diz Santander",
    "nicho": "ECONOMIA",
    "manchete": "SANTANDER PREVÊ PIB DE APENAS 0,8% EM 2027 COM DESACELERAÇÃO DA ECONOMIA BRASILEIRA",
@@ -3499,6 +3492,13 @@
    "manchete": "ESTADOS UNIDOS BOMBARDEIAM PRINCIPAL PORTO DE CUBA, DEPOIS DO ATAQUE A HAVANA",
    "fonte": "Agência Brasil",
    "quando": "2026-12-28 12:47"
+  },
+  {
+   "titulo": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
+   "nicho": "ECONOMIA",
+   "manchete": "INADIMPLÊNCIA E ENDIVIDAMENTO BATEM RECORDE, E O RATIO DO CARTÃO DE CRÉDITO CHEGA A R$ 425 BILHÕES, MARCA INÉDITA ATÉ NOVEMBRO",
+   "fonte": "g1",
+   "quando": "2026-12-28 13:03"
   }
  ]
 }
