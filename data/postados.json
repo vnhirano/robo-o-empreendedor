@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo veta integralmente projeto que proibia alterações na Bíblia",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO FEDERAL VETA INTEGRALMENTE PROJETO QUE PROIBIA ALTERAÇÕES NA BÍBLIA SAGRADA",
-   "fonte": "g1",
-   "quando": "2026-12-16 11:47"
-  },
-  {
    "titulo": "ANÁLISE:divida",
    "nicho": "ANÁLISE",
    "manchete": "DÍVIDA BRUTA DO GOVERNO SOBE PARA 83,3% DO PIB EM OUT/2026, CONTRA 71,7% EM DEZ/2022, ANTES DO GOVERNO LULA 3: +11,6 PONTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "EMBAIXADOR DOS EUA MOSTRA NA ONU POSSÍVEIS ARMAMENTOS DE CUBA",
    "fonte": "Poder360",
    "quando": "2026-12-29 19:33"
+  },
+  {
+   "titulo": "AI will get cheaper to use, and pricier to build, in 2027",
+   "nicho": "IA",
+   "manchete": "IA VAI FICAR MAIS BARATA PARA USAR E MAIS CARA PARA CONSTRUIR EM 2027, PREVEEM INVESTIDORES E FUNDADORES DO SETOR",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-29 19:48"
   }
  ]
 }
