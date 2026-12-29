@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-   "nicho": "MERCADO",
-   "manchete": "MEMBROS DO FED PROJETAM DUAS OU ATÉ TRÊS ALTAS DE JUROS EM 2027, MAS GOLDMAN SACHS APOSTA EM APENAS UMA",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-16 10:17"
-  },
-  {
    "titulo": "Desaprovação a Janja atinge 56% ante 31% de aprovação, diz pesquisa",
    "nicho": "POLÍTICA",
    "manchete": "DESAPROVAÇÃO A JANJA CHEGA A 56%, CONTRA 31% DE APROVAÇÃO, DIZ PESQUISA ATLASINTEL/BLOOMBERG",
@@ -3499,6 +3492,13 @@
    "manchete": "NVIDIA JÁ APOSTOU EM MAIS DE 100 STARTUPS DE IA DESDE 2023, DE LABORATÓRIOS DE MODELOS A ROBÔS",
    "fonte": "TechCrunch",
    "quando": "2026-12-29 18:17"
+  },
+  {
+   "titulo": "ChatGPT pode ganhar player do Spotify para tocar músicas inteiras na conversa",
+   "nicho": "IA",
+   "manchete": "OPENAI TRABALHA EM PLAYER DO SPOTIFY DENTRO DO CHATGPT PARA TOCAR MÚSICAS INTEIRAS NA CONVERSA",
+   "fonte": "Canaltech",
+   "quando": "2026-12-29 18:48"
   }
  ]
 }
