@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "STF valida Lei da Dosimetria por 8 a 2; Fachin e Fux divergem",
-   "nicho": "POLÍTICA",
-   "manchete": "STF VALIDA LEI DA DOSIMETRIA POR 8 A 2 E BOLSONARO PODE SER BENEFICIADO; FACHIN E FUX DIVERGEM",
-   "fonte": "Poder360",
-   "quando": "2026-12-16 15:32"
-  },
-  {
    "titulo": "Defesa de Anderson Torres pede redução de pena de 24 para 13 anos após decisão do STF sobre Lei da Dosimetria",
    "nicho": "POLÍTICA",
    "manchete": "DEFESA DE ANDERSON TORRES PEDE AO STF REDUZIR PENA DE 24 PARA 13 ANOS, APÓS DECISÃO SOBRE A LEI DA DOSIMETRIA",
@@ -3499,6 +3492,13 @@
    "manchete": "IBOVESPA SOBE 0,74% E FECHA EM 168.224,93 PONTOS NO PENÚLTIMO PREGÃO DE 2026, COM DÓLAR DE LADO",
    "fonte": "Money Times",
    "quando": "2026-12-29 23:33"
+  },
+  {
+   "titulo": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "nicho": "MERCADO",
+   "manchete": "DOW JONES E S&P 500 REGISTRAM SEUS PRIMEIROS 'DEATH CROSS' DESDE ABRIL DE 2025, SINAL TÉCNICO DE QUEDA NO MERCADO AMERICANO",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-29 23:48"
   }
  ]
 }
