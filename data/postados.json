@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Pé-de-Meia, Farmácia Popular, saúde indígena e PAC: onde o governo propôs reduzir orçamento em 2027",
-   "nicho": "EM ALTA",
-   "manchete": "GOVERNO LULA PROPÕE REDUZIR ORÇAMENTO DE 2027 EM PÉ-DE-MEIA, FARMÁCIA POPULAR, SAÚDE INDÍGENA E PAC",
-   "fonte": "Estadão",
-   "quando": "2026-12-15 18:32"
-  },
-  {
    "titulo": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026; veja quem mais perdeu",
    "nicho": "MERCADO",
    "manchete": "EMPRESAS DA B3 PERDEM R$ 179 BI EM VALOR DE MERCADO EM 2026; VEJA QUEM MAIS PERDEU",
@@ -3499,6 +3492,13 @@
    "manchete": "PETRÓLEO SOBE APÓS ATAQUES A NAVIOS-TANQUE NO ESTREITO DE ORMUZ, BRENT VOLTA A PASSAR DE US$ 91 E BARRIL ACUMULA ALTA DE 40% NO ANO",
    "fonte": "Reuters",
    "quando": "2026-12-29 10:47"
+  },
+  {
+   "titulo": "Endividamento sobe em 2026, enquanto BC reduz previsão para crédito",
+   "nicho": "POLÍTICA",
+   "manchete": "PERCENTUAL DE ENDIVIDADOS SOBE DE 79,5% EM JANEIRO PARA 81,8% EM NOVEMBRO, ENQUANTO BC REDUZ PREVISÃO PARA O CRÉDITO",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 11:03"
   }
  ]
 }
