@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Desaprovação a Janja atinge 56% ante 31% de aprovação, diz pesquisa",
-   "nicho": "POLÍTICA",
-   "manchete": "DESAPROVAÇÃO A JANJA CHEGA A 56%, CONTRA 31% DE APROVAÇÃO, DIZ PESQUISA ATLASINTEL/BLOOMBERG",
-   "fonte": "Poder360",
-   "quando": "2026-12-16 10:47"
-  },
-  {
    "titulo": "How EU-India trade deal will make chocolate and diamonds cheaper",
    "nicho": "GEOPOLÍTICA",
    "manchete": "ACORDO COMERCIAL ENTRE UNIÃO EUROPEIA E ÍNDIA VAI BARATEAR CHOCOLATE E DIAMANTES",
@@ -3499,6 +3492,13 @@
    "manchete": "OPENAI TRABALHA EM PLAYER DO SPOTIFY DENTRO DO CHATGPT PARA TOCAR MÚSICAS INTEIRAS NA CONVERSA",
    "fonte": "Canaltech",
    "quando": "2026-12-29 18:48"
+  },
+  {
+   "titulo": "Justiça dá 4 horas para Light restabelecer energia em Copacabana, Leme e Ipanema, sob pena de multa de R$ 5 mil por hora",
+   "nicho": "PLANTÃO",
+   "manchete": "JUSTIÇA DÁ 4 HORAS PARA LIGHT RESTABELECER ENERGIA EM COPACABANA, LEME E IPANEMA, SOB PENA DE MULTA DE R$ 5 MIL POR HORA",
+   "fonte": "G1",
+   "quando": "2026-12-29 19:17"
   }
  ]
 }
