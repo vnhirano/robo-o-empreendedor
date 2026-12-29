@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula escolhe Paulo Pimenta para o Ministério da Previdência",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA ESCOLHE PAULO PIMENTA PARA A PREVIDÊNCIA, PASTA DESGASTADA POR FRAUDES NO INSS NO 3º MANDATO",
-   "fonte": "Poder360",
-   "quando": "2026-12-15 23:17"
-  },
-  {
    "titulo": "Hackers roubam quase US$ 9 bilhões em criptomoedas em 2026 e batem recorde histórico",
    "nicho": "CRIPTO",
    "manchete": "HACKERS ROUBAM QUASE US$ 9 BILHÕES EM CRIPTOMOEDAS EM 2026 E BATEM RECORDE HISTÓRICO, COM ALTA DE 210% SOBRE 2025",
@@ -3499,6 +3492,13 @@
    "manchete": "ALCOLUMBRE LIBERA COTA PARLAMENTAR PARA SENADORES CONTRATAREM SERVIÇOS DE INTELIGÊNCIA ARTIFICIAL E NUVEM COM DINHEIRO PÚBLICO",
    "fonte": "g1",
    "quando": "2026-12-29 15:17"
+  },
+  {
+   "titulo": "Gilmar Mendes dá 15 dias para TC-DF justificar penduricalhos",
+   "nicho": "POLÍTICA",
+   "manchete": "GILMAR MENDES DÁ 15 DIAS PARA TC-DF JUSTIFICAR PENDURICALHOS E PEDE CONTRACHEQUES DOS ÚLTIMOS 3 MESES",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 15:48"
   }
  ]
 }
