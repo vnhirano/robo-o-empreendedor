@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Presidente da Anvisa diz que trabalha para 'preservar credibilidade' após denúncias sobre canetas emagrecedoras",
-   "nicho": "POLÍTICA",
-   "manchete": "ANVISA DEU AUTORIZAÇÕES A FARMÁCIA DE CANETAS EMAGRECEDORAS ANTES DE O LOCAL FICAR PRONTO, E AGÊNCIA ESTÁ SOB DENÚNCIAS",
-   "fonte": "g1",
-   "quando": "2026-12-16 14:48"
-  },
-  {
    "titulo": "Dino barra diplomação de Deltan Dallagnol ao Senado até TSE decidir se ele é elegível",
    "nicho": "EM ALTA",
    "manchete": "DINO BARRA DIPLOMAÇÃO DE DELTAN DALLAGNOL AO SENADO ATÉ O TSE DECIDIR SE ELE É ELEGÍVEL",
@@ -3499,6 +3492,13 @@
    "manchete": "NUNES SANCIONA ORÇAMENTO DE R$ 147,2 BILHÕES PARA SÃO PAULO EM 2027 E VETA SECRETARIA DA PESSOA IDOSA",
    "fonte": "Estadão",
    "quando": "2026-12-29 22:47"
+  },
+  {
+   "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+   "nicho": "PLANTÃO",
+   "manchete": "LULA ESCOLHE MARCO AURÉLIO CARVALHO PARA O MINISTÉRIO DA JUSTIÇA E COMUNICA A DECISÃO AO ATUAL MINISTRO",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 23:17"
   }
  ]
 }
