@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Toffoli chama STF de “modelo para o mundo”",
-   "nicho": "POLÍTICA",
-   "manchete": "TOFFOLI DIZ QUE STF É 'MODELO PARA O MUNDO' E QUE A CORTE É 'ESTUDADA COMO REFERÊNCIA' EM SESSÃO DA 2ª TURMA",
-   "fonte": "Poder360",
-   "quando": "2026-12-15 19:17"
-  },
-  {
    "titulo": "Trump rejeita regime globalista para IA no G20",
    "nicho": "EM ALTA",
    "manchete": "TRUMP REJEITA REGIME GLOBALISTA PARA INTELIGÊNCIA ARTIFICIAL NO G20",
@@ -3499,6 +3492,13 @@
    "manchete": "PUTIN ASSINA LEI QUE OBRIGA CORRETORAS DE CRIPTO A RETER IMPOSTO DOS INVESTIDORES, COM ALÍQUOTAS PROGRESSIVAS DE 13% A 22%",
    "fonte": "Cointelegraph",
    "quando": "2026-12-29 11:17"
+  },
+  {
+   "titulo": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+   "nicho": "CRIPTO",
+   "manchete": "HACKERS DA COREIA DO NORTE USARAM IA AMERICANA PARA ROUBAR ROSTOS, ARQUIVOS E CRIPTO",
+   "fonte": "WSJ",
+   "quando": "2026-12-29 11:47"
   }
  ]
 }
