@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Marcos Lisboa vê risco de recessão se governo não cortar gastos",
-   "nicho": "POLÍTICA",
-   "manchete": "MARCOS LISBOA ALERTA: SE O GOVERNO NÃO CORTAR GASTOS, O BRASIL CORRE RISCO DE RECESSÃO",
-   "fonte": "Band",
-   "quando": "2026-12-15 16:17"
-  },
-  {
    "titulo": "Ao vivo: STF julga ação da Petrobras contra cobrança de R$ 492,8 milhões",
    "nicho": "POLÍTICA",
    "manchete": "STF JULGA AÇÃO DA PETROBRAS CONTRA COBRANÇA DE R$ 492,8 MILHÕES, EM DISPUTA SOBRE O ÍNDICE QUE CORRIGE A CONDENAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "APÓS DIAS SEM ÁGUA EM ARUJÁ, JUSTIÇA DÁ 48 HORAS PARA SABESP NORMALIZAR O SERVIÇO",
    "fonte": "G1",
    "quando": "2026-12-29 01:00"
+  },
+  {
+   "titulo": "Com Cuba, Trump soma operações militares em 8 países no 2º mandato",
+   "nicho": "POLÍTICA",
+   "manchete": "COM CUBA, TRUMP SOMA OPERAÇÕES MILITARES EM 8 PAÍSES NO SEGUNDO MANDATO, INCLUINDO CAPTURA DE MADURO NA VENEZUELA E BOMBARDEIO NUCLEAR NO IRÃ",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 01:18"
   }
  ]
 }
