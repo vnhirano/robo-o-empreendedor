@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso pode votar 'pautas-bomba' sobre as contas públicas e conta de luz após ajuste fiscal",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO PODE VOTAR PAUTAS-BOMBA SOBRE CONTAS PÚBLICAS E CONTA DE LUZ LOGO APÓS AJUSTE FISCAL",
-   "fonte": "Terra",
-   "quando": "2026-12-16 02:47"
-  },
-  {
    "titulo": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
    "nicho": "MERCADO",
    "manchete": "MEMBROS DO FED PROJETAM DUAS OU ATÉ TRÊS ALTAS DE JUROS EM 2027, MAS GOLDMAN SACHS APOSTA EM APENAS UMA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOOGLE DIZ QUE UM ATACANTE ROUBOU CÓDIGO DE DOIS DOS SEUS MODELOS DE IA",
    "fonte": "The New York Times",
    "quando": "2026-12-29 17:48"
+  },
+  {
+   "titulo": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "nicho": "IA",
+   "manchete": "NVIDIA JÁ APOSTOU EM MAIS DE 100 STARTUPS DE IA DESDE 2023, DE LABORATÓRIOS DE MODELOS A ROBÔS",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-29 18:17"
   }
  ]
 }
