@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado aprova projeto que permite que lojas divulguem vídeos de furtos",
-   "nicho": "POLÍTICA",
-   "manchete": "SENADO APROVA PROJETO QUE PERMITE A LOJAS DIVULGAR VÍDEOS DE FURTOS E ASSALTOS, MAS TEXTO AINDA PRECISA DE NOVA VOTAÇÃO",
-   "fonte": "g1",
-   "quando": "2026-12-15 23:02"
-  },
-  {
    "titulo": "Lula escolhe Paulo Pimenta para o Ministério da Previdência",
    "nicho": "POLÍTICA",
    "manchete": "LULA ESCOLHE PAULO PIMENTA PARA A PREVIDÊNCIA, PASTA DESGASTADA POR FRAUDES NO INSS NO 3º MANDATO",
@@ -3499,6 +3492,13 @@
    "manchete": "HAMAS DIZ QUE 75 MIL MORTOS EM GAZA, MAS O NÚMERO NÃO TEM VERIFICAÇÃO INDEPENDENTE",
    "fonte": "Poder360",
    "quando": "2026-12-29 14:48"
+  },
+  {
+   "titulo": "Senado autoriza uso de cota parlamentar para contratação de serviços de inteligência artificial",
+   "nicho": "POLÍTICA",
+   "manchete": "ALCOLUMBRE LIBERA COTA PARLAMENTAR PARA SENADORES CONTRATAREM SERVIÇOS DE INTELIGÊNCIA ARTIFICIAL E NUVEM COM DINHEIRO PÚBLICO",
+   "fonte": "g1",
+   "quando": "2026-12-29 15:17"
   }
  ]
 }
