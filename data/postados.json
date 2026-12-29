@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senador do PL cobra Fachin por quebra dos sigilos das filhas de Flávio Bolsonaro",
-   "nicho": "EM ALTA",
-   "manchete": "SENADOR DO PL COBRA FACHIN POR QUEBRA DOS SIGILOS DAS FILHAS DE FLÁVIO BOLSONARO",
-   "fonte": "VEJA",
-   "quando": "2026-12-15 21:47"
-  },
-  {
    "titulo": "Natal de Janja no Alvorada tem R$ 8,9 milhões da Lei Rouanet",
    "nicho": "POLÍTICA",
    "manchete": "NATAL DE JANJA NO ALVORADA TEM R$ 8,9 MILHÕES DA LEI ROUANET, SENDO R$ 5 MILHÕES DA PETROBRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "BRASIL TEVE 88 RECALLS DE CARROS EM 2026, COM 544.740 UNIDADES CONVOCADAS, E 157 MIL REPAROS SEGUEM PENDENTES",
    "fonte": "AutoPapo",
    "quando": "2026-12-29 13:18"
+  },
+  {
+   "titulo": "EUA lançaram ataque de fora do espaço aéreo de Cuba, dizem TVs",
+   "nicho": "POLÍTICA",
+   "manchete": "EUA LANÇAM ATAQUE A CUBA DE FORA DO ESPAÇO AÉREO CUBANO, NAS \"HORAS MAIS ESCURAS\", SEGUNDO TVS",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 13:48"
   }
  ]
 }
