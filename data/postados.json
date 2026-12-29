@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
-   "nicho": "ECONOMIA",
-   "manchete": "EXPORTAÇÕES DO AGRO BATEM RECORDE PARA NOVEMBRE: US$ 15,4 BI, ALTA DE 16,3% EM RELAÇÃO A 2025",
-   "fonte": "g1",
-   "quando": "2026-12-15 17:32"
-  },
-  {
    "titulo": "Motiva (MOTV3): Governo de SP intervém na concessão das linhas 8 e 9 da ViaMobilidade; ações entram em leilão",
    "nicho": "MERCADO",
    "manchete": "GOVERNO DE SP DECRETA INTERVENÇÃO NAS LINHAS 8 E 9 DA VIAMOBILIDADE, E AÇÕES DA MOTIVA ENTRAM EM LEILÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "AAVE APROVA ATÉ US$ 63 MILHÕES PARA QUITAR DÍVIDA DO HACK DA KELP NO ETHEREUM",
    "fonte": "Cointelegraph",
    "quando": "2026-12-29 02:18"
+  },
+  {
+   "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
+   "nicho": "POLÍTICA",
+   "manchete": "BANCO CENTRAL ABRE CONCURSO COM 150 VAGAS E SALÁRIOS DE ATÉ R$ 20 MIL, COM INSCRIÇÕES DE 4 DE JANEIRO A 4 DE FEVEREIRO",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 02:47"
   }
  ]
 }
