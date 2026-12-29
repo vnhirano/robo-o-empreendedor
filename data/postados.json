@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ao vivo: Câmara analisa aumentar faturamento do MEI para R$ 140 mil ao ano",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA ANALISA ELEVAR O FATURAMENTO DO MEI PARA R$ 140 MIL AO ANO, EM SESSÃO AO VIVO NO PLENÁRIO",
-   "fonte": "Poder360",
-   "quando": "2026-12-16 14:18"
-  },
-  {
    "titulo": "Presidente da Anvisa diz que trabalha para 'preservar credibilidade' após denúncias sobre canetas emagrecedoras",
    "nicho": "POLÍTICA",
    "manchete": "ANVISA DEU AUTORIZAÇÕES A FARMÁCIA DE CANETAS EMAGRECEDORAS ANTES DE O LOCAL FICAR PRONTO, E AGÊNCIA ESTÁ SOB DENÚNCIAS",
@@ -3499,6 +3492,13 @@
    "manchete": "BANCO DO BRASIL CONFIRMA INDICAÇÃO DE ROSSANO MARANHÃO, QUE JÁ PRESIDIU O BANCO NO PRIMEIRO MANDATO DE LULA, PARA A PRESIDÊNCIA",
    "fonte": "g1",
    "quando": "2026-12-29 22:17"
+  },
+  {
+   "titulo": "Nunes sanciona orçamento de R$ 147,2 bilhões para SP em 2027 e veta Secretaria da Pessoa Idosa",
+   "nicho": "SÃO PAULO",
+   "manchete": "NUNES SANCIONA ORÇAMENTO DE R$ 147,2 BILHÕES PARA SÃO PAULO EM 2027 E VETA SECRETARIA DA PESSOA IDOSA",
+   "fonte": "Estadão",
+   "quando": "2026-12-29 22:47"
   }
  ]
 }
