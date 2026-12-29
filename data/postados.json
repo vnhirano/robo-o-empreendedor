@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ledger divulga detalhes técnicos sobre vulnerabilidade em carteiras Bitcoin e afirma que falha afeta outras 7 criptomoedas",
-   "nicho": "CRIPTO",
-   "manchete": "LEDGER DIVULGA DETALHES DE FALHA EM CARTEIRAS BITCOIN E AFIRMA QUE A VULNERABILIDADE TAMBÉM ATINGE OUTRAS 7 CRIPTOMOEDAS",
-   "fonte": "Livecoins",
-   "quando": "2026-12-16 00:47"
-  },
-  {
    "titulo": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
    "nicho": "ECONOMIA",
    "manchete": "SENADO APROVA LEI QUE PERMITE AO GOVERNO RESTRINGIR CAPITAIS, CONTRATOS PÚBLICOS E CONCESSÕES DE PAÍSES QUE ADOTAREM MEDIDAS CONTRA O BRASIL",
@@ -3499,6 +3492,13 @@
    "manchete": "CITROËN AIRCROSS DESPENCA R$ 26 MIL E CHEGA A R$ 131.990, COM 3.130 EMPLACAMENTOS ATÉ NOVEMBRO",
    "fonte": "Motor1",
    "quando": "2026-12-29 16:33"
+  },
+  {
+   "titulo": "EUA dizem na ONU que ataque a Cuba foi defesa de ameaça militar",
+   "nicho": "EM ALTA",
+   "manchete": "EUA DIZEM NA ONU QUE ATAQUE A CUBA FOI DEFESA CONTRA AMEAÇA MILITAR",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-29 16:47"
   }
  ]
 }
