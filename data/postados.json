@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Faltando menos de um dia para mudança na escala 6x1, quase metade dos acordos coletivos ainda não foi adaptada",
-   "nicho": "EM ALTA",
-   "manchete": "FALTANDO MENOS DE UM DIA PARA A MUDANÇA NA 6X1, QUASE METADE DOS ACORDOS COLETIVOS AINDA NÃO FOI ADAPTADA",
-   "fonte": "G1",
-   "quando": "2026-12-15 17:17"
-  },
-  {
    "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
    "nicho": "ECONOMIA",
    "manchete": "EXPORTAÇÕES DO AGRO BATEM RECORDE PARA NOVEMBRE: US$ 15,4 BI, ALTA DE 16,3% EM RELAÇÃO A 2025",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP ACUSA CUBA DE FINANCIAR PROTESTOS DO BLACK LIVES MATTER E DISTÚRBIOS EM MINNESOTA",
    "fonte": "Al Jazeera",
    "quando": "2026-12-29 01:48"
+  },
+  {
+   "titulo": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "nicho": "CRIPTO",
+   "manchete": "AAVE APROVA ATÉ US$ 63 MILHÕES PARA QUITAR DÍVIDA DO HACK DA KELP NO ETHEREUM",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-29 02:18"
   }
  ]
 }
