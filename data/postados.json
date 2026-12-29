@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ao vivo: STF julga ação da Petrobras contra cobrança de R$ 492,8 milhões",
-   "nicho": "POLÍTICA",
-   "manchete": "STF JULGA AÇÃO DA PETROBRAS CONTRA COBRANÇA DE R$ 492,8 MILHÕES, EM DISPUTA SOBRE O ÍNDICE QUE CORRIGE A CONDENAÇÃO",
-   "fonte": "Poder360",
-   "quando": "2026-12-15 16:47"
-  },
-  {
    "titulo": "Faltando menos de um dia para mudança na escala 6x1, quase metade dos acordos coletivos ainda não foi adaptada",
    "nicho": "EM ALTA",
    "manchete": "FALTANDO MENOS DE UM DIA PARA A MUDANÇA NA 6X1, QUASE METADE DOS ACORDOS COLETIVOS AINDA NÃO FOI ADAPTADA",
@@ -3499,6 +3492,13 @@
    "manchete": "COM CUBA, TRUMP SOMA OPERAÇÕES MILITARES EM 8 PAÍSES NO SEGUNDO MANDATO, INCLUINDO CAPTURA DE MADURO NA VENEZUELA E BOMBARDEIO NUCLEAR NO IRÃ",
    "fonte": "Poder360",
    "quando": "2026-12-29 01:18"
+  },
+  {
+   "titulo": "Trump blames Cuba for funding Black Lives Matter protests",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP ACUSA CUBA DE FINANCIAR PROTESTOS DO BLACK LIVES MATTER E DISTÚRBIOS EM MINNESOTA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-29 01:48"
   }
  ]
 }
