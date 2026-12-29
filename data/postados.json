@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
-   "nicho": "ECONOMIA",
-   "manchete": "CNI PREVÊ QUEDA DE 1,7% NA INDÚSTRIA DE TRANSFORMAÇÃO EM 2027, O SEGUNDO TOMBO SEGUIDO DO SETOR",
-   "fonte": "g1",
-   "quando": "2026-12-15 15:47"
-  },
-  {
    "titulo": "Marcos Lisboa vê risco de recessão se governo não cortar gastos",
    "nicho": "POLÍTICA",
    "manchete": "MARCOS LISBOA ALERTA: SE O GOVERNO NÃO CORTAR GASTOS, O BRASIL CORRE RISCO DE RECESSÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "IA AINDA NÃO TROUXE APOCALIPSE DE EMPREGOS, MAS JÁ ESTÁ APERTANDO OS PROGRAMADORES JÚNIORES",
    "fonte": "TechCrunch",
    "quando": "2026-12-29 00:17"
+  },
+  {
+   "titulo": "Após dias sem água em Arujá, Justiça determina que Sabesp normalize serviço em 48 horas",
+   "nicho": "SÃO PAULO",
+   "manchete": "APÓS DIAS SEM ÁGUA EM ARUJÁ, JUSTIÇA DÁ 48 HORAS PARA SABESP NORMALIZAR O SERVIÇO",
+   "fonte": "G1",
+   "quando": "2026-12-29 01:00"
   }
  ]
 }
