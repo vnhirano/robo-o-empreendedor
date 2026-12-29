@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Motiva (MOTV3): Governo de SP intervém na concessão das linhas 8 e 9 da ViaMobilidade; ações entram em leilão",
-   "nicho": "MERCADO",
-   "manchete": "GOVERNO DE SP DECRETA INTERVENÇÃO NAS LINHAS 8 E 9 DA VIAMOBILIDADE, E AÇÕES DA MOTIVA ENTRAM EM LEILÃO",
-   "fonte": "Money Times",
-   "quando": "2026-12-15 17:48"
-  },
-  {
    "titulo": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
    "nicho": "PLANTÃO",
    "manchete": "DOW JONES CAI 600 PONTOS APÓS NOVA TENTATIVA DE RECUPERAÇÃO FRACASSAR, E AÇÕES DA NVIDIA ATINGEM NOVA MÍNIMA DO ANO",
@@ -3499,6 +3492,13 @@
    "manchete": "BANCO CENTRAL ABRE CONCURSO COM 150 VAGAS E SALÁRIOS DE ATÉ R$ 20 MIL, COM INSCRIÇÕES DE 4 DE JANEIRO A 4 DE FEVEREIRO",
    "fonte": "Poder360",
    "quando": "2026-12-29 02:47"
+  },
+  {
+   "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+   "nicho": "POLÍTICA",
+   "manchete": "LICENÇA-PATERNIDADE DE 10 DIAS COMEÇA A VALER NESTA SEXTA E PODE CHEGAR A 20 DIAS",
+   "fonte": "g1",
+   "quando": "2026-12-29 10:17"
   }
  ]
 }
