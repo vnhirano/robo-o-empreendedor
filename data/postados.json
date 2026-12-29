@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Hackers roubam quase US$ 9 bilhões em criptomoedas em 2026 e batem recorde histórico",
-   "nicho": "CRIPTO",
-   "manchete": "HACKERS ROUBAM QUASE US$ 9 BILHÕES EM CRIPTOMOEDAS EM 2026 E BATEM RECORDE HISTÓRICO, COM ALTA DE 210% SOBRE 2025",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-15 23:47"
-  },
-  {
    "titulo": "WisdomTree secures SEC relief for tokenized ETF shares",
    "nicho": "CRIPTO",
    "manchete": "SEC DÁ ALÍVIO REGULATÓRIO À WISDOMTREE PARA AÇÕES TOKENIZADAS DE ETFS, EM UMA INDÚSTRIA DE US$ 16 TRILHÕES NOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "GILMAR MENDES DÁ 15 DIAS PARA TC-DF JUSTIFICAR PENDURICALHOS E PEDE CONTRACHEQUES DOS ÚLTIMOS 3 MESES",
    "fonte": "Poder360",
    "quando": "2026-12-29 15:48"
+  },
+  {
+   "titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+   "nicho": "PLANTÃO",
+   "manchete": "LULA COMUNICA TROCA NO COMANDO DO BANCO DO BRASIL E DIZ QUERER REORGANIZAR OS BANCOS PÚBLICOS",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-29 16:17"
   }
  ]
 }
