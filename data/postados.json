@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "WisdomTree secures SEC relief for tokenized ETF shares",
-   "nicho": "CRIPTO",
-   "manchete": "SEC DÁ ALÍVIO REGULATÓRIO À WISDOMTREE PARA AÇÕES TOKENIZADAS DE ETFS, EM UMA INDÚSTRIA DE US$ 16 TRILHÕES NOS EUA",
-   "fonte": "Cointelegraph",
-   "quando": "2026-12-16 00:17"
-  },
-  {
    "titulo": "Ledger divulga detalhes técnicos sobre vulnerabilidade em carteiras Bitcoin e afirma que falha afeta outras 7 criptomoedas",
    "nicho": "CRIPTO",
    "manchete": "LEDGER DIVULGA DETALHES DE FALHA EM CARTEIRAS BITCOIN E AFIRMA QUE A VULNERABILIDADE TAMBÉM ATINGE OUTRAS 7 CRIPTOMOEDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA COMUNICA TROCA NO COMANDO DO BANCO DO BRASIL E DIZ QUERER REORGANIZAR OS BANCOS PÚBLICOS",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-29 16:17"
+  },
+  {
+   "titulo": "Com 15% das vendas da Spin no ano, preço do Citroën Aircross despenca R% 26 mil",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "CITROËN AIRCROSS DESPENCA R$ 26 MIL E CHEGA A R$ 131.990, COM 3.130 EMPLACAMENTOS ATÉ NOVEMBRO",
+   "fonte": "Motor1",
+   "quando": "2026-12-29 16:33"
   }
  ]
 }
