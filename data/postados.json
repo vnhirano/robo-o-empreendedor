@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmara aproveita brecha em PEC do ajuste fiscal e aprova projeto que aumenta gastos sem compensação",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA USA BRECHA NA PEC DO AJUSTE FISCAL PARA APROVAR PROJETO QUE AUMENTA GASTOS SEM COMPENSAÇÃO",
-   "fonte": "Estadão",
-   "quando": "2026-12-16 02:17"
-  },
-  {
    "titulo": "Congresso pode votar 'pautas-bomba' sobre as contas públicas e conta de luz após ajuste fiscal",
    "nicho": "POLÍTICA",
    "manchete": "CONGRESSO PODE VOTAR PAUTAS-BOMBA SOBRE CONTAS PÚBLICAS E CONTA DE LUZ LOGO APÓS AJUSTE FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "BYD DIZ QUE FORD E CHEVROLET NÃO SÃO COMPETITIVAS E CRITICA A PROTEÇÃO TARIFÁRIA CONTRA CARROS CHINESES NOS EUA",
    "fonte": "Motor1",
    "quando": "2026-12-29 17:17"
+  },
+  {
+   "titulo": "Google Says Attacker Stole Code From Two of Its A.I. Models",
+   "nicho": "IA",
+   "manchete": "GOOGLE DIZ QUE UM ATACANTE ROUBOU CÓDIGO DE DOIS DOS SEUS MODELOS DE IA",
+   "fonte": "The New York Times",
+   "quando": "2026-12-29 17:48"
   }
  ]
 }
