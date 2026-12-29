@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
-   "nicho": "ECONOMIA",
-   "manchete": "GOVERNO LANÇA PLATAFORMA PARA EXPLICAR O FIM DA 6X1 E A ESCALA 5X2 QUE EMPRESAS TERÃO QUE CUMPRIR",
-   "fonte": "g1",
-   "quando": "2026-12-16 13:47"
-  },
-  {
    "titulo": "Ao vivo: Câmara analisa aumentar faturamento do MEI para R$ 140 mil ao ano",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA ANALISA ELEVAR O FATURAMENTO DO MEI PARA R$ 140 MIL AO ANO, EM SESSÃO AO VIVO NO PLENÁRIO",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA PEDE APLICAÇÃO DA LEI DA RECIPROCIDADE CONTRA A EUROPA E ENTRA EM DISPUTA COMERCIAL COM O BLOCO",
    "fonte": "Poder360",
    "quando": "2026-12-29 21:48"
+  },
+  {
+   "titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+   "nicho": "ECONOMIA",
+   "manchete": "BANCO DO BRASIL CONFIRMA INDICAÇÃO DE ROSSANO MARANHÃO, QUE JÁ PRESIDIU O BANCO NO PRIMEIRO MANDATO DE LULA, PARA A PRESIDÊNCIA",
+   "fonte": "g1",
+   "quando": "2026-12-29 22:17"
   }
  ]
 }
