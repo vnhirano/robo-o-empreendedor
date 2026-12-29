@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dino suspende diplomação de Deltan Dallagnol",
-   "nicho": "PLANTÃO",
-   "manchete": "DINO SUSPENDE DIPLOMAÇÃO DO SENADOR ELEITO DELTAN DALLAGNOL",
-   "fonte": "Gazeta do Povo",
-   "quando": "2026-12-16 13:17"
-  },
-  {
    "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
    "nicho": "PLANTÃO",
    "manchete": "GOVERNO FEDERAL SANCIONA LEI QUE TAXA BIG TECHS, AUMENTA IMPOSTO SOBRE BANCOS E ACABA COM ISENÇÃO DE INVESTIMENTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "MP MUDA DIVISÃO DAS LOTERIAS E PODE REDUZIR PRÊMIO DA MEGA DA VIRADA EM R$ 40 MI",
    "fonte": "InfoMoney",
    "quando": "2026-12-29 21:17"
+  },
+  {
+   "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+   "nicho": "POLÍTICA",
+   "manchete": "CONTAS DO GOVERNO LULA FECHAM NOVEMBRO COM DÉFICIT PRIMÁRIO DE R$ 9,06 BILHÕES, MESMO COM O MELHOR RESULTADO PARA O MÊS EM DOIS ANOS",
+   "fonte": "g1",
+   "quando": "2026-12-29 21:33"
   }
  ]
 }
