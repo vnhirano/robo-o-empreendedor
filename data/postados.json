@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Saiba como cada deputado votou no PLP da reciclagem",
-   "nicho": "POLÍTICA",
-   "manchete": "PROJETO DA RECICLAGEM CARREGA R$ 1,54 BI EM RENÚNCIAS FISCAIS ALHEIAS AO TEMA ORIGINAL",
-   "fonte": "Poder360",
-   "quando": "2026-12-16 01:47"
-  },
-  {
    "titulo": "Câmara aproveita brecha em PEC do ajuste fiscal e aprova projeto que aumenta gastos sem compensação",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA USA BRECHA NA PEC DO AJUSTE FISCAL PARA APROVAR PROJETO QUE AUMENTA GASTOS SEM COMPENSAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "TESLA PROÍBE REVENDA DO CYBERCAB SEM SUA AUTORIZAÇÃO E PODE DESLIGAR O CARRO À DISTÂNCIA E COBRAR PELO MENOS US$ 50 MIL",
    "fonte": "Electrek",
    "quando": "2026-12-29 17:02"
+  },
+  {
+   "titulo": "BYD diz que montadoras como Ford e Chevrolet não são competitivas",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "BYD DIZ QUE FORD E CHEVROLET NÃO SÃO COMPETITIVAS E CRITICA A PROTEÇÃO TARIFÁRIA CONTRA CARROS CHINESES NOS EUA",
+   "fonte": "Motor1",
+   "quando": "2026-12-29 17:17"
   }
  ]
 }
