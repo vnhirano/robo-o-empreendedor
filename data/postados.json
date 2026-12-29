@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Natal de Janja no Alvorada tem R$ 8,9 milhões da Lei Rouanet",
-   "nicho": "POLÍTICA",
-   "manchete": "NATAL DE JANJA NO ALVORADA TEM R$ 8,9 MILHÕES DA LEI ROUANET, SENDO R$ 5 MILHÕES DA PETROBRAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-15 22:18"
-  },
-  {
    "titulo": "Alcolumbre sinaliza votação a toque de caixa da PEC do fim da reeleição e pede entendimento entre líderes",
    "nicho": "PLANTÃO",
    "manchete": "SENADO DEVE VOTAR NESTA SEMANA PEC QUE ACABA COM A REELEIÇÃO PARA O EXECUTIVO, SINALIZA ALCOLUMBRE",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA LANÇAM ATAQUE A CUBA DE FORA DO ESPAÇO AÉREO CUBANO, NAS \"HORAS MAIS ESCURAS\", SEGUNDO TVS",
    "fonte": "Poder360",
    "quando": "2026-12-29 13:48"
+  },
+  {
+   "titulo": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+   "nicho": "ECONOMIA",
+   "manchete": "DESEMPREGO CAI PARA 5%, A MENOR TAXA DA SÉRIE HISTÓRICA, MAS AINDA DEIXA 5,5 MILHÕES DE BRASILEIROS SEM TRABALHO",
+   "fonte": "g1",
+   "quando": "2026-12-29 14:17"
   }
  ]
 }
