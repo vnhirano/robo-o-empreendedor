@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ANÁLISE:divida",
-   "nicho": "ANÁLISE",
-   "manchete": "DÍVIDA BRUTA DO GOVERNO SOBE PARA 83,3% DO PIB EM OUT/2026, CONTRA 71,7% EM DEZ/2022, ANTES DO GOVERNO LULA 3: +11,6 PONTOS",
-   "fonte": "Banco Central",
-   "quando": "2026-12-16 12:11"
-  },
-  {
    "titulo": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
    "nicho": "GEOPOLÍTICA",
    "manchete": "REINO UNIDO ACUSA A RÚSSIA DE CIBERATAQUE CONTRA O SETOR DE ENERGIA E PROMETE RESPOSTA 'ROBUSTA'",
@@ -3499,6 +3492,13 @@
    "manchete": "IA VAI FICAR MAIS BARATA PARA USAR E MAIS CARA PARA CONSTRUIR EM 2027, PREVEEM INVESTIDORES E FUNDADORES DO SETOR",
    "fonte": "TechCrunch",
    "quando": "2026-12-29 19:48"
+  },
+  {
+   "titulo": "Relatório da PF diz que extradição de espião russo preso no Brasil foi ‘exfiltração’ de agente a serviço da Rússia",
+   "nicho": "POLÍTICA",
+   "manchete": "RELATÓRIO DA PF DIZ QUE EXTRADIÇÃO DE ESPIÃO RUSSO PRESO NO BRASIL FOI 'EXFILTRAÇÃO' DE AGENTE A SERVIÇO DA RÚSSIA",
+   "fonte": "g1",
+   "quando": "2026-12-29 20:18"
   }
  ]
 }
