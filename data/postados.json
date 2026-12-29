@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-   "nicho": "PLANTÃO",
-   "manchete": "DOW JONES CAI 600 PONTOS APÓS NOVA TENTATIVA DE RECUPERAÇÃO FRACASSAR, E AÇÕES DA NVIDIA ATINGEM NOVA MÍNIMA DO ANO",
-   "fonte": "CNBC",
-   "quando": "2026-12-15 18:17"
-  },
-  {
    "titulo": "Pé-de-Meia, Farmácia Popular, saúde indígena e PAC: onde o governo propôs reduzir orçamento em 2027",
    "nicho": "EM ALTA",
    "manchete": "GOVERNO LULA PROPÕE REDUZIR ORÇAMENTO DE 2027 EM PÉ-DE-MEIA, FARMÁCIA POPULAR, SAÚDE INDÍGENA E PAC",
@@ -3499,6 +3492,13 @@
    "manchete": "LICENÇA-PATERNIDADE DE 10 DIAS COMEÇA A VALER NESTA SEXTA E PODE CHEGAR A 20 DIAS",
    "fonte": "g1",
    "quando": "2026-12-29 10:17"
+  },
+  {
+   "titulo": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+   "nicho": "PLANTÃO",
+   "manchete": "PETRÓLEO SOBE APÓS ATAQUES A NAVIOS-TANQUE NO ESTREITO DE ORMUZ, BRENT VOLTA A PASSAR DE US$ 91 E BARRIL ACUMULA ALTA DE 40% NO ANO",
+   "fonte": "Reuters",
+   "quando": "2026-12-29 10:47"
   }
  ]
 }
