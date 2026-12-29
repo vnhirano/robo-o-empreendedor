@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Diálogo cita aval de Moraes para Viviane atuar em ação de Vorcaro",
-   "nicho": "POLÍTICA",
-   "manchete": "DIÁLOGO CITA AVAL DE MORAES PARA VIVIANE ATUAR EM AÇÃO DE VORCARO, E FÁBIO FARIA DISSE TER DÚVIDAS SOBRE A AUTORIZAÇÃO",
-   "fonte": "Poder360",
-   "quando": "2026-12-15 15:32"
-  },
-  {
    "titulo": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
    "nicho": "ECONOMIA",
    "manchete": "CNI PREVÊ QUEDA DE 1,7% NA INDÚSTRIA DE TRANSFORMAÇÃO EM 2027, O SEGUNDO TOMBO SEGUIDO DO SETOR",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP CHAMA O FED DE 'MAIOR INIMIGO DA AMÉRICA', MAS WALL STREET IGNORA OS ATAQUES DO PRESIDENTE AO BANCO CENTRAL DOS EUA",
    "fonte": "MarketWatch",
    "quando": "2026-12-28 23:48"
+  },
+  {
+   "titulo": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "nicho": "IA",
+   "manchete": "IA AINDA NÃO TROUXE APOCALIPSE DE EMPREGOS, MAS JÁ ESTÁ APERTANDO OS PROGRAMADORES JÚNIORES",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-29 00:17"
   }
  ]
 }
