@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-   "nicho": "PLANTÃO",
-   "manchete": "GOVERNO FEDERAL SANCIONA LEI QUE TAXA BIG TECHS, AUMENTA IMPOSTO SOBRE BANCOS E ACABA COM ISENÇÃO DE INVESTIMENTOS",
-   "fonte": "G1",
-   "quando": "2026-12-16 13:32"
-  },
-  {
    "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
    "nicho": "ECONOMIA",
    "manchete": "GOVERNO LANÇA PLATAFORMA PARA EXPLICAR O FIM DA 6X1 E A ESCALA 5X2 QUE EMPRESAS TERÃO QUE CUMPRIR",
@@ -3499,6 +3492,13 @@
    "manchete": "CONTAS DO GOVERNO LULA FECHAM NOVEMBRO COM DÉFICIT PRIMÁRIO DE R$ 9,06 BILHÕES, MESMO COM O MELHOR RESULTADO PARA O MÊS EM DOIS ANOS",
    "fonte": "g1",
    "quando": "2026-12-29 21:33"
+  },
+  {
+   "titulo": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO LULA PEDE APLICAÇÃO DA LEI DA RECIPROCIDADE CONTRA A EUROPA E ENTRA EM DISPUTA COMERCIAL COM O BLOCO",
+   "fonte": "Poder360",
+   "quando": "2026-12-29 21:48"
   }
  ]
 }
