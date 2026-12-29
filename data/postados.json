@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "G20 adopts ‘Doral Declaration’ without Brazil as China backs text after US spat",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "G20 ADOTA 'DECLARAÇÃO DE DORAL' SEM O BRASIL, APÓS ATRITO COM OS EUA, E CHINA APOIA O TEXTO",
-   "fonte": "South China Morning Post",
-   "quando": "2026-12-15 20:48"
-  },
-  {
    "titulo": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
    "nicho": "ECONOMIA",
    "manchete": "STF FORMA MAIORIA PARA MANTER REGRAS DA ESCALA 5X2 APROVADAS PELO CONGRESSO, E EMPRESAS TERÃO QUE SE ADAPTAR",
@@ -3499,6 +3492,13 @@
    "manchete": "APOIADORES DE MARCO RUBIO VEEM OPORTUNIDADE PARA 2028 EM MEIO ÀS DIFICULDADES DE JD VANCE",
    "fonte": "Estadão",
    "quando": "2026-12-29 12:48"
+  },
+  {
+   "titulo": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+   "nicho": "ECONOMIA",
+   "manchete": "IGP-M FECHA 2026 EM ALTA DE 6,73%, REVERTENDO QUEDA DE 1,05% EM 2025, E ALUGUEL PODE SUBIR",
+   "fonte": "g1",
+   "quando": "2026-12-29 13:04"
   }
  ]
 }
