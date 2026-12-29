@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dino barra diplomação de Deltan Dallagnol ao Senado até TSE decidir se ele é elegível",
-   "nicho": "EM ALTA",
-   "manchete": "DINO BARRA DIPLOMAÇÃO DE DELTAN DALLAGNOL AO SENADO ATÉ O TSE DECIDIR SE ELE É ELEGÍVEL",
-   "fonte": "Estadão",
-   "quando": "2026-12-16 15:17"
-  },
-  {
    "titulo": "STF valida Lei da Dosimetria por 8 a 2; Fachin e Fux divergem",
    "nicho": "POLÍTICA",
    "manchete": "STF VALIDA LEI DA DOSIMETRIA POR 8 A 2 E BOLSONARO PODE SER BENEFICIADO; FACHIN E FUX DIVERGEM",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA ESCOLHE MARCO AURÉLIO CARVALHO PARA O MINISTÉRIO DA JUSTIÇA E COMUNICA A DECISÃO AO ATUAL MINISTRO",
    "fonte": "Poder360",
    "quando": "2026-12-29 23:17"
+  },
+  {
+   "titulo": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos",
+   "nicho": "MERCADO",
+   "manchete": "IBOVESPA SOBE 0,74% E FECHA EM 168.224,93 PONTOS NO PENÚLTIMO PREGÃO DE 2026, COM DÓLAR DE LADO",
+   "fonte": "Money Times",
+   "quando": "2026-12-29 23:33"
   }
  ]
 }
