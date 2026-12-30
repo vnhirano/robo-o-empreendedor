@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Alta de impostos e redução da jornada ameaçam empregos em 2027, diz CNI",
-   "nicho": "POLÍTICA",
-   "manchete": "CNI ALERTA: ALTA DE IMPOSTOS E REDUÇÃO DA JORNADA AMEAÇAM EMPREGOS EM 2027",
-   "fonte": "Band",
-   "quando": "2026-12-16 23:17"
-  },
-  {
    "titulo": "BREAKING: Raízen troca comando, encerrando um turnaround épico",
    "nicho": "PLANTÃO",
    "manchete": "RAÍZEN TROCA COMANDO APÓS HOMOLOGAR AUMENTO DE CAPITAL DE R$ 32,26 BILHÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "BRASIL FECHA 12,7 MIL EMPREGOS FORMAIS EM NOVEMBRO, O PIOR RESULTADO PARA O MÊS DESDE 2020",
    "fonte": "g1",
    "quando": "2026-12-30 14:18"
+  },
+  {
+   "titulo": "Vazamento em adutora da Sabesp pode afetar abastecimento em 7 cidades da Grande SP",
+   "nicho": "SÃO PAULO",
+   "manchete": "VAZAMENTO EM ADUTORA DA SABESP PODE AFETAR ABASTECIMENTO DE 7 CIDADES DA GRANDE SP",
+   "fonte": "UOL",
+   "quando": "2026-12-30 14:48"
   }
  ]
 }
