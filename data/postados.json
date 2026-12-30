@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Braga Netto e Anderson Torres pedem redução de pena ao STF",
-   "nicho": "POLÍTICA",
-   "manchete": "BRAGA NETTO E ANDERSON TORRES PEDEM REDUÇÃO DE PENA AO STF, UM DIA DEPOIS DE O TRIBUNAL VALIDAR A LEI DA DOSIMETRIA",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 14:18"
-  },
-  {
    "titulo": "Governo Lula torna permanente a Força Nacional do SUS",
    "nicho": "POLÍTICA",
    "manchete": "LULA SANCIONA E TORNA PERMANENTE A FORÇA NACIONAL DO SUS, ESTRUTURA CRIADA EM 2011 POR DECRETO PRESIDENCIAL PARA UMA EMERGÊNCIA",
@@ -3499,6 +3492,13 @@
    "manchete": "HUTIS DIZEM TER ATACADO QUATRO ALVOS DA ARÁBIA SAUDITA APÓS NAVIO-TANQUE ATINGIR REFINARIA DA ARAMCO",
    "fonte": "Reuters",
    "quando": "2026-12-30 23:17"
+  },
+  {
+   "titulo": "7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano",
+   "nicho": "NEGÓCIOS",
+   "manchete": "7 AÇÕES CAEM MAIS DE 40% EM 2026 E LIDERAM A BAIXA DO IBOVESPA NO ANO",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-30 23:33"
   }
  ]
 }
