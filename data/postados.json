@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bitcoin hoje: BTC cai abaixo de US$ 44 mil e mercado cripto enfrenta sequência de medo extremo",
-   "nicho": "CRIPTO",
-   "manchete": "BITCOIN CAI ABAIXO DE US$ 44 MIL E MERCADO CRIPTO ENTRA EM SEQUÊNCIA DE MEDO EXTREMO",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-16 16:17"
-  },
-  {
    "titulo": "EXCLUSIVO: CEO da Pernambucanas renuncia. Empresa deve abrir conversa com credores",
    "nicho": "PLANTÃO",
    "manchete": "CEO DA PERNAMBUCANAS RENUNCIA, E EMPRESA DEVE ABRIR CONVERSA COM CREDORES",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP REÚNE LÍDERES DAS AMÉRICAS EM MAR-A-LAGO APÓS ATAQUE A CUBA: 6 PRESIDENTES E PRIMEIROS-MINISTROS CONFIRMAM PRESENÇA NO JANTAR DO ESCUDO DAS AMÉRICAS",
    "fonte": "Poder360",
    "quando": "2026-12-30 00:18"
+  },
+  {
+   "titulo": "Petróleo fecha em queda de 1% com tensões no Oriente Médio",
+   "nicho": "MERCADO",
+   "manchete": "PETRÓLEO FECHA EM QUEDA DE 1% EM MEIO A TENSÕES NO ORIENTE MÉDIO, COM IRÃ REJEITANDO NEGOCIAR DIRETAMENTE COM WASHINGTON",
+   "fonte": "Money Times",
+   "quando": "2026-12-30 00:47"
   }
  ]
 }
