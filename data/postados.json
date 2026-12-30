@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
-   "nicho": "ECONOMIA",
-   "manchete": "CADE APROVA COMPRA DA MEDLEY PELA DONA DA EMS, MAS EXIGE VENDA DE DOIS MEDICAMENTOS",
-   "fonte": "g1",
-   "quando": "2026-12-16 17:47"
-  },
-  {
    "titulo": "Em balanço, Tarcísio diz que não vai se acomodar após reeleição",
    "nicho": "POLÍTICA",
    "manchete": "TARCÍSIO DIZ QUE NÃO VAI SE ACOMODAR APÓS REELEIÇÃO, DEFENDE PRIVATIZAÇÕES, ADMITE PROBLEMAS NOS SERVIÇOS PÚBLICOS E APRESENTA PRIORIDADES PARA 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA DEFENDEM ATAQUE A CUBA NA ONU DEPOIS DE CRÍTICAS DE CHINA E RÚSSIA EM REUNIÃO DE EMERGÊNCIA",
    "fonte": "BBC",
    "quando": "2026-12-30 02:17"
+  },
+  {
+   "titulo": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "nicho": "CRIPTO",
+   "manchete": "STRATEGY COMPRA 2.500 BTC, MAS SUAS RESERVAS DE BITCOIN POR AÇÃO CAEM 5%, ENQUANTO GASTA US$ 1,17 BI EM RECOMPRA DE AÇÕES PREFERENCIAIS EM QUATRO SEMANAS",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-30 02:48"
   }
  ]
 }
