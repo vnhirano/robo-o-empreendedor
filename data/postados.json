@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Em balanço, Tarcísio diz que não vai se acomodar após reeleição",
-   "nicho": "POLÍTICA",
-   "manchete": "TARCÍSIO DIZ QUE NÃO VAI SE ACOMODAR APÓS REELEIÇÃO, DEFENDE PRIVATIZAÇÕES, ADMITE PROBLEMAS NOS SERVIÇOS PÚBLICOS E APRESENTA PRIORIDADES PARA 2027",
-   "fonte": "Poder360",
-   "quando": "2026-12-16 18:17"
-  },
-  {
    "titulo": "Câmara rejeita urgência para projeto que abre caminho para turbinar Fundo Partidário",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA REJEITA URGÊNCIA PARA PROJETO QUE TURBINA O FUNDO PARTIDÁRIO, DINHEIRO PÚBLICO QUE SAI DO BOLSO DO CONTRIBUINTE",
@@ -3499,6 +3492,13 @@
    "manchete": "STRATEGY COMPRA 2.500 BTC, MAS SUAS RESERVAS DE BITCOIN POR AÇÃO CAEM 5%, ENQUANTO GASTA US$ 1,17 BI EM RECOMPRA DE AÇÕES PREFERENCIAIS EM QUATRO SEMANAS",
    "fonte": "Cointelegraph",
    "quando": "2026-12-30 02:48"
+  },
+  {
+   "titulo": "Arcabouço fiscal chega a 2027 sem conter dívida e com Orçamento pressionado",
+   "nicho": "POLÍTICA",
+   "manchete": "ARCABOUÇO FISCAL DO GOVERNO LULA CHEGA A 2027 SEM CONTER A DÍVIDA E COM ORÇAMENTO PRESSIONADO",
+   "fonte": "InfoMoney",
+   "quando": "2026-12-30 10:17"
   }
  ]
 }
