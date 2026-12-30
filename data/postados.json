@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "T-Cross na cola da Strada e BYD Atto 2 perto do top 10: os mais vendidos na 1ª quinzena de dezembro",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "MERCADO AUTOMOTIVO CRESCE MAIS DE 40% NAS ÚLTIMAS SEMANAS E VW FICA À FRENTE DA FIAT; T-CROSS ESTÁ NA COLA DA STRADA",
-   "fonte": "Motor1",
-   "quando": "2026-12-16 20:18"
-  },
-  {
    "titulo": "Produção de motos volta ao patamar de 2 milhões no ano",
    "nicho": "AUTOMOTIVO",
    "manchete": "PRODUÇÃO DE MOTOS VOLTA AO PATAMAR DE 2 MILHÕES NO ANO: FÁBRICAS DE MANAUS MONTARAM 2.010.978 UNIDADES ATÉ NOVEMBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "CARRO PODE FICAR MAIS CARO EM 2027 COM A CHEGADA DE NOVOS IMPOSTOS, E GOVERNO ADIA TAXA QUE PODERIA INVIABILIZAR MARCAS IMPORTADAS",
    "fonte": "UOL",
    "quando": "2026-12-30 11:48"
+  },
+  {
+   "titulo": "Retrospectiva 2026: Bitcoin (BTC) despenca quase 45%, criptomoedas acumulam perdas e mercado tem poucos vencedores no ano",
+   "nicho": "MERCADO",
+   "manchete": "BITCOIN DESPENCA QUASE 45% EM 2026, E CRIPTOMOEDAS ACUMULAM PERDAS COM POUCOS VENCEDORES NO ANO",
+   "fonte": "Money Times",
+   "quando": "2026-12-30 12:03"
   }
  ]
 }
