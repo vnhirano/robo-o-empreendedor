@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmara rejeita urgência para projeto que abre caminho para turbinar Fundo Partidário",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA REJEITA URGÊNCIA PARA PROJETO QUE TURBINA O FUNDO PARTIDÁRIO, DINHEIRO PÚBLICO QUE SAI DO BOLSO DO CONTRIBUINTE",
-   "fonte": "g1",
-   "quando": "2026-12-16 18:48"
-  },
-  {
    "titulo": "ANÁLISE:inflacao",
    "nicho": "ANÁLISE",
    "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ABAIXO DOS 5,79% DE DEZ/2022 E LONGE DOS 12,13% DE ABR/2022",
@@ -3499,6 +3492,13 @@
    "manchete": "ARCABOUÇO FISCAL DO GOVERNO LULA CHEGA A 2027 SEM CONTER A DÍVIDA E COM ORÇAMENTO PRESSIONADO",
    "fonte": "InfoMoney",
    "quando": "2026-12-30 10:17"
+  },
+  {
+   "titulo": "Saiba quais são todos os ministros já confirmados para o Lula 4",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA 4 VAI TER O MAIOR NÚMERO DE MINISTROS DA HISTÓRIA, E A LISTA COMPLETA SÓ SERÁ ANUNCIADA DEPOIS DO ANO NOVO",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 10:47"
   }
  ]
 }
