@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "BREAKING: Raízen troca comando, encerrando um turnaround épico",
-   "nicho": "PLANTÃO",
-   "manchete": "RAÍZEN TROCA COMANDO APÓS HOMOLOGAR AUMENTO DE CAPITAL DE R$ 32,26 BILHÕES",
-   "fonte": "Brazil Journal",
-   "quando": "2026-12-16 23:47"
-  },
-  {
    "titulo": "Na UTI, BRB busca solução política para salvar o banco da liquidação",
    "nicho": "PLANTÃO",
    "manchete": "GOVERNO LULA VÊ RISCOS EM AJUDA AO BRB, MAS AVALIA SOCORRO EM TROCA DE APOIO POLÍTICO, E FAZENDA BARRA FEDERALIZAÇÃO DO BANCO",
@@ -3499,6 +3492,13 @@
    "manchete": "VAZAMENTO EM ADUTORA DA SABESP PODE AFETAR ABASTECIMENTO DE 7 CIDADES DA GRANDE SP",
    "fonte": "UOL",
    "quando": "2026-12-30 14:48"
+  },
+  {
+   "titulo": "UE passa a aplicar lei antidesmatamento; saiba o que muda para o Brasil",
+   "nicho": "POLÍTICA",
+   "manchete": "UE PASSA A APLICAR LEI ANTIDESMATAMENTO E EXIGE RASTREABILIDADE DE PRODUTOS AGRÍCOLAS E FLORESTAIS QUE O BRASIL VENDE AO BLOCO",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 15:17"
   }
  ]
 }
