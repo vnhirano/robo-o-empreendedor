@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "PT leva 3 casos contra Quaquá à Comissão de Ética do partido",
-   "nicho": "POLÍTICA",
-   "manchete": "PT LEVA 3 CASOS CONTRA QUAQUÁ À COMISSÃO DE ÉTICA DO PARTIDO, POR FALAS SOBRE O CASO MARIELLE E FOTO COM PAZUELLO",
-   "fonte": "Poder360",
-   "quando": "2026-12-16 19:48"
-  },
-  {
    "titulo": "T-Cross na cola da Strada e BYD Atto 2 perto do top 10: os mais vendidos na 1ª quinzena de dezembro",
    "nicho": "AUTOMOTIVO",
    "manchete": "MERCADO AUTOMOTIVO CRESCE MAIS DE 40% NAS ÚLTIMAS SEMANAS E VW FICA À FRENTE DA FIAT; T-CROSS ESTÁ NA COLA DA STRADA",
@@ -3499,6 +3492,13 @@
    "manchete": "BOULOS CONCENTRA 2/3 DO ENGAJAMENTO DIGITAL DOS MINISTROS EM 2026: 83,3 MILHÕES DE INTERAÇÕES, MAIS QUE OS OUTROS 29 MINISTROS SOMADOS",
    "fonte": "Poder360",
    "quando": "2026-12-30 11:17"
+  },
+  {
+   "titulo": "Paula Gama: Carro vai ficar mais caro em 2027? O que muda com chegada de novos impostos",
+   "nicho": "PLANTÃO",
+   "manchete": "CARRO PODE FICAR MAIS CARO EM 2027 COM A CHEGADA DE NOVOS IMPOSTOS, E GOVERNO ADIA TAXA QUE PODERIA INVIABILIZAR MARCAS IMPORTADAS",
+   "fonte": "UOL",
+   "quando": "2026-12-30 11:48"
   }
  ]
 }
