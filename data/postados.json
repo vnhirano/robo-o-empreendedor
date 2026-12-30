@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dados de chaves PIX são expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
-   "nicho": "ECONOMIA",
-   "manchete": "DADOS DE CHAVES PIX SÃO EXPOSTOS EM SISTEMA DO MINISTÉRIO PÚBLICO DO PARANÁ; BC DIZ QUE SENHAS E SALDOS NÃO FORAM AFETADOS",
-   "fonte": "g1",
-   "quando": "2026-12-16 17:17"
-  },
-  {
    "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
    "nicho": "ECONOMIA",
    "manchete": "CADE APROVA COMPRA DA MEDLEY PELA DONA DA EMS, MAS EXIGE VENDA DE DOIS MEDICAMENTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "TESOURO ESTIMA DÉFICIT DE 0,5% DO PIB DO GOVERNO LULA EM 2026, MAS DIZ QUE O RESULTADO FICA DENTRO DA MARGEM DE TOLERÂNCIA DA META FISCAL",
    "fonte": "Poder360",
    "quando": "2026-12-30 01:48"
+  },
+  {
+   "titulo": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA DEFENDEM ATAQUE A CUBA NA ONU DEPOIS DE CRÍTICAS DE CHINA E RÚSSIA EM REUNIÃO DE EMERGÊNCIA",
+   "fonte": "BBC",
+   "quando": "2026-12-30 02:17"
   }
  ]
 }
