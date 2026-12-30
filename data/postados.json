@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Gilmar critica “guerra de liminares” em meio à escalada de conflitos no STF",
-   "nicho": "EM ALTA",
-   "manchete": "GILMAR CRITICA \"GUERRA DE LIMINARES\" EM MEIO À ESCALADA DE CONFLITOS NO STF",
-   "fonte": "Gazeta do Povo",
-   "quando": "2026-12-17 00:17"
-  },
-  {
    "titulo": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA APROVA PROJETO QUE PROÍBE BANCOS DE RECUSAREM CONTA E CRÉDITO A POLÍTICOS, INCLUSIVE INVESTIGADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "PT VAI AVALIAR PROCESSO DISCIPLINAR CONTRA DEPUTADO ELEITO PELO PARANÁ APÓS DEFENDER J.K. ROWLING",
    "fonte": "g1",
    "quando": "2026-12-30 15:47"
+  },
+  {
+   "titulo": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO LULA CASSA APOSENTADORIA DE R$ 23 MIL DE SILVINEI VASQUES, EX-DIRETOR DA PRF NA GESTÃO BOLSONARO CONDENADO PELO STF",
+   "fonte": "g1",
+   "quando": "2026-12-30 16:17"
   }
  ]
 }
