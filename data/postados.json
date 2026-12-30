@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-   "nicho": "MERCADO",
-   "manchete": "S&P 500 ENCAMINHA-SE PARA PERDAS EM CADA UM DOS ÚLTIMOS QUATRO MESES DO ANO, PELA PRIMEIRA VEZ DESDE 1941",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-16 21:47"
-  },
-  {
    "titulo": "Muse, da Meta, vai conversar por voz em português e reagir em tempo real",
    "nicho": "IA",
    "manchete": "META LANÇA MUSE, ASSISTENTE DE IA QUE CONVERSA POR VOZ EM PORTUGUÊS, COM 19 VOZES DISPONÍVEIS",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA BRUTA DO BRASIL VAI A 83,6% DO PIB EM NOVEMBRO, SEGUNDO O BANCO CENTRAL",
    "fonte": "UOL Economia",
    "quando": "2026-12-30 13:17"
+  },
+  {
+   "titulo": "Aegea recebe investimento indireto de R$ 1,5 bilhão e aprova cisão de negócio de resíduos",
+   "nicho": "MERCADO",
+   "manchete": "AEGEA SANEAMENTO RECEBE R$ 1,5 BILHÃO EM INVESTIMENTO INDIRETO DO BRADESCO E DA PERFIN INFRA E APROVA CISÃO DO NEGÓCIO DE RESÍDUOS SÓLIDOS",
+   "fonte": "Money Times",
+   "quando": "2026-12-30 13:33"
   }
  ]
 }
