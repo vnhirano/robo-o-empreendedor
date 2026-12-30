@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ANÁLISE:inflacao",
-   "nicho": "ANÁLISE",
-   "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ABAIXO DOS 5,79% DE DEZ/2022 E LONGE DOS 12,13% DE ABR/2022",
-   "fonte": "Banco Central",
-   "quando": "2026-12-16 19:17"
-  },
-  {
    "titulo": "PT leva 3 casos contra Quaquá à Comissão de Ética do partido",
    "nicho": "POLÍTICA",
    "manchete": "PT LEVA 3 CASOS CONTRA QUAQUÁ À COMISSÃO DE ÉTICA DO PARTIDO, POR FALAS SOBRE O CASO MARIELLE E FOTO COM PAZUELLO",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA 4 VAI TER O MAIOR NÚMERO DE MINISTROS DA HISTÓRIA, E A LISTA COMPLETA SÓ SERÁ ANUNCIADA DEPOIS DO ANO NOVO",
    "fonte": "Poder360",
    "quando": "2026-12-30 10:47"
+  },
+  {
+   "titulo": "Boulos concentra ⅔ do engajamento digital dos ministros em 2026",
+   "nicho": "POLÍTICA",
+   "manchete": "BOULOS CONCENTRA 2/3 DO ENGAJAMENTO DIGITAL DOS MINISTROS EM 2026: 83,3 MILHÕES DE INTERAÇÕES, MAIS QUE OS OUTROS 29 MINISTROS SOMADOS",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 11:17"
   }
  ]
 }
