@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Reino Unido anuncia taxa de 150 libras por ano a todas as famílias para financiar a BBC",
-   "nicho": "ECONOMIA",
-   "manchete": "REINO UNIDO VAI COBRAR TAXA OBRIGATÓRIA DE 150 LIBRAS POR ANO DE TODAS AS FAMÍLIAS PARA FINANCIAR A BBC",
-   "fonte": "g1",
-   "quando": "2026-12-16 17:04"
-  },
-  {
    "titulo": "Dados de chaves PIX são expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
    "nicho": "ECONOMIA",
    "manchete": "DADOS DE CHAVES PIX SÃO EXPOSTOS EM SISTEMA DO MINISTÉRIO PÚBLICO DO PARANÁ; BC DIZ QUE SENHAS E SALDOS NÃO FORAM AFETADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA PRENDEM EMPRESÁRIO COM SUPOSTOS LAÇOS COM MADURO, ACUSADO DE SUBORNO PARA CONQUISTAR CONTRATOS DURANTE O GOVERNO DO DITADOR VENEZUELANO",
    "fonte": "Al Jazeera",
    "quando": "2026-12-30 01:17"
+  },
+  {
+   "titulo": "Tesouro estima em 0,5% do PIB o deficit do governo Lula em 2026",
+   "nicho": "POLÍTICA",
+   "manchete": "TESOURO ESTIMA DÉFICIT DE 0,5% DO PIB DO GOVERNO LULA EM 2026, MAS DIZ QUE O RESULTADO FICA DENTRO DA MARGEM DE TOLERÂNCIA DA META FISCAL",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 01:48"
   }
  ]
 }
