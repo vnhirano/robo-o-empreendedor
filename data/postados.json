@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dólar hoje cai a R$ 5,723 e acompanha queda da moeda no exterior",
-   "nicho": "MERCADO",
-   "manchete": "DÓLAR CAI PARA R$ 5,723 E ACOMPANHA QUEDA DA MOEDA NO EXTERIOR",
-   "fonte": "ISTOÉ DINHEIRO",
-   "quando": "2026-12-17 12:48"
-  },
-  {
    "titulo": "ANÁLISE:alimentos",
    "nicho": "ANÁLISE",
    "manchete": "ALIMENTOS E BEBIDAS SOBEM PARA 7,5% EM 12 MESES EM NOV/2026, ANTE 3,9% EM NOV/2025",
@@ -3499,6 +3492,13 @@
    "manchete": "PRESIDENTE DA COLÔMBIA ACUSA CUBA DE APOIAR GRUPO POR TRÁS DE ATAQUES COM DRONES QUE MATARAM 3 SOLDADOS",
    "fonte": "Al Jazeera",
    "quando": "2026-12-30 21:47"
+  },
+  {
+   "titulo": "MP das Loterias não vale para Mega da Virada e prêmio pode chegar a R$ 1 bi",
+   "nicho": "PLANTÃO",
+   "manchete": "MP DAS LOTERIAS NÃO VALE PARA A MEGA DA VIRADA, E PRÊMIO PODE CHEGAR A R$ 1 BILHÃO",
+   "fonte": "UOL Notícias",
+   "quando": "2026-12-30 22:17"
   }
  ]
 }
