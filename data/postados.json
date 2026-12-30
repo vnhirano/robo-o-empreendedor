@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Defesa de Anderson Torres pede redução de pena de 24 para 13 anos após decisão do STF sobre Lei da Dosimetria",
-   "nicho": "POLÍTICA",
-   "manchete": "DEFESA DE ANDERSON TORRES PEDE AO STF REDUZIR PENA DE 24 PARA 13 ANOS, APÓS DECISÃO SOBRE A LEI DA DOSIMETRIA",
-   "fonte": "g1",
-   "quando": "2026-12-16 15:47"
-  },
-  {
    "titulo": "Bitcoin hoje: BTC cai abaixo de US$ 44 mil e mercado cripto enfrenta sequência de medo extremo",
    "nicho": "CRIPTO",
    "manchete": "BITCOIN CAI ABAIXO DE US$ 44 MIL E MERCADO CRIPTO ENTRA EM SEQUÊNCIA DE MEDO EXTREMO",
@@ -3499,6 +3492,13 @@
    "manchete": "DOW JONES E S&P 500 REGISTRAM SEUS PRIMEIROS 'DEATH CROSS' DESDE ABRIL DE 2025, SINAL TÉCNICO DE QUEDA NO MERCADO AMERICANO",
    "fonte": "MarketWatch",
    "quando": "2026-12-29 23:48"
+  },
+  {
+   "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP REÚNE LÍDERES DAS AMÉRICAS EM MAR-A-LAGO APÓS ATAQUE A CUBA: 6 PRESIDENTES E PRIMEIROS-MINISTROS CONFIRMAM PRESENÇA NO JANTAR DO ESCUDO DAS AMÉRICAS",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 00:18"
   }
  ]
 }
