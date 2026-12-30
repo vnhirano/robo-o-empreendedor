@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Flávio Dino abre caminho para cassar chapa de senador do Maranhão",
-   "nicho": "POLÍTICA",
-   "manchete": "DINO SUSPENDE DIPLOMAÇÃO DO 1º SUPLENTE DE SENADOR DO NOVO E ABRE CAMINHO PARA CASSAR CHAPA NO MARANHÃO",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 10:17"
-  },
-  {
    "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
    "nicho": "POLÍTICA",
    "manchete": "STF VAI DECIDIR NESTA QUINTA SE A REFORMA TRIBUTÁRIA COMEÇA EM 2027, NO PLENÁRIO DA CORTE",
@@ -3499,6 +3492,13 @@
    "manchete": "DÍVIDA FEDERAL COM JUROS VARIÁVEIS BATE RECORDE DE R$ 5 TRILHÕES, E O GOVERNO LULA FICA REFÉM DA SELIC",
    "fonte": "Poder360",
    "quando": "2026-12-30 19:48"
+  },
+  {
+   "titulo": "Trump decide enviar representante para posse de Lula",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP DECIDE ENVIAR REPRESENTANTE PARA A POSSE DE LULA, EM 5 DE JANEIRO: JUAN PABLO SEGURA, SECRETÁRIO ADJUNTO PARA O HEMISFÉRIO OCIDENTAL",
+   "fonte": "g1",
+   "quando": "2026-12-30 20:18"
   }
  ]
 }
