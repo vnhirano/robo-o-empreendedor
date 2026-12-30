@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
-   "nicho": "POLÍTICA",
-   "manchete": "NUNES MARQUES LEVA AO PLENÁRIO DO TSE NA QUINTA A VALIDADE DO REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, A PEDIDO DO PRESIDENTE DO STF",
-   "fonte": "g1",
-   "quando": "2026-12-17 02:47"
-  },
-  {
    "titulo": "Flávio Dino abre caminho para cassar chapa de senador do Maranhão",
    "nicho": "POLÍTICA",
    "manchete": "DINO SUSPENDE DIPLOMAÇÃO DO 1º SUPLENTE DE SENADOR DO NOVO E ABRE CAMINHO PARA CASSAR CHAPA NO MARANHÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "RENDIMENTO DO TÍTULO DO TESOURO AMERICANO DE 10 ANOS CAMINHA PARA FECHAR 2026 ACIMA DE 5%, PELA PRIMEIRA VEZ DESDE 2001",
    "fonte": "MarketWatch",
    "quando": "2026-12-30 19:17"
+  },
+  {
+   "titulo": "Dívida federal com juros variáveis bate recorde de R$ 5 trilhões",
+   "nicho": "POLÍTICA",
+   "manchete": "DÍVIDA FEDERAL COM JUROS VARIÁVEIS BATE RECORDE DE R$ 5 TRILHÕES, E O GOVERNO LULA FICA REFÉM DA SELIC",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 19:48"
   }
  ]
 }
