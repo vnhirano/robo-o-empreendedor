@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo Lula torna permanente a Força Nacional do SUS",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA SANCIONA E TORNA PERMANENTE A FORÇA NACIONAL DO SUS, ESTRUTURA CRIADA EM 2011 POR DECRETO PRESIDENCIAL PARA UMA EMERGÊNCIA",
-   "fonte": "g1",
-   "quando": "2026-12-17 14:48"
-  },
-  {
    "titulo": "Banco Central não descarta risco de recessão na economia",
    "nicho": "ECONOMIA",
    "manchete": "BANCO CENTRAL NÃO DESCARTA RECESSÃO NO FIM DE 2026 OU INÍCIO DE 2027 E PREVÊ, NO MÍNIMO, DESACELERAÇÃO \"BASTANTE GRANDE\" DA ECONOMIA",
@@ -3499,6 +3492,13 @@
    "manchete": "7 AÇÕES CAEM MAIS DE 40% EM 2026 E LIDERAM A BAIXA DO IBOVESPA NO ANO",
    "fonte": "InfoMoney",
    "quando": "2026-12-30 23:33"
+  },
+  {
+   "titulo": "Novo ministro da Justiça, Marco Aurélio de Carvalho é alvo de resistência no Congresso e STF",
+   "nicho": "EM ALTA",
+   "manchete": "NOVO MINISTRO DA JUSTIÇA DE LULA, MARCO AURÉLIO DE CARVALHO, ENFRENTA RESISTÊNCIA NO CONGRESSO E NO STF",
+   "fonte": "CBN",
+   "quando": "2026-12-30 23:47"
   }
  ]
 }
