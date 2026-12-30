@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Produção de motos volta ao patamar de 2 milhões no ano",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "PRODUÇÃO DE MOTOS VOLTA AO PATAMAR DE 2 MILHÕES NO ANO: FÁBRICAS DE MANAUS MONTARAM 2.010.978 UNIDADES ATÉ NOVEMBRO",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-16 20:47"
-  },
-  {
    "titulo": "Motta diz que redução da maioridade penal e criminalização da misoginia não serão votados em 2026",
    "nicho": "EM ALTA",
    "manchete": "HUGO MOTTA DIZ QUE REDUÇÃO DA MAIORIDADE PENAL NÃO SERÁ VOTADA EM 2026, E CRIMINALIZAÇÃO DA MISOGINIA TAMBÉM FICA DE FORA",
@@ -3499,6 +3492,13 @@
    "manchete": "BITCOIN DESPENCA QUASE 45% EM 2026, E CRIPTOMOEDAS ACUMULAM PERDAS COM POUCOS VENCEDORES NO ANO",
    "fonte": "Money Times",
    "quando": "2026-12-30 12:03"
+  },
+  {
+   "titulo": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "TESLA DEVE ENCERRAR QUEDA DE ENTREGAS COM GANHO NA EUROPA, ENQUANTO VENDAS NA CHINA E NOS EUA RECUAM",
+   "fonte": "Reuters",
+   "quando": "2026-12-30 12:17"
   }
  ]
 }
