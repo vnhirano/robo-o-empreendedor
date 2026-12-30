@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ANÁLISE:alimentos",
-   "nicho": "ANÁLISE",
-   "manchete": "ALIMENTOS E BEBIDAS SOBEM PARA 7,5% EM 12 MESES EM NOV/2026, ANTE 3,9% EM NOV/2025",
-   "fonte": "Banco Central",
-   "quando": "2026-12-17 13:17"
-  },
-  {
    "titulo": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
    "nicho": "PLANTÃO",
    "manchete": "BANCO CENTRAL DECRETA LIQUIDAÇÃO DO BK BANK, FINTECH INVESTIGADA POR SUSPEITA DE LAVAGEM DE DINHEIRO PARA O PCC",
@@ -3499,6 +3492,13 @@
    "manchete": "MP DAS LOTERIAS NÃO VALE PARA A MEGA DA VIRADA, E PRÊMIO PODE CHEGAR A R$ 1 BILHÃO",
    "fonte": "UOL Notícias",
    "quando": "2026-12-30 22:17"
+  },
+  {
+   "titulo": "Lula anuncia 21 ministros e completa equipe de seu 4º mandato",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA ANUNCIA MAIS 21 MINISTROS E COMPLETA 4º MANDATO COM 41 NOMES A PARTIR DE 5 DE JANEIRO",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 22:33"
   }
  ]
 }
