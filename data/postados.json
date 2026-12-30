@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Na UTI, BRB busca solução política para salvar o banco da liquidação",
-   "nicho": "PLANTÃO",
-   "manchete": "GOVERNO LULA VÊ RISCOS EM AJUDA AO BRB, MAS AVALIA SOCORRO EM TROCA DE APOIO POLÍTICO, E FAZENDA BARRA FEDERALIZAÇÃO DO BANCO",
-   "fonte": "NeoFeed",
-   "quando": "2026-12-17 00:02"
-  },
-  {
    "titulo": "Gilmar critica “guerra de liminares” em meio à escalada de conflitos no STF",
    "nicho": "EM ALTA",
    "manchete": "GILMAR CRITICA \"GUERRA DE LIMINARES\" EM MEIO À ESCALADA DE CONFLITOS NO STF",
@@ -3499,6 +3492,13 @@
    "manchete": "UE PASSA A APLICAR LEI ANTIDESMATAMENTO E EXIGE RASTREABILIDADE DE PRODUTOS AGRÍCOLAS E FLORESTAIS QUE O BRASIL VENDE AO BLOCO",
    "fonte": "Poder360",
    "quando": "2026-12-30 15:17"
+  },
+  {
+   "titulo": "PT vai avaliar abertura de processo disciplinar contra deputado acusado de transfobia após defesa de J.K. Rowling",
+   "nicho": "POLÍTICA",
+   "manchete": "PT VAI AVALIAR PROCESSO DISCIPLINAR CONTRA DEPUTADO ELEITO PELO PARANÁ APÓS DEFENDER J.K. ROWLING",
+   "fonte": "g1",
+   "quando": "2026-12-30 15:47"
   }
  ]
 }
