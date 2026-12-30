@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula sugere Quaest para definir territórios ucranianos; Kiev rebate",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA SUGERE CONSULTA DO QUAEST PARA DEFINIR TERRITÓRIOS DA UCRÂNIA; KIEV REBATE E LEMBRA REFERENDO DE 1991",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 00:47"
-  },
-  {
    "titulo": "GDF pede a Fux suspensão de processo contra União no caso do BRB",
    "nicho": "EM ALTA",
    "manchete": "GDF PEDE A FUX SUSPENDER PROCESSO CONTRA A UNIÃO NO CASO DO BRB, EM MEIO À DISCUSSÃO SOBRE SOCORRO AO BANCO",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE RÚSSIA E UCRÂNIA VÃO TROCAR 1.404 PRISIONEIROS ANTES DO ANO NOVO",
    "fonte": "Poder360",
    "quando": "2026-12-30 16:47"
+  },
+  {
+   "titulo": "JPMorgan melhora projeções de Ebitda para JBS e MBRF em 2027 e cita ganhos com carne nos EUA",
+   "nicho": "MERCADO",
+   "manchete": "JPMORGAN ELEVA PROJEÇÕES DE EBITDA DA JBS E DA MBRF PARA 2027 E CITA GANHOS COM CARNE BOVINA NOS EUA",
+   "fonte": "Money Times",
+   "quando": "2026-12-30 17:17"
   }
  ]
 }
