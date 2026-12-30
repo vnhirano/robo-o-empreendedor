@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "The unfolding Jensen Huang scandal: a timeline",
-   "nicho": "IA",
-   "manchete": "ESCÂNDALO NA NVIDIA: CEO JENSEN HUANG RENUNCIA E DEPOIS É REINTEGRADO, E A LINHA DO TEMPO JÁ TEM VÁRIOS DESDOBRAMENTOS",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-16 22:48"
-  },
-  {
    "titulo": "Alta de impostos e redução da jornada ameaçam empregos em 2027, diz CNI",
    "nicho": "POLÍTICA",
    "manchete": "CNI ALERTA: ALTA DE IMPOSTOS E REDUÇÃO DA JORNADA AMEAÇAM EMPREGOS EM 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "GOOGLE CONFIRMA QUE HACKERS INVADIRAM SEUS SISTEMAS NO NATAL E ROUBARAM CÓDIGO DE DOIS MODELOS DE IA DA FAMÍLIA GEMINI",
    "fonte": "Canaltech",
    "quando": "2026-12-30 13:48"
+  },
+  {
+   "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+   "nicho": "POLÍTICA",
+   "manchete": "BRASIL FECHA 12,7 MIL EMPREGOS FORMAIS EM NOVEMBRO, O PIOR RESULTADO PARA O MÊS DESDE 2020",
+   "fonte": "g1",
+   "quando": "2026-12-30 14:18"
   }
  ]
 }
