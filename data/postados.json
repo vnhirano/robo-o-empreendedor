@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
-   "nicho": "PLANTÃO",
-   "manchete": "BANCO CENTRAL DECRETA LIQUIDAÇÃO DO BK BANK, FINTECH INVESTIGADA POR SUSPEITA DE LAVAGEM DE DINHEIRO PARA O PCC",
-   "fonte": "G1",
-   "quando": "2026-12-17 13:47"
-  },
-  {
    "titulo": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
    "nicho": "IA",
    "manchete": "ADOBE LIBERA CONFIGURAÇÃO PARA DESATIVAR TODOS OS RECURSOS DE IA GENERATIVA NO PHOTOSHOP E NO LIGHTROOM",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA ANUNCIA MAIS 21 MINISTROS E COMPLETA 4º MANDATO COM 41 NOMES A PARTIR DE 5 DE JANEIRO",
    "fonte": "Poder360",
    "quando": "2026-12-30 22:33"
+  },
+  {
+   "titulo": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "nicho": "CRIPTO",
+   "manchete": "TRUMP SANCIONA LEI QUE PROÍBE APOSTAS SOBRE GUERRA E MORTE NOS MERCADOS DE PREVISÃO DOS EUA",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-30 22:48"
   }
  ]
 }
