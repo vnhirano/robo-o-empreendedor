@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Artur Rodrigues: Câmara de SP aprova novos penduricalhos para procuradores",
-   "nicho": "EM ALTA",
-   "manchete": "CÂMARA DE SP APROVA NOVOS PENDURICALHOS PARA PROCURADORES",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-17 01:32"
-  },
-  {
    "titulo": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
    "nicho": "PLANTÃO",
    "manchete": "SENADO APROVA DESENROLA 3.0 COM R$ 15 BI PARA RENEGOCIAR DÍVIDAS, COM MUDANÇAS, E MP VOLTA À CÂMARA",
@@ -3499,6 +3492,13 @@
    "manchete": "IPTU DE SÃO PAULO VAI SUBIR 5% EM 2027, DEFINE A PREFEITURA",
    "fonte": "Metrópoles",
    "quando": "2026-12-30 17:48"
+  },
+  {
+   "titulo": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
+   "nicho": "ECONOMIA",
+   "manchete": "BRÁULIO BORGES DESISTE DO CARGO NA FAZENDA DO GOVERNO LULA, E FUTURO SECRETÁRIO ASSINA ARTIGO COM CRÍTICA À GESTÃO DILMA",
+   "fonte": "g1",
+   "quando": "2026-12-30 18:18"
   }
  ]
 }
