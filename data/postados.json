@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões emendas parlamentares",
-   "nicho": "POLÍTICA",
-   "manchete": "RELATOR DO ORÇAMENTO 2027 APRESENTA PARECER COM R$ 68,9 BILHÕES EM EMENDAS PARLAMENTARES",
-   "fonte": "Terra",
-   "quando": "2026-12-17 11:47"
-  },
-  {
    "titulo": "Senado dos EUA aprova proibição de importação de carros da China até 2042",
    "nicho": "EM ALTA",
    "manchete": "SENADO DOS EUA APROVA PROIBIÇÃO DE IMPORTAÇÃO DE CARROS DA CHINA ATÉ 2042",
@@ -3499,6 +3492,13 @@
    "manchete": "BOLSA DOS EUA CAI QUASE 500 PONTOS APÓS ATA DO FED INDICAR NOVAS ALTAS DE JUROS EM 2027",
    "fonte": "MarketWatch",
    "quando": "2026-12-30 21:17"
+  },
+  {
+   "titulo": "Cleitinho aciona TCU contra reajuste no auxílio-moradia do Senado",
+   "nicho": "EM ALTA",
+   "manchete": "CLEITINHO ACIONA TCU CONTRA REAJUSTE NO AUXÍLIO-MORADIA DO SENADO",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 21:32"
   }
  ]
 }
