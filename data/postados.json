@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Motiva (MOTV3) anuncia R$ 279 milhões em JCP",
-   "nicho": "MERCADO",
-   "manchete": "MOTIVA (MOTV3) APROVA R$ 279 MILHÕES EM JCP EM MEIO À TURBULÊNCIA NA CONCESSÃO DAS LINHAS 8-DIAMANTE E 9-ESMERALDA DE TRENS EM SÃO PAULO",
-   "fonte": "Money Times",
-   "quando": "2026-12-17 02:02"
-  },
-  {
    "titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA MUDA TEXTO APÓS PRESSÃO DO GOVERNO E CITA TAXAÇÃO DE BIG TECHS PARA COMPENSAR BENEFÍCIOS",
@@ -3499,6 +3492,13 @@
    "manchete": "MORAES DESCARTA LEI DA DOSIMETRIA E MANTÉM PENA DE BOLSONARO EM 27 ANOS E 3 MESES DE PRISÃO",
    "fonte": "CNN Brasil",
    "quando": "2026-12-30 18:47"
+  },
+  {
+   "titulo": "GPA fecha acordo que prevê desconto de 76% em dívidas federais de R$ 10,3 bi",
+   "nicho": "MERCADO",
+   "manchete": "GPA FECHA ACORDO COM A FAZENDA E CONSEGUE DESCONTO DE 75,9% EM DÍVIDAS E CONTINGÊNCIAS TRIBUTÁRIAS FEDERAIS DE R$ 10,3 BI",
+   "fonte": "Money Times",
+   "quando": "2026-12-30 19:02"
   }
  ]
 }
