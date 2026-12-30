@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
-   "nicho": "POLÍTICA",
-   "manchete": "STF VAI DECIDIR NESTA QUINTA SE A REFORMA TRIBUTÁRIA COMEÇA EM 2027, NO PLENÁRIO DA CORTE",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 10:47"
-  },
-  {
    "titulo": "Banco Central corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em sete anos, e prevê mais inflação",
    "nicho": "POLÍTICA",
    "manchete": "BC CORTA PARA 0,7% A PROJEÇÃO DE CRESCIMENTO DO PIB EM 2027, DE 1,4%, PIOR RESULTADO EM SETE ANOS, E PREVÊ MAIS INFLAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DECIDE ENVIAR REPRESENTANTE PARA A POSSE DE LULA, EM 5 DE JANEIRO: JUAN PABLO SEGURA, SECRETÁRIO ADJUNTO PARA O HEMISFÉRIO OCIDENTAL",
    "fonte": "g1",
    "quando": "2026-12-30 20:18"
+  },
+  {
+   "titulo": "Lula sanciona lei do streaming com cota nacional de 10%",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA SANCIONA LEI DO STREAMING E CRIA CONTRIBUIÇÃO DE ATÉ 3% SOBRE A RECEITA DAS PLATAFORMAS, COM COTA NACIONAL DE 10%",
+   "fonte": "Poder360",
+   "quando": "2026-12-30 20:47"
   }
  ]
 }
