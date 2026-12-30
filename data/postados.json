@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "GDF pede a Fux suspensão de processo contra União no caso do BRB",
-   "nicho": "EM ALTA",
-   "manchete": "GDF PEDE A FUX SUSPENDER PROCESSO CONTRA A UNIÃO NO CASO DO BRB, EM MEIO À DISCUSSÃO SOBRE SOCORRO AO BANCO",
-   "fonte": "Metrópoles",
-   "quando": "2026-12-17 01:17"
-  },
-  {
    "titulo": "Artur Rodrigues: Câmara de SP aprova novos penduricalhos para procuradores",
    "nicho": "EM ALTA",
    "manchete": "CÂMARA DE SP APROVA NOVOS PENDURICALHOS PARA PROCURADORES",
@@ -3499,6 +3492,13 @@
    "manchete": "JPMORGAN ELEVA PROJEÇÕES DE EBITDA DA JBS E DA MBRF PARA 2027 E CITA GANHOS COM CARNE BOVINA NOS EUA",
    "fonte": "Money Times",
    "quando": "2026-12-30 17:17"
+  },
+  {
+   "titulo": "IPTU: Prefeitura de São Paulo define reajuste de 5% no imposto em 2027",
+   "nicho": "SÃO PAULO",
+   "manchete": "IPTU DE SÃO PAULO VAI SUBIR 5% EM 2027, DEFINE A PREFEITURA",
+   "fonte": "Metrópoles",
+   "quando": "2026-12-30 17:48"
   }
  ]
 }
