@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
-   "nicho": "PLANTÃO",
-   "manchete": "SENADO APROVA DESENROLA 3.0 COM R$ 15 BI PARA RENEGOCIAR DÍVIDAS, COM MUDANÇAS, E MP VOLTA À CÂMARA",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-17 01:47"
-  },
-  {
    "titulo": "Motiva (MOTV3) anuncia R$ 279 milhões em JCP",
    "nicho": "MERCADO",
    "manchete": "MOTIVA (MOTV3) APROVA R$ 279 MILHÕES EM JCP EM MEIO À TURBULÊNCIA NA CONCESSÃO DAS LINHAS 8-DIAMANTE E 9-ESMERALDA DE TRENS EM SÃO PAULO",
@@ -3499,6 +3492,13 @@
    "manchete": "BRÁULIO BORGES DESISTE DO CARGO NA FAZENDA DO GOVERNO LULA, E FUTURO SECRETÁRIO ASSINA ARTIGO COM CRÍTICA À GESTÃO DILMA",
    "fonte": "g1",
    "quando": "2026-12-30 18:18"
+  },
+  {
+   "titulo": "Moraes descarta aplicação de lei da dosimetria e mantém pena de Bolsonaro em 27 anos e 3 meses de prisão",
+   "nicho": "PLANTÃO",
+   "manchete": "MORAES DESCARTA LEI DA DOSIMETRIA E MANTÉM PENA DE BOLSONARO EM 27 ANOS E 3 MESES DE PRISÃO",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-30 18:47"
   }
  ]
 }
