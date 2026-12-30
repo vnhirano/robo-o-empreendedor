@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
-   "nicho": "IA",
-   "manchete": "ADOBE LIBERA CONFIGURAÇÃO PARA DESATIVAR TODOS OS RECURSOS DE IA GENERATIVA NO PHOTOSHOP E NO LIGHTROOM",
-   "fonte": "Canaltech",
-   "quando": "2026-12-17 14:03"
-  },
-  {
    "titulo": "Braga Netto e Anderson Torres pedem redução de pena ao STF",
    "nicho": "POLÍTICA",
    "manchete": "BRAGA NETTO E ANDERSON TORRES PEDEM REDUÇÃO DE PENA AO STF, UM DIA DEPOIS DE O TRIBUNAL VALIDAR A LEI DA DOSIMETRIA",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP SANCIONA LEI QUE PROÍBE APOSTAS SOBRE GUERRA E MORTE NOS MERCADOS DE PREVISÃO DOS EUA",
    "fonte": "Cointelegraph",
    "quando": "2026-12-30 22:48"
+  },
+  {
+   "titulo": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+   "nicho": "PLANTÃO",
+   "manchete": "HUTIS DIZEM TER ATACADO QUATRO ALVOS DA ARÁBIA SAUDITA APÓS NAVIO-TANQUE ATINGIR REFINARIA DA ARAMCO",
+   "fonte": "Reuters",
+   "quando": "2026-12-30 23:17"
   }
  ]
 }
