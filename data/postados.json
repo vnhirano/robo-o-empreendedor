@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Senado dos EUA aprova proibição de importação de carros da China até 2042",
-   "nicho": "EM ALTA",
-   "manchete": "SENADO DOS EUA APROVA PROIBIÇÃO DE IMPORTAÇÃO DE CARROS DA CHINA ATÉ 2042",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-17 12:17"
-  },
-  {
    "titulo": "Dólar hoje cai a R$ 5,723 e acompanha queda da moeda no exterior",
    "nicho": "MERCADO",
    "manchete": "DÓLAR CAI PARA R$ 5,723 E ACOMPANHA QUEDA DA MOEDA NO EXTERIOR",
@@ -3499,6 +3492,13 @@
    "manchete": "CLEITINHO ACIONA TCU CONTRA REAJUSTE NO AUXÍLIO-MORADIA DO SENADO",
    "fonte": "Poder360",
    "quando": "2026-12-30 21:32"
+  },
+  {
+   "titulo": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "PRESIDENTE DA COLÔMBIA ACUSA CUBA DE APOIAR GRUPO POR TRÁS DE ATAQUES COM DRONES QUE MATARAM 3 SOLDADOS",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-30 21:47"
   }
  ]
 }
