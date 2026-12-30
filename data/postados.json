@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA MUDA TEXTO APÓS PRESSÃO DO GOVERNO E CITA TAXAÇÃO DE BIG TECHS PARA COMPENSAR BENEFÍCIOS",
-   "fonte": "Estadão",
-   "quando": "2026-12-17 02:18"
-  },
-  {
    "titulo": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
    "nicho": "POLÍTICA",
    "manchete": "NUNES MARQUES LEVA AO PLENÁRIO DO TSE NA QUINTA A VALIDADE DO REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, A PEDIDO DO PRESIDENTE DO STF",
@@ -3499,6 +3492,13 @@
    "manchete": "GPA FECHA ACORDO COM A FAZENDA E CONSEGUE DESCONTO DE 75,9% EM DÍVIDAS E CONTINGÊNCIAS TRIBUTÁRIAS FEDERAIS DE R$ 10,3 BI",
    "fonte": "Money Times",
    "quando": "2026-12-30 19:02"
+  },
+  {
+   "titulo": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "nicho": "MERCADO",
+   "manchete": "RENDIMENTO DO TÍTULO DO TESOURO AMERICANO DE 10 ANOS CAMINHA PARA FECHAR 2026 ACIMA DE 5%, PELA PRIMEIRA VEZ DESDE 2001",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-30 19:17"
   }
  ]
 }
