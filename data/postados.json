@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Muse, da Meta, vai conversar por voz em português e reagir em tempo real",
-   "nicho": "IA",
-   "manchete": "META LANÇA MUSE, ASSISTENTE DE IA QUE CONVERSA POR VOZ EM PORTUGUÊS, COM 19 VOZES DISPONÍVEIS",
-   "fonte": "Canaltech",
-   "quando": "2026-12-16 22:18"
-  },
-  {
    "titulo": "The unfolding Jensen Huang scandal: a timeline",
    "nicho": "IA",
    "manchete": "ESCÂNDALO NA NVIDIA: CEO JENSEN HUANG RENUNCIA E DEPOIS É REINTEGRADO, E A LINHA DO TEMPO JÁ TEM VÁRIOS DESDOBRAMENTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "AEGEA SANEAMENTO RECEBE R$ 1,5 BILHÃO EM INVESTIMENTO INDIRETO DO BRADESCO E DA PERFIN INFRA E APROVA CISÃO DO NEGÓCIO DE RESÍDUOS SÓLIDOS",
    "fonte": "Money Times",
    "quando": "2026-12-30 13:33"
+  },
+  {
+   "titulo": "Hackers invadem Google no Natal e roubam código de modelos do Gemini",
+   "nicho": "IA",
+   "manchete": "GOOGLE CONFIRMA QUE HACKERS INVADIRAM SEUS SISTEMAS NO NATAL E ROUBARAM CÓDIGO DE DOIS MODELOS DE IA DA FAMÍLIA GEMINI",
+   "fonte": "Canaltech",
+   "quando": "2026-12-30 13:48"
   }
  ]
 }
