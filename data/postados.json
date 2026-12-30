@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Banco Central corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em sete anos, e prevê mais inflação",
-   "nicho": "POLÍTICA",
-   "manchete": "BC CORTA PARA 0,7% A PROJEÇÃO DE CRESCIMENTO DO PIB EM 2027, DE 1,4%, PIOR RESULTADO EM SETE ANOS, E PREVÊ MAIS INFLAÇÃO",
-   "fonte": "g1",
-   "quando": "2026-12-17 11:17"
-  },
-  {
    "titulo": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões emendas parlamentares",
    "nicho": "POLÍTICA",
    "manchete": "RELATOR DO ORÇAMENTO 2027 APRESENTA PARECER COM R$ 68,9 BILHÕES EM EMENDAS PARLAMENTARES",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA SANCIONA LEI DO STREAMING E CRIA CONTRIBUIÇÃO DE ATÉ 3% SOBRE A RECEITA DAS PLATAFORMAS, COM COTA NACIONAL DE 10%",
    "fonte": "Poder360",
    "quando": "2026-12-30 20:47"
+  },
+  {
+   "titulo": "Stock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq also fall as Fed minutes suggest potential for more aggressive rate hikes in 2027",
+   "nicho": "PLANTÃO",
+   "manchete": "BOLSA DOS EUA CAI QUASE 500 PONTOS APÓS ATA DO FED INDICAR NOVAS ALTAS DE JUROS EM 2027",
+   "fonte": "MarketWatch",
+   "quando": "2026-12-30 21:17"
   }
  ]
 }
