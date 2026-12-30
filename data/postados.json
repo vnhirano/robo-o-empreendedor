@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EXCLUSIVO: CEO da Pernambucanas renuncia. Empresa deve abrir conversa com credores",
-   "nicho": "PLANTÃO",
-   "manchete": "CEO DA PERNAMBUCANAS RENUNCIA, E EMPRESA DEVE ABRIR CONVERSA COM CREDORES",
-   "fonte": "Brazil Journal",
-   "quando": "2026-12-16 16:48"
-  },
-  {
    "titulo": "Reino Unido anuncia taxa de 150 libras por ano a todas as famílias para financiar a BBC",
    "nicho": "ECONOMIA",
    "manchete": "REINO UNIDO VAI COBRAR TAXA OBRIGATÓRIA DE 150 LIBRAS POR ANO DE TODAS AS FAMÍLIAS PARA FINANCIAR A BBC",
@@ -3499,6 +3492,13 @@
    "manchete": "PETRÓLEO FECHA EM QUEDA DE 1% EM MEIO A TENSÕES NO ORIENTE MÉDIO, COM IRÃ REJEITANDO NEGOCIAR DIRETAMENTE COM WASHINGTON",
    "fonte": "Money Times",
    "quando": "2026-12-30 00:47"
+  },
+  {
+   "titulo": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA PRENDEM EMPRESÁRIO COM SUPOSTOS LAÇOS COM MADURO, ACUSADO DE SUBORNO PARA CONQUISTAR CONTRATOS DURANTE O GOVERNO DO DITADOR VENEZUELANO",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-30 01:17"
   }
  ]
 }
