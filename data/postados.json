@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Câmara dos Deputados aprova criação de bancada cristã",
-   "nicho": "POLÍTICA",
-   "manchete": "CÂMARA APROVA CRIAÇÃO DE BANCADA CRISTÃ COM DIREITO A VOZ E VOTO NAS REUNIÕES DE LÍDERES CONVOCADAS PELO PRESIDENTE DA CASA",
-   "fonte": "Poder360",
-   "quando": "2026-12-18 11:18"
-  },
-  {
    "titulo": "Após caso Deltan, Fachin pede em carta que ministros evitem decisões individuais",
    "nicho": "POLÍTICA",
    "manchete": "FACHIN PEDE QUE MINISTROS DO STF EVITEM DECISÕES INDIVIDUAIS APÓS 'GUERRA DE LIMINARES' NO CASO DELTAN",
@@ -3499,6 +3492,13 @@
    "manchete": "FACHIN PEDE 'CHOQUE REPUBLICANO' NO BRASIL E DEFENDE LEI FEDERAL PARA REGULAR SALÁRIOS DE JUÍZES",
    "fonte": "Poder360",
    "quando": "2026-12-31 20:02"
+  },
+  {
+   "titulo": "São Paulo prepara investimento de R$ 23 milhões para mapear potencial de terras raras",
+   "nicho": "SÃO PAULO",
+   "manchete": "SÃO PAULO PREPARA INVESTIMENTO DE R$ 23 MILHÕES PARA MAPEAR O POTENCIAL DE TERRAS RARAS NO ESTADO",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-31 20:18"
   }
  ]
 }
