@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Iran hits at least eight oil tankers in a day, sources say",
-   "nicho": "PLANTÃO",
-   "manchete": "IRÃ ATINGE PELO MENOS OITO PETROLEIROS EM UM ÚNICO DIA E AMPLIA ATAQUES A NAVIOS, QUE AGORA TAMBÉM LEVAM ALVOS DE GÁS E ATÉ CABRAS",
-   "fonte": "Reuters",
-   "quando": "2026-12-17 16:47"
-  },
-  {
    "titulo": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
    "nicho": "ECONOMIA",
    "manchete": "TETO DO SIMPLES NACIONAL PODE CUSTAR ATÉ R$ 100 BILHÕES POR ANO ÀS CONTAS PÚBLICAS, ESTIMA DURIGAN",
@@ -3499,6 +3492,13 @@
    "manchete": "BRB SOFRE ATAQUE HACKER E SUSPENDE TRANSAÇÕES VIA PIX; BANCO DIZ QUE CLIENTES NÃO TIVERAM PREJUÍZO",
    "fonte": "Poder360",
    "quando": "2026-12-31 01:17"
+  },
+  {
+   "titulo": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA DEIXA MARINA SILVA DE FORA DO GOVERNO E VOLTA A FALAR EM CRIAR UMA NOVA AUTORIDADE CLIMÁTICA",
+   "fonte": "g1",
+   "quando": "2026-12-31 01:32"
   }
  ]
 }
