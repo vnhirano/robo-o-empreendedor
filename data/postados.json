@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Defesa de Maduro pede que Justiça dos EUA rejeite acusações",
-   "nicho": "POLÍTICA",
-   "manchete": "DEFESA DE MADURO PEDE QUE JUSTIÇA DOS EUA REJEITE ACUSAÇÕES DE NARCOTERRORISMO CONTRA O EX-PRESIDENTE VENEZUELANO",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 21:18"
-  },
-  {
    "titulo": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
    "nicho": "POLÍTICA",
    "manchete": "TSE SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL APÓS MAIORIA DOS MINISTROS VOTAR PARA REJEITAR SUA CANDIDATURA AO SENADO PELO PARANÁ",
@@ -3499,6 +3492,13 @@
    "manchete": "LCI E LCA PASSAM A PAGAR IR DE 5% EM 2027, E A ISENÇÃO VALE SÓ PARA AS APLICAÇÕES JÁ FEITAS",
    "fonte": "Poder360",
    "quando": "2026-12-31 13:18"
+  },
+  {
+   "titulo": "Díaz-Canel declarou apoio à Rússia após invasão da Ucrânia",
+   "nicho": "POLÍTICA",
+   "manchete": "LÍDER CUBANO DÍAZ-CANEL DECLAROU APOIO À RÚSSIA APÓS INVASÃO DA UCRÂNIA E CHAMOU A GUERRA DE \"OPERAÇÃO MILITAR ESPECIAL\"",
+   "fonte": "Poder360",
+   "quando": "2026-12-31 13:48"
   }
  ]
 }
