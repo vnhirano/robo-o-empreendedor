@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
-   "nicho": "ECONOMIA",
-   "manchete": "GOVERNO DEVE FECHAR 2026 COM DÉFICIT DE R$ 50 BI A R$ 60 BI, ESTIMA DURIGAN, O EQUIVALENTE A 0,4%",
-   "fonte": "g1",
-   "quando": "2026-12-17 17:17"
-  },
-  {
    "titulo": "‘Não somos sommeliers de política fiscal’: Galípolo fala sobre pacote do governo e expõe desafios de Trabuco",
    "nicho": "MERCADO",
    "manchete": "GALÍPOLO DIZ QUE A CHEGADA DE TRABUCO AO MINISTÉRIO DA FAZENDA E OS ANÚNCIOS DE AJUSTE MELHORARAM A PERCEPÇÃO DO MERCADO SOBRE AS CONTAS PÚBLICAS",
@@ -3499,6 +3492,13 @@
    "manchete": "CINCO AGÊNCIAS DOS EUA APONTAM ALGORITMOS DE CRIPTOGRAFIA EM RISCO COM O AVANÇO DA IA E PEDEM MIGRAÇÃO MAIS RÁPIDA",
    "fonte": "Cointelegraph",
    "quando": "2026-12-31 01:47"
+  },
+  {
+   "titulo": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
+   "nicho": "ECONOMIA",
+   "manchete": "GRUPO PÃO DE AÇÚCAR FECHA ACORDO COM A UNIÃO E DÍVIDA DE R$ 10,3 BI CAI PARA R$ 2,47 BI, COM DESCONTO DE 75,9%",
+   "fonte": "g1",
+   "quando": "2026-12-31 02:18"
   }
  ]
 }
