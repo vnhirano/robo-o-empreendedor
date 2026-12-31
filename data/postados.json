@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "UE sanciona empresário russo que pagou festa de casamento de Trump Jr.",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "UE SANCIONA EMPRESÁRIO RUSSO QUE PAGOU FESTA DE CASAMENTO DE TRUMP JR.",
-   "fonte": "CNN Portugal",
-   "quando": "2026-12-17 20:17"
-  },
-  {
    "titulo": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
    "nicho": "POLÍTICA",
    "manchete": "DELTAN É DIPLOMADO SENADOR PELO PARANÁ ENQUANTO O JULGAMENTO DO SEU REGISTRO NO TSE SEGUE SUSPENSO APÓS PEDIDO DE VISTA",
@@ -3499,6 +3492,13 @@
    "manchete": "ROUBOS CAEM 17% EM SÃO PAULO NO ANO E ATINGEM O MENOR PATAMAR DESDE 2001",
    "fonte": "Estadão",
    "quando": "2026-12-31 12:17"
+  },
+  {
+   "titulo": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+   "nicho": "ECONOMIA",
+   "manchete": "SPLIT PAYMENT, ALVO DE CRÍTICAS DE EMPRESÁRIOS, É UM SISTEMA EM CRIAÇÃO PARA RECOLHER TRIBUTOS SOBRE O CONSUMO EM TEMPO REAL PARA GOVERNO, ESTADOS E MUNICÍPIOS",
+   "fonte": "g1",
+   "quando": "2026-12-31 12:47"
   }
  ]
 }
