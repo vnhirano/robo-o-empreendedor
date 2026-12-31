@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "US House votes to approve Chinese car ban, sends to Trump",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "CÂMARA DOS EUA APROVA PROIBIÇÃO DE CARROS CHINESES E MANDA O TEXTO PARA TRUMP",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-17 20:03"
-  },
-  {
    "titulo": "UE sanciona empresário russo que pagou festa de casamento de Trump Jr.",
    "nicho": "GEOPOLÍTICA",
    "manchete": "UE SANCIONA EMPRESÁRIO RUSSO QUE PAGOU FESTA DE CASAMENTO DE TRUMP JR.",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO MANTÉM SUBSÍDIO DO ETANOL E DA GASOLINA ATÉ O FIM DE JANEIRO, MAS CORTA BENEFÍCIO DA GASOLINA DE R$ 0,89 PARA R$ 0,79 POR LITRO",
    "fonte": "g1",
    "quando": "2026-12-31 11:47"
+  },
+  {
+   "titulo": "Roubos caem 17% em SP no ano e atingem o menor patamar desde 2001",
+   "nicho": "SÃO PAULO",
+   "manchete": "ROUBOS CAEM 17% EM SÃO PAULO NO ANO E ATINGEM O MENOR PATAMAR DESDE 2001",
+   "fonte": "Estadão",
+   "quando": "2026-12-31 12:17"
   }
  ]
 }
