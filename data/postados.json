@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Gol assina contrato com instituição financeira para financiamento de R$ 2,7 bilhões com BNDES",
-   "nicho": "MERCADO",
-   "manchete": "GOL CONTRATA GARANTIA BANCÁRIA PARA FINANCIAMENTO DE ATÉ R$ 2,7 BI COM O BNDES, BANCO DE FOMENTO ESTATAL",
-   "fonte": "Money Times",
-   "quando": "2026-12-18 10:18"
-  },
-  {
    "titulo": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
    "nicho": "MERCADO",
    "manchete": "NIKE REGISTRA NOVA QUEDA DE RECEITA E A PACIÊNCIA DE WALL STREET É TESTADA POR UMA VIRADA QUE ESTÁ LEVANDO ANOS PARA APARECER",
@@ -3499,6 +3492,13 @@
    "manchete": "PESQUISADOR DO ETHEREUM ALERTA: US$ 500 MILHÕES PODEM ESTAR EM RISCO E POOLS DE PRIVACIDADE PODEM SER ESVAZIADOS EM DIAS OU SEMANAS",
    "fonte": "Cointelegraph",
    "quando": "2026-12-31 19:18"
+  },
+  {
+   "titulo": "Paula Gama: Carro importado mais caro em 2027? Governo define cobrança de até 25%",
+   "nicho": "PLANTÃO",
+   "manchete": "GOVERNO DEFINE COBRANÇA DE ATÉ 25% SOBRE CARROS IMPORTADOS EM 2027, E ELÉTRICOS E HÍBRIDOS MONTADOS NO BRASIL TAMBÉM PAGARÃO MAIS IMPOSTO",
+   "fonte": "UOL",
+   "quando": "2026-12-31 19:47"
   }
  ]
 }
