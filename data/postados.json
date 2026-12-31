@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Não se sabe quando nem como mas os EUA estão a preparar uma operação militar em Cuba",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "EUA ESTÃO PREPARANDO UMA OPERAÇÃO MILITAR EM CUBA, MAS NÃO SE SABE QUANDO NEM COMO",
-   "fonte": "CNN Portugal",
-   "quando": "2026-12-18 12:17"
-  },
-  {
    "titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
    "nicho": "PLANTÃO",
    "manchete": "BANCO CENTRAL PIORA PROJEÇÕES E DIZ QUE INFLAÇÃO DEVE SE DISTANCIAR \"AINDA MAIS\" DA META, COM CUMPRIMENTO SÓ EM 2028",
@@ -3499,6 +3492,13 @@
    "manchete": "IA TEM SEU CEMITÉRIO: SIRI DA APPLE ADIADA VÁRIAS VEZES E O LANÇAMENTO CONFUSO DO \"SUPER APP\" DA OPENAI ESTÃO ENTRE OS PROJETOS QUE NÃO VINGARAM",
    "fonte": "TechCrunch",
    "quando": "2026-12-31 20:48"
+  },
+  {
+   "titulo": "Bitcoin cai 1,42% no dia e é negociado a US$ 49.234,02 nesta quinta-feira (31/12)",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN CAI 1,42% NO DIA E É NEGOCIADO A US$ 49.234,02, ABAIXO DOS US$ 50 MIL, NA ÚLTIMA SEMANA DE 2026",
+   "fonte": "Jovem Pan",
+   "quando": "2026-12-31 21:17"
   }
  ]
 }
