@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
-   "nicho": "POLÍTICA",
-   "manchete": "COMISSÃO APROVA ORÇAMENTO DE R$ 7,5 TRI PARA 2027, MANTÉM GASTOS ACIMA DO LIMITE FISCAL DE 1,8% E R$ 57,4 BI EM EMENDAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 18:18"
-  },
-  {
    "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
    "nicho": "POLÍTICA",
    "manchete": "QUATRO MINISTROS DO TSE VOTAM CONTRA O REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, MAS JULGAMENTO É SUSPENSO POR PEDIDO DE VISTA",
@@ -3499,6 +3492,13 @@
    "manchete": "BITCOIN SUPERA BREVEMENTE US$ 51 MIL ENQUANTO US$ 350 MILHÕES EM POSIÇÕES VENDIDAS DE BTC SÃO LIQUIDADAS",
    "fonte": "cointelegraph.com.br",
    "quando": "2026-12-31 02:48"
+  },
+  {
+   "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+   "nicho": "ECONOMIA",
+   "manchete": "CONTRIBUIÇÃO MENSAL DO MEI VAI SUBIR EM 2027, ACOMPANHANDO O SALÁRIO MÍNIMO DE R$ 1.743",
+   "fonte": "g1",
+   "quando": "2026-12-31 10:18"
   }
  ]
 }
