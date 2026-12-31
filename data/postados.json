@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
-   "nicho": "PLANTÃO",
-   "manchete": "BOLSA DOS EUA DISPARA: DOW SOBE 900 PONTOS, S&P 500 GANHA QUASE 3% E NASDAQ SOBE MAIS DE 3% COM ALTA DE TECNOLOGIA",
-   "fonte": "CNBC",
-   "quando": "2026-12-17 19:48"
-  },
-  {
    "titulo": "US House votes to approve Chinese car ban, sends to Trump",
    "nicho": "GEOPOLÍTICA",
    "manchete": "CÂMARA DOS EUA APROVA PROIBIÇÃO DE CARROS CHINESES E MANDA O TEXTO PARA TRUMP",
@@ -3499,6 +3492,13 @@
    "manchete": "IBOVESPA FECHA 2026 COM ALTA DE 4,33%, AOS 168.104 PONTOS, E DÓLAR ENCERRA O ANO A R$ 5,73",
    "fonte": "Poder360",
    "quando": "2026-12-31 11:17"
+  },
+  {
+   "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10  por litro",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO MANTÉM SUBSÍDIO DO ETANOL E DA GASOLINA ATÉ O FIM DE JANEIRO, MAS CORTA BENEFÍCIO DA GASOLINA DE R$ 0,89 PARA R$ 0,79 POR LITRO",
+   "fonte": "g1",
+   "quando": "2026-12-31 11:47"
   }
  ]
 }
