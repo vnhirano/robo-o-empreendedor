@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
-   "nicho": "POLÍTICA",
-   "manchete": "TSE SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL APÓS MAIORIA DOS MINISTROS VOTAR PARA REJEITAR SUA CANDIDATURA AO SENADO PELO PARANÁ",
-   "fonte": "g1",
-   "quando": "2026-12-17 21:48"
-  },
-  {
    "titulo": "Coreia do Norte foi responsável por 86% das criptomoedas roubadas em 2026, diz Chainalysis",
    "nicho": "CRIPTO",
    "manchete": "COREIA DO NORTE FICA COM 86% DAS CRIPTOMOEDAS ROUBADAS EM 2026, MESMO SENDO RESPONSÁVEL POR SÓ 11% DOS ATAQUES",
@@ -3499,6 +3492,13 @@
    "manchete": "LÍDER CUBANO DÍAZ-CANEL DECLAROU APOIO À RÚSSIA APÓS INVASÃO DA UCRÂNIA E CHAMOU A GUERRA DE \"OPERAÇÃO MILITAR ESPECIAL\"",
    "fonte": "Poder360",
    "quando": "2026-12-31 13:48"
+  },
+  {
+   "titulo": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
+   "nicho": "MERCADO",
+   "manchete": "PETROBRAS LIDERA AS ALTAS DA BOLSA EM 2026, ENQUANTO CSN E HAPVIDA AFUNDAM, COM AÇÕES QUE SALTARAM QUASE 60% EM UM LADO E OUTRAS QUE PERDERAM METADE DO VALOR",
+   "fonte": "Money Times",
+   "quando": "2026-12-31 14:17"
   }
  ]
 }
