@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ANÁLISE:selic",
-   "nicho": "ANÁLISE",
-   "manchete": "SELIC A 13,75% AO ANO EM DEZ/2026, CONTRA 7,00% EM JAN/2018 E 2,00% NO MENOR NÍVEL DA SÉRIE (AGO/2020)",
-   "fonte": "Banco Central",
-   "quando": "2026-12-18 13:02"
-  },
-  {
    "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
    "nicho": "ECONOMIA",
    "manchete": "GOVERNO CONFIRMA SALÁRIO MÍNIMO DE R$ 1.743 EM 2027, SUBINDO DE R$ 1.621 PARA R$ 1.743, UMA ALTA DE 7,52% OU R$ 122",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP SANCIONA LEI QUE PROÍBE CARROS CHINESES NOS EUA POR 15 ANOS, E VETO ALCANÇA FABRICANTES COM MAIS DE 25% DE CONTROLE CHINÊS",
    "fonte": "AutoPapo",
    "quando": "2026-12-31 21:48"
+  },
+  {
+   "titulo": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+   "nicho": "MERCADO",
+   "manchete": "DOW, S&P 500 E NASDAQ CAEM NO ÚLTIMO PREGÃO DE 2026 COM ALTA DO PETRÓLEO E TARIFAS SOBRE O COBRE QUE SACUDIRAM WALL STREET",
+   "fonte": "Yahoo Finance",
+   "quando": "2026-12-31 22:18"
   }
  ]
 }
