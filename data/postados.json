@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fux reverte decisão do TSE e restabelece diplomação de Deltan Dallagnol",
-   "nicho": "EM ALTA",
-   "manchete": "FUX REVERTE DECISÃO DO TSE E RESTABELECE A DIPLOMAÇÃO DE DELTAN DALLAGNOL COMO SENADOR PELO PARANÁ",
-   "fonte": "VEJA",
-   "quando": "2026-12-18 00:17"
-  },
-  {
    "titulo": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "nicho": "CRIPTO",
    "manchete": "BLOCK, DONA DO CASH APP, ACEITA PAGAR MULTA DE US$ 964 MILHÕES POR FALHAS CONTRA LAVAGEM DE DINHEIRO ENVOLVENDO BITCOIN",
@@ -3499,6 +3492,13 @@
    "manchete": "POR QUE OS EUA BANIRAM OS CARROS CHINESES? A DÚVIDA É SE OS SUBSÍDIOS DO ESTADO CHINÊS OS TORNAM MAIS BARATOS DO QUE OS FABRICADOS NOS EUA",
    "fonte": "BBC",
    "quando": "2026-12-31 16:17"
+  },
+  {
+   "titulo": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "CRÍTICOS DO GOVERNO REPRESSIVO DA NICARÁGUA SÃO ATACADOS NO EXÍLIO, MESMO BUSCANDO SEGURANÇA NA COSTA RICA",
+   "fonte": "Al Jazeera",
+   "quando": "2026-12-31 16:47"
   }
  ]
 }
