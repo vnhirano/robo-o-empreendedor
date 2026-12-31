@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil",
-   "nicho": "PLANTÃO",
-   "manchete": "ESTRANGEIROS RETIRAM R$ 25,5 BI DA BOLSA APÓS AS ELEIÇÕES, E JPMORGAN VÊ 2027 DIFÍCIL",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-18 14:17"
-  },
-  {
    "titulo": "Dívida pública pode chegar a 109,7% do PIB em 2037, diz IFI",
    "nicho": "POLÍTICA",
    "manchete": "IFI PROJETA DÍVIDA PÚBLICA SUBINDO 26,9 PONTOS DO PIB EM 11 ANOS E CHEGANDO A 109,7% DO PIB EM 2037",
@@ -3499,6 +3492,13 @@
    "manchete": "OLAVO NOLETO, QUE OCUPOU O MESMO CARGO NA ERA DILMA, VOLTA À SECOM DO GOVERNO LULA COMO SECRETÁRIO-EXECUTIVO",
    "fonte": "Poder360",
    "quando": "2026-12-31 23:17"
+  },
+  {
+   "titulo": "Petróleo dispara na última sessão do ano, fecha em US$ 90 e acumula alta de 48% em 2026",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "PETRÓLEO DISPARA NA ÚLTIMA SESSÃO DO ANO, FECHA EM US$ 90 E ACUMULA ALTA DE 48% EM 2026",
+   "fonte": "CNN Brasil",
+   "quando": "2026-12-31 23:48"
   }
  ]
 }
