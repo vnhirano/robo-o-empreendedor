@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "‘Não somos sommeliers de política fiscal’: Galípolo fala sobre pacote do governo e expõe desafios de Trabuco",
-   "nicho": "MERCADO",
-   "manchete": "GALÍPOLO DIZ QUE A CHEGADA DE TRABUCO AO MINISTÉRIO DA FAZENDA E OS ANÚNCIOS DE AJUSTE MELHORARAM A PERCEPÇÃO DO MERCADO SOBRE AS CONTAS PÚBLICAS",
-   "fonte": "Money Times",
-   "quando": "2026-12-17 17:48"
-  },
-  {
    "titulo": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
    "nicho": "POLÍTICA",
    "manchete": "COMISSÃO APROVA ORÇAMENTO DE R$ 7,5 TRI PARA 2027, MANTÉM GASTOS ACIMA DO LIMITE FISCAL DE 1,8% E R$ 57,4 BI EM EMENDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "GRUPO PÃO DE AÇÚCAR FECHA ACORDO COM A UNIÃO E DÍVIDA DE R$ 10,3 BI CAI PARA R$ 2,47 BI, COM DESCONTO DE 75,9%",
    "fonte": "g1",
    "quando": "2026-12-31 02:18"
+  },
+  {
+   "titulo": "Bitcoin supera brevemente US$ 51 mil enquanto US$ 350 milhões em posições vendidas de BTC são liquidadas",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN SUPERA BREVEMENTE US$ 51 MIL ENQUANTO US$ 350 MILHÕES EM POSIÇÕES VENDIDAS DE BTC SÃO LIQUIDADAS",
+   "fonte": "cointelegraph.com.br",
+   "quando": "2026-12-31 02:48"
   }
  ]
 }
