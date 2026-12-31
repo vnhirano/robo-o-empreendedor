@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Durigan diz que governo demorou a cortar gastos",
-   "nicho": "POLÍTICA",
-   "manchete": "DURIGAN ADMITE QUE GOVERNO DEMOROU A CORTAR GASTOS, E A PREVIDÊNCIA ESTÁ ENTRE AS MEDIDAS ESTRUTURAIS QUE NÃO SAÍRAM DO PAPEL",
-   "fonte": "Poder360",
-   "quando": "2026-12-17 15:48"
-  },
-  {
    "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
    "nicho": "POLÍTICA",
    "manchete": "SEM SUBSÍDIO A COMBUSTÍVEIS, CONTAS DO GOVERNO FICARIAM NO AZUL, DIZ DURIGAN",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA REDUZ EM 18% A PRESENÇA DE MULHERES NO MINISTÉRIO DO NOVO MANDATO E TERÁ MENOS MULHERES NO COMANDO DE PASTAS DO QUE EM 2023",
    "fonte": "g1",
    "quando": "2026-12-31 00:18"
+  },
+  {
+   "titulo": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "nicho": "CRIPTO",
+   "manchete": "ZCASH SE APROXIMA DE US$ 1 MIL E SOBE MAIS DE 80% NO ANO, COM ENTRADAS DE MAIS DE US$ 260 MILHÕES EM ETFS, MESMO COM QUEDA DO MERCADO CRIPTO",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-31 00:48"
   }
  ]
 }
