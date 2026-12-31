@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Banco Central não descarta risco de recessão na economia",
-   "nicho": "ECONOMIA",
-   "manchete": "BANCO CENTRAL NÃO DESCARTA RECESSÃO NO FIM DE 2026 OU INÍCIO DE 2027 E PREVÊ, NO MÍNIMO, DESACELERAÇÃO \"BASTANTE GRANDE\" DA ECONOMIA",
-   "fonte": "g1",
-   "quando": "2026-12-17 15:18"
-  },
-  {
    "titulo": "Durigan diz que governo demorou a cortar gastos",
    "nicho": "POLÍTICA",
    "manchete": "DURIGAN ADMITE QUE GOVERNO DEMOROU A CORTAR GASTOS, E A PREVIDÊNCIA ESTÁ ENTRE AS MEDIDAS ESTRUTURAIS QUE NÃO SAÍRAM DO PAPEL",
@@ -3499,6 +3492,13 @@
    "manchete": "NOVO MINISTRO DA JUSTIÇA DE LULA, MARCO AURÉLIO DE CARVALHO, ENFRENTA RESISTÊNCIA NO CONGRESSO E NO STF",
    "fonte": "CBN",
    "quando": "2026-12-30 23:47"
+  },
+  {
+   "titulo": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA REDUZ EM 18% A PRESENÇA DE MULHERES NO MINISTÉRIO DO NOVO MANDATO E TERÁ MENOS MULHERES NO COMANDO DE PASTAS DO QUE EM 2023",
+   "fonte": "g1",
+   "quando": "2026-12-31 00:18"
   }
  ]
 }
