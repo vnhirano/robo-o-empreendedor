@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-   "nicho": "POLÍTICA",
-   "manchete": "SEM SUBSÍDIO A COMBUSTÍVEIS, CONTAS DO GOVERNO FICARIAM NO AZUL, DIZ DURIGAN",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-17 16:17"
-  },
-  {
    "titulo": "Iran hits at least eight oil tankers in a day, sources say",
    "nicho": "PLANTÃO",
    "manchete": "IRÃ ATINGE PELO MENOS OITO PETROLEIROS EM UM ÚNICO DIA E AMPLIA ATAQUES A NAVIOS, QUE AGORA TAMBÉM LEVAM ALVOS DE GÁS E ATÉ CABRAS",
@@ -3499,6 +3492,13 @@
    "manchete": "ZCASH SE APROXIMA DE US$ 1 MIL E SOBE MAIS DE 80% NO ANO, COM ENTRADAS DE MAIS DE US$ 260 MILHÕES EM ETFS, MESMO COM QUEDA DO MERCADO CRIPTO",
    "fonte": "Cointelegraph",
    "quando": "2026-12-31 00:48"
+  },
+  {
+   "titulo": "BRB sofre ataque hacker e suspende transações via Pix",
+   "nicho": "PLANTÃO",
+   "manchete": "BRB SOFRE ATAQUE HACKER E SUSPENDE TRANSAÇÕES VIA PIX; BANCO DIZ QUE CLIENTES NÃO TIVERAM PREJUÍZO",
+   "fonte": "Poder360",
+   "quando": "2026-12-31 01:17"
   }
  ]
 }
