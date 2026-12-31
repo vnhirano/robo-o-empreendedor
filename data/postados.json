@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
-   "nicho": "POLÍTICA",
-   "manchete": "QUATRO MINISTROS DO TSE VOTAM CONTRA O REGISTRO DE DELTAN, SENADOR ELEITO PELO PARANÁ, MAS JULGAMENTO É SUSPENSO POR PEDIDO DE VISTA",
-   "fonte": "g1",
-   "quando": "2026-12-17 18:48"
-  },
-  {
    "titulo": "ANÁLISE:dolar",
    "nicho": "ANÁLISE",
    "manchete": "DÓLAR ESTÁ EM R$ 5,73 EM DEZ/2026, ACIMA DOS R$ 5,22 DE DEZ/2022, ANTES DO GOVERNO LULA 3",
@@ -3499,6 +3492,13 @@
    "manchete": "CONTRIBUIÇÃO MENSAL DO MEI VAI SUBIR EM 2027, ACOMPANHANDO O SALÁRIO MÍNIMO DE R$ 1.743",
    "fonte": "g1",
    "quando": "2026-12-31 10:18"
+  },
+  {
+   "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+   "nicho": "EM ALTA",
+   "manchete": "PRESSÃO MÁXIMA DOS EUA SOBRE CUBA ATINGE O PARTIDO, OS MILITARES E A FAMÍLIA CASTRO",
+   "fonte": "G1",
+   "quando": "2026-12-31 10:47"
   }
  ]
 }
