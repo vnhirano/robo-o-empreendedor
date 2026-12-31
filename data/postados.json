@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Após caso Deltan, Fachin pede em carta que ministros evitem decisões individuais",
-   "nicho": "POLÍTICA",
-   "manchete": "FACHIN PEDE QUE MINISTROS DO STF EVITEM DECISÕES INDIVIDUAIS APÓS 'GUERRA DE LIMINARES' NO CASO DELTAN",
-   "fonte": "g1",
-   "quando": "2026-12-18 11:47"
-  },
-  {
    "titulo": "Não se sabe quando nem como mas os EUA estão a preparar uma operação militar em Cuba",
    "nicho": "GEOPOLÍTICA",
    "manchete": "EUA ESTÃO PREPARANDO UMA OPERAÇÃO MILITAR EM CUBA, MAS NÃO SE SABE QUANDO NEM COMO",
@@ -3499,6 +3492,13 @@
    "manchete": "SÃO PAULO PREPARA INVESTIMENTO DE R$ 23 MILHÕES PARA MAPEAR O POTENCIAL DE TERRAS RARAS NO ESTADO",
    "fonte": "CNN Brasil",
    "quando": "2026-12-31 20:18"
+  },
+  {
+   "titulo": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "nicho": "IA",
+   "manchete": "IA TEM SEU CEMITÉRIO: SIRI DA APPLE ADIADA VÁRIAS VEZES E O LANÇAMENTO CONFUSO DO \"SUPER APP\" DA OPENAI ESTÃO ENTRE OS PROJETOS QUE NÃO VINGARAM",
+   "fonte": "TechCrunch",
+   "quando": "2026-12-31 20:48"
   }
  ]
 }
