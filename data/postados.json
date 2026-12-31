@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "TikTok faces record $2 billion EU fine",
-   "nicho": "NEGÓCIOS",
-   "manchete": "UE APLICA MULTA RECORDE DE US$ 2 BILHÕES AO TIKTOK",
-   "fonte": "Semafor",
-   "quando": "2026-12-17 22:48"
-  },
-  {
    "titulo": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
    "nicho": "POLÍTICA",
    "manchete": "CONGRESSO DERRUBA VETO DE LULA E 91% DOS MUNICÍPIOS PODEM RECEBER EMENDAS MESMO SEM PRESTAR CONTAS",
@@ -3499,6 +3492,13 @@
    "manchete": "EX-MINISTRO DA JUSTIÇA DE BOLSONARO RECORRE DA DECISÃO DE MORAES SOBRE PENA",
    "fonte": "Metrópoles",
    "quando": "2026-12-31 14:47"
+  },
+  {
+   "titulo": "Trump considera nova ofensiva contra Irã, diz “WSJ”",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP CONSIDERA NOVA OFENSIVA CONTRA O IRÃ APÓS INTENSIFICAÇÃO DE ATAQUES A NAVIOS NO ESTREITO DE ORMUZ",
+   "fonte": "Poder360",
+   "quando": "2026-12-31 15:18"
   }
  ]
 }
