@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
-   "nicho": "ECONOMIA",
-   "manchete": "TETO DO SIMPLES NACIONAL PODE CUSTAR ATÉ R$ 100 BILHÕES POR ANO ÀS CONTAS PÚBLICAS, ESTIMA DURIGAN",
-   "fonte": "g1",
-   "quando": "2026-12-17 17:03"
-  },
-  {
    "titulo": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
    "nicho": "ECONOMIA",
    "manchete": "GOVERNO DEVE FECHAR 2026 COM DÉFICIT DE R$ 50 BI A R$ 60 BI, ESTIMA DURIGAN, O EQUIVALENTE A 0,4%",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA DEIXA MARINA SILVA DE FORA DO GOVERNO E VOLTA A FALAR EM CRIAR UMA NOVA AUTORIDADE CLIMÁTICA",
    "fonte": "g1",
    "quando": "2026-12-31 01:32"
+  },
+  {
+   "titulo": "US agencies name cryptographic algorithms at risk from AI advances",
+   "nicho": "CRIPTO",
+   "manchete": "CINCO AGÊNCIAS DOS EUA APONTAM ALGORITMOS DE CRIPTOGRAFIA EM RISCO COM O AVANÇO DA IA E PEDEM MIGRAÇÃO MAIS RÁPIDA",
+   "fonte": "Cointelegraph",
+   "quando": "2026-12-31 01:47"
   }
  ]
 }
