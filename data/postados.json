@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso ignora ajuste e aprova Orçamento com valor recorde para emendas",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO IGNORA AJUSTE E APROVA ORÇAMENTO COM VALOR RECORDE PARA EMENDAS",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-18 01:47"
-  },
-  {
    "titulo": "Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
    "nicho": "POLÍTICA",
    "manchete": "CONGRESSO APROVA ORÇAMENTO DE 2027 COM RECORDE DE R$ 69 BILHÕES EM EMENDAS PARLAMENTARES",
@@ -3499,6 +3492,13 @@
    "manchete": "RAMUTH SANCIONA ORÇAMENTO DE R$ 411 BILHÕES DE SÃO PAULO PARA 2027",
    "fonte": "O GLOBO",
    "quando": "2026-12-31 17:47"
+  },
+  {
+   "titulo": "Petróleo sobe 6,6% após notícia de que Trump avalia ataques ao Irã",
+   "nicho": "POLÍTICA",
+   "manchete": "PETRÓLEO SOBE 6,6% APÓS NOTÍCIA DE QUE TRUMP AVALIA ATAQUES AO IRÃ E TENSÃO NO ESTREITO DE ORMUZ",
+   "fonte": "Poder360",
+   "quando": "2026-12-31 18:17"
   }
  ]
 }
