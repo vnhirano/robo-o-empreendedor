@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-   "nicho": "ECONOMIA",
-   "manchete": "GOVERNO CONFIRMA SALÁRIO MÍNIMO DE R$ 1.743 EM 2027, SUBINDO DE R$ 1.621 PARA R$ 1.743, UMA ALTA DE 7,52% OU R$ 122",
-   "fonte": "g1",
-   "quando": "2026-12-18 13:17"
-  },
-  {
    "titulo": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos",
    "nicho": "ECONOMIA",
    "manchete": "BANCO CENTRAL DO JAPÃO SOBE JUROS PARA 1,5%, MAIOR NÍVEL EM 31 ANOS, E É A TERCEIRA ALTA DO ANO",
@@ -3499,6 +3492,13 @@
    "manchete": "DOW, S&P 500 E NASDAQ CAEM NO ÚLTIMO PREGÃO DE 2026 COM ALTA DO PETRÓLEO E TARIFAS SOBRE O COBRE QUE SACUDIRAM WALL STREET",
    "fonte": "Yahoo Finance",
    "quando": "2026-12-31 22:18"
+  },
+  {
+   "titulo": "Homicídios têm alta de 42% em novembro na cidade de SP; patamar mensal é o maior desde janeiro de 2021",
+   "nicho": "SÃO PAULO",
+   "manchete": "HOMICÍDIOS NA CIDADE DE SP SOBEM 42% EM NOVEMBRO E ATINGEM O MAIOR PATAMAR MENSAL DESDE JANEIRO DE 2021",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2026-12-31 22:47"
   }
  ]
 }
