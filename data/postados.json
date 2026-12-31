@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO APROVA ORÇAMENTO DE 2027 COM RECORDE DE R$ 69 BILHÕES EM EMENDAS PARLAMENTARES",
-   "fonte": "Estadão",
-   "quando": "2026-12-18 02:18"
-  },
-  {
    "titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
    "nicho": "EM ALTA",
    "manchete": "CONGRESSO BLINDA FUNDO PARTIDÁRIO, GARANTE EMENDAS PARA DERROTADOS E FLEXIBILIZA AJUSTE FISCAL NA LDO",
@@ -3499,6 +3492,13 @@
    "manchete": "PETRÓLEO SOBE 6,6% APÓS NOTÍCIA DE QUE TRUMP AVALIA ATAQUES AO IRÃ E TENSÃO NO ESTREITO DE ORMUZ",
    "fonte": "Poder360",
    "quando": "2026-12-31 18:17"
+  },
+  {
+   "titulo": "Bitcoin derrete 43% em 2026, apaga US$ 783 bilhões e vive primeiro ano de fuga nos ETFs",
+   "nicho": "CRIPTO",
+   "manchete": "BITCOIN DERRETE 43% EM 2026, APAGA US$ 783 BI E VIVE PRIMEIRO ANO DE FUGA NOS ETFS, DE US$ 87,5 MIL PARA US$ 50,4 MIL",
+   "fonte": "Livecoins",
+   "quando": "2026-12-31 18:48"
   }
  ]
 }
