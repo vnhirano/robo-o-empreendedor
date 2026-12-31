@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos",
-   "nicho": "ECONOMIA",
-   "manchete": "BANCO CENTRAL DO JAPÃO SOBE JUROS PARA 1,5%, MAIOR NÍVEL EM 31 ANOS, E É A TERCEIRA ALTA DO ANO",
-   "fonte": "g1",
-   "quando": "2026-12-18 13:47"
-  },
-  {
    "titulo": "Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil",
    "nicho": "PLANTÃO",
    "manchete": "ESTRANGEIROS RETIRAM R$ 25,5 BI DA BOLSA APÓS AS ELEIÇÕES, E JPMORGAN VÊ 2027 DIFÍCIL",
@@ -3499,6 +3492,13 @@
    "manchete": "HOMICÍDIOS NA CIDADE DE SP SOBEM 42% EM NOVEMBRO E ATINGEM O MAIOR PATAMAR MENSAL DESDE JANEIRO DE 2021",
    "fonte": "Folha de S.Paulo",
    "quando": "2026-12-31 22:47"
+  },
+  {
+   "titulo": "Olavo Noleto será secretário-executivo da Secom",
+   "nicho": "POLÍTICA",
+   "manchete": "OLAVO NOLETO, QUE OCUPOU O MESMO CARGO NA ERA DILMA, VOLTA À SECOM DO GOVERNO LULA COMO SECRETÁRIO-EXECUTIVO",
+   "fonte": "Poder360",
+   "quando": "2026-12-31 23:17"
   }
  ]
 }
