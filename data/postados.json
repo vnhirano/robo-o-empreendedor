@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "nicho": "MERCADO",
-   "manchete": "NIKE REGISTRA NOVA QUEDA DE RECEITA E A PACIÊNCIA DE WALL STREET É TESTADA POR UMA VIRADA QUE ESTÁ LEVANDO ANOS PARA APARECER",
-   "fonte": "MarketWatch",
-   "quando": "2026-12-18 10:47"
-  },
-  {
    "titulo": "Câmara dos Deputados aprova criação de bancada cristã",
    "nicho": "POLÍTICA",
    "manchete": "CÂMARA APROVA CRIAÇÃO DE BANCADA CRISTÃ COM DIREITO A VOZ E VOTO NAS REUNIÕES DE LÍDERES CONVOCADAS PELO PRESIDENTE DA CASA",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO DEFINE COBRANÇA DE ATÉ 25% SOBRE CARROS IMPORTADOS EM 2027, E ELÉTRICOS E HÍBRIDOS MONTADOS NO BRASIL TAMBÉM PAGARÃO MAIS IMPOSTO",
    "fonte": "UOL",
    "quando": "2026-12-31 19:47"
+  },
+  {
+   "titulo": "Fachin diz que Brasil precisa de um “choque republicano”",
+   "nicho": "POLÍTICA",
+   "manchete": "FACHIN PEDE 'CHOQUE REPUBLICANO' NO BRASIL E DEFENDE LEI FEDERAL PARA REGULAR SALÁRIOS DE JUÍZES",
+   "fonte": "Poder360",
+   "quando": "2026-12-31 20:02"
   }
  ]
 }
