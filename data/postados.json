@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ANÁLISE:divida",
-   "nicho": "ANÁLISE",
-   "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL CHEGA A 83,3% DO PIB EM OUT/2026, CONTRA 71,7% ANTES DO GOVERNO LULA 3 (DEZ/2022), ALTA DE 11,6 PONTOS",
-   "fonte": "Banco Central",
-   "quando": "2026-12-18 19:18"
-  },
-  {
    "titulo": "Restaurantes em SP planejam aumentar preços com fim da 6 X 1, diz estudo",
    "nicho": "POLÍTICA",
    "manchete": "RESTAURANTES EM SP PLANEJAM AUMENTAR PREÇOS COM FIM DA 6X1, E 25% DOS EMPRESÁRIOS OUVIDOS PENSAM EM FECHAR OS NEGÓCIOS",
@@ -3499,6 +3492,13 @@
    "manchete": "SALÁRIO MÍNIMO SOBE 7,5% E VAI A R$ 1.743 EM 2027, COM ALTA DE R$ 122 SOBRE OS R$ 1.621 DE 2026",
    "fonte": "Poder360",
    "quando": "2027-01-01 12:17"
+  },
+  {
+   "titulo": "Você deixaria uma IA investir seu dinheiro sem pedir permissão? 1 em cada 8 pessoas diz que sim",
+   "nicho": "CRIPTO",
+   "manchete": "1 EM CADA 8 PESSOAS DIZ QUE DEIXARIA UMA IA INVESTIR SEU DINHEIRO SEM PEDIR PERMISSÃO, SEGUNDO PESQUISA DA FCA",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2027-01-01 12:48"
   }
  ]
 }
