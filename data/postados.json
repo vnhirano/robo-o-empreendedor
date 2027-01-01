@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "nicho": "IA",
-   "manchete": "EFF PEDE QUE GOOGLE PERMITA DESLIGAR A IA NA BUSCA E LANÇA EXTENSÃO GRATUITA QUE REMOVE RESUMOS DE IA DO GOOGLE E DO BING",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-18 22:48"
-  },
-  {
    "titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
    "nicho": "PLANTÃO",
    "manchete": "TRABUCO DEIXA PRESIDÊNCIA DO CONSELHO DO BRADESCO PARA ASSUMIR O MINISTÉRIO DA FAZENDA",
@@ -3499,6 +3492,13 @@
    "manchete": "21SHARES ENCERRA ETFS DE ETHEREUM, SOLANA E DOGECOIN, E A EMISSORA SUÍÇA VAI LIQUIDAR TRÊS FUNDOS DE STAKING E DOGECOIN",
    "fonte": "Portal do Bitcoin",
    "quando": "2027-01-01 16:17"
+  },
+  {
+   "titulo": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "nicho": "CRIPTO",
+   "manchete": "ETFS DE BITCOIN DOS EUA TÊM PRIMEIRA SAÍDA LÍQUIDA ANUAL: US$ 7,3 BILHÕES RETIRADOS EM 2026",
+   "fonte": "Cointelegraph",
+   "quando": "2027-01-01 16:47"
   }
  ]
 }
