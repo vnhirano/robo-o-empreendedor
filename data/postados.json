@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-   "nicho": "ECONOMIA",
-   "manchete": "LULA DIZ QUE NINGUÉM PODE GASTAR MAIS DO QUE GANHA E QUE, SE ERRAR NO CÁLCULO, 'QUEM PAGA É O POVO BRASILEIRO'",
-   "fonte": "g1",
-   "quando": "2026-12-18 17:48"
-  },
-  {
    "titulo": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
    "nicho": "POLÍTICA",
    "manchete": "DIVERGÊNCIA NO G20 IMPULSIONOU SAÍDA DE VIEIRA DO ITAMARATY, QUE DISCORDOU DE LULA POR NÃO ASSINAR DECLARAÇÃO PROPOSTA PELOS EUA",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP DIZ QUE ESPERA QUE A FAMÍLIA CASTRO DEIXE CUBA E QUE 'TODAS AS OPÇÕES' ESTÃO NA MESA",
    "fonte": "BBC",
    "quando": "2027-01-01 10:48"
+  },
+  {
+   "titulo": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "CUBA DIZ ESTAR PRONTA PARA 'CONVERSAS SÉRIAS' COM OS EUA APÓS ATAQUE, MAS COBRA RESPEITO À SUA SOBERANIA E AO DIREITO INTERNACIONAL",
+   "fonte": "Al Jazeera",
+   "quando": "2027-01-01 11:17"
   }
  ]
 }
