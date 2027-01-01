@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Brasil precisa de ajuste fiscal de 4% do PIB, de acordo com Moody's",
-   "nicho": "POLÍTICA",
-   "manchete": "MOODY'S DIZ QUE BRASIL PRECISA DE AJUSTE FISCAL DE 4% DO PIB PARA AS CONTAS PÚBLICAS",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-19 10:17"
-  },
-  {
    "titulo": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
    "nicho": "POLÍTICA",
    "manchete": "DÓLAR PODE IR DE R$ 5,50 A R$ 6 EM 2027, COM FISCAL E JUROS DOS EUA COMO PRINCIPAIS FATORES DO CÂMBIO",
@@ -3499,6 +3492,13 @@
    "manchete": "CARTÃO DE CRÉDITO TERÁ NOVAS REGRAS A PARTIR DESTA SEXTA, E BANCOS VÃO MONITORAR O ROTATIVO A PARTIR DE JANEIRO DE 2027",
    "fonte": "O GLOBO",
    "quando": "2027-01-01 21:32"
+  },
+  {
+   "titulo": "Volkswagen emplaca 489 mil veículos no Brasil em 2026",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "VOLKSWAGEN EMPLACA 489 MIL VEÍCULOS NO BRASIL EM 2026",
+   "fonte": "Terra",
+   "quando": "2027-01-01 21:47"
   }
  ]
 }
