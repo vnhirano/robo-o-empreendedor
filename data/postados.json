@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
-   "nicho": "POLÍTICA",
-   "manchete": "IFI ALERTA: DÍVIDA PÚBLICA PODE CHEGAR A 172% DO PIB E O AJUSTE FISCAL NECESSÁRIO AUMENTA",
-   "fonte": "Money Times",
-   "quando": "2026-12-18 15:17"
-  },
-  {
    "titulo": "Quatro carteiras de Bitcoin despertam após mais de 10 anos e movimentam US$ 92 milhões",
    "nicho": "CRIPTO",
    "manchete": "QUATRO CARTEIRAS DE BITCOIN PARADAS HÁ MAIS DE 10 ANOS DESPERTAM E MOVIMENTAM US$ 92 MILHÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "RENDA FIXA LIDERA INVESTIMENTOS EM 2026: TESOURO IPCA+ 2029 RENDE 15,38% E CDI 13,92%, ENQUANTO BITCOIN CAI 42,17%",
    "fonte": "Poder360",
    "quando": "2027-01-01 01:18"
+  },
+  {
+   "titulo": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA DIZ EM ÁUDIO QUE VAI CONTINUAR \"CUIDANDO\" DE WOLNEY QUEIROZ, QUE NÃO SERÁ RECONDUZIDO À PREVIDÊNCIA SOCIAL",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 01:48"
   }
  ]
 }
