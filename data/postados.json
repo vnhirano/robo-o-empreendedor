@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
-   "nicho": "PLANTÃO",
-   "manchete": "ARRECADAÇÃO FEDERAL BATE RECORDE EM NOVEMBRO, COM R$ 253,9 BI, E JÁ SUPERA TODO O ANO DE 2025",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-18 14:47"
-  },
-  {
    "titulo": "Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara",
    "nicho": "POLÍTICA",
    "manchete": "RELATOR DO ORÇAMENTO CRIA AÇÃO PARA A MESA DA CÂMARA DESTINAR R$ 40 MILHÕES PARA REFORMA DE ANEXO, DENTRO DO ORÇAMENTO DE 2027",
@@ -3499,6 +3492,13 @@
    "manchete": "FUX PROPÕE EXTINGUIR AS TURMAS DO STF E LIMITAR DECISÕES INDIVIDUAIS DOS MINISTROS, COM NOVAS REGRAS PARA DISTRIBUIÇÃO DE PROCESSOS E INVESTIGAÇÕES",
    "fonte": "g1",
    "quando": "2027-01-01 00:17"
+  },
+  {
+   "titulo": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
+   "nicho": "POLÍTICA",
+   "manchete": "SITE E APP DA CAIXA TRAVAM NAS APOSTAS DA MEGA DA VIRADA, COM FILA VIRTUAL DE MAIS DE 54 MINUTOS, PARA UM PRÊMIO ESTIMADO EM R$ 1 BILHÃO",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 00:47"
   }
  ]
 }
