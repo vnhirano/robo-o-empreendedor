@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula promete prótese, e mulher diz: “Em 2005, o senhor falou a mesma coisa”",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA PROMETE PRÓTESE DENTÁRIA A CATADORA E ELA RESPONDE: \"EM 2005, O SENHOR FALOU A MESMA COISA\"",
-   "fonte": "Poder360",
-   "quando": "2026-12-18 23:48"
-  },
-  {
    "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
    "nicho": "ECONOMIA",
    "manchete": "DEMORA NA REGULAMENTAÇÃO DO REDATA AMEAÇA US$ 15 BI EM DATA CENTERS, E BRASIL JÁ PERDEU US$ 5 BI EM SEIS MESES",
@@ -3499,6 +3492,13 @@
    "manchete": "MORAES ASSUME O STF E 5 MINISTROS DEIXAM OS TRIBUNAIS SUPERIORES EM 2027",
    "fonte": "Poder360",
    "quando": "2027-01-01 17:48"
+  },
+  {
+   "titulo": "BYD encerra 2026 como quarta maior montadora do Brasil, quase dobrando participação de mercado",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "BYD ENCERRA 2026 COMO QUARTA MAIOR MONTADORA DO BRASIL E QUASE DOBRA SUA PARTICIPAÇÃO DE MERCADO",
+   "fonte": "UOL Notícias",
+   "quando": "2027-01-01 18:18"
   }
  ]
 }
