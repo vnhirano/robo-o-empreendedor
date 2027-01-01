@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-   "nicho": "ECONOMIA",
-   "manchete": "DÍVIDA PÚBLICA DO MÉXICO SOBE PARA 57,4% DO PIB EM OUTUBRO, NO MAIOR NÍVEL EM 35 ANOS, E É COMPARADA À DO BRASIL",
-   "fonte": "g1",
-   "quando": "2026-12-19 01:47"
-  },
-  {
    "titulo": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
    "nicho": "MERCADO",
    "manchete": "ANTHROPIC ENTRA EM ZONA RARA COM VALOR DE MERCADO ACIMA DE US$ 2 TRILHÕES APÓS DISPARADA DAS AÇÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "PETROBRAS CORTA 20,9% O PREÇO DO QUEROSENE DE AVIAÇÃO, QUEDA DE R$ 1,41 POR LITRO PARA AS DISTRIBUIDORAS NO PRIMEIRO DIA DO ANO",
    "fonte": "Money Times",
    "quando": "2027-01-01 20:17"
+  },
+  {
+   "titulo": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "REINO UNIDO RETIRA TEMPORARIAMENTE FUNCIONÁRIOS DA EMBAIXADA EM TEERÃ EM MEIO A RELATOS DE NOVOS ATAQUES DOS EUA CONTRA O IRÃ",
+   "fonte": "BBC",
+   "quando": "2027-01-01 20:48"
   }
  ]
 }
