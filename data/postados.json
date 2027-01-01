@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
-   "nicho": "POLÍTICA",
-   "manchete": "MORAES MANDA ARQUIVAR INQUÉRITO SOBRE SUPOSTA INTERFERÊNCIA DE BOLSONARO NA POLÍCIA FEDERAL",
-   "fonte": "g1",
-   "quando": "2026-12-18 22:17"
-  },
-  {
    "titulo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
    "nicho": "IA",
    "manchete": "EFF PEDE QUE GOOGLE PERMITA DESLIGAR A IA NA BUSCA E LANÇA EXTENSÃO GRATUITA QUE REMOVE RESUMOS DE IA DO GOOGLE E DO BING",
@@ -3499,6 +3492,13 @@
    "manchete": "CHINESES JÁ OCUPAM 6 DAS 25 POSIÇÕES ENTRE OS MAIS VENDIDOS DE DEZEMBRO, E BYD TEM O MESMO NÚMERO DE CARROS QUE A CHEVROLET NO TOP 25",
    "fonte": "Motor1",
    "quando": "2027-01-01 15:48"
+  },
+  {
+   "titulo": "21Shares encerra seus ETFs de Ethereum, Solana e Dogecoin",
+   "nicho": "CRIPTO",
+   "manchete": "21SHARES ENCERRA ETFS DE ETHEREUM, SOLANA E DOGECOIN, E A EMISSORA SUÍÇA VAI LIQUIDAR TRÊS FUNDOS DE STAKING E DOGECOIN",
+   "fonte": "Portal do Bitcoin",
+   "quando": "2027-01-01 16:17"
   }
  ]
 }
