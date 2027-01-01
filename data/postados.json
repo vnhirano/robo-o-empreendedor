@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tratores chineses podem abocanhar quase 20% do mercado brasileiro, aponta Cogo Inteligência",
-   "nicho": "MERCADO",
-   "manchete": "TRATORES CHINESES PODEM ABOCANHAR QUASE 20% DO MERCADO BRASILEIRO EM MEIO À RETRAÇÃO DAS VENDAS DAS MONTADORAS TRADICIONAIS",
-   "fonte": "Money Times",
-   "quando": "2026-12-18 20:47"
-  },
-  {
    "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
    "nicho": "IA",
    "manchete": "WALL STREET PROJETA RECEITAS DE TRILHÕES DE DÓLARES PARA A ANTHROPIC, ENQUANTO PESQUISADORES E LEGISLADORES PEDEM FREIO NO RITMO DA IA",
@@ -3499,6 +3492,13 @@
    "manchete": "CELINA LEÃO EXONERA TODOS OS COMISSIONADOS DO DF E BLOQUEIA 20% DAS VAGAS EM CARGOS POLÍTICOS E DE NATUREZA ESPECIAL",
    "fonte": "Poder360",
    "quando": "2027-01-01 14:18"
+  },
+  {
+   "titulo": "Lula poderá indicar 56% dos diretores de agências reguladoras em 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA PODERÁ INDICAR 56% DOS DIRETORES DE AGÊNCIAS REGULADORAS EM 2027, COM 25 VAGAS EM ABERTO NO INÍCIO DO ANO",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 14:48"
   }
  ]
 }
