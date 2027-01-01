@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "nicho": "IA",
-   "manchete": "WALL STREET PROJETA RECEITAS DE TRILHÕES DE DÓLARES PARA A ANTHROPIC, ENQUANTO PESQUISADORES E LEGISLADORES PEDEM FREIO NO RITMO DA IA",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-18 21:17"
-  },
-  {
    "titulo": "Risco fiscal limita Ibovespa em semana de recuperação em Wall Street",
    "nicho": "MERCADO",
    "manchete": "RISCO FISCAL LIMITA IBOVESPA EM SEMANA DE RECUPERAÇÃO EM WALL STREET",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA PODERÁ INDICAR 56% DOS DIRETORES DE AGÊNCIAS REGULADORAS EM 2027, COM 25 VAGAS EM ABERTO NO INÍCIO DO ANO",
    "fonte": "Poder360",
    "quando": "2027-01-01 14:48"
+  },
+  {
+   "titulo": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "nicho": "CRIPTO",
+   "manchete": "RELAY SUSPENDE SERVIÇOS EM 2027 APÓS SUSPEITA DE INVASÃO DE US$ 11 MILHÕES, MAS DIZ QUE FUNDOS DOS USUÁRIOS NÃO ESTÃO EM RISCO",
+   "fonte": "Cointelegraph",
+   "quando": "2027-01-01 15:17"
   }
  ]
 }
