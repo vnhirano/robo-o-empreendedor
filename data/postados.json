@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "GM compra fábrica no Ceará e investirá mais R$ 1,4 bilhão no Brasil",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "GM COMPRA FÁBRICA NO CEARÁ E VAI INVESTIR MAIS R$ 1,4 BILHÃO NO BRASIL",
-   "fonte": "Motor1",
-   "quando": "2026-12-18 18:47"
-  },
-  {
    "titulo": "ANÁLISE:divida",
    "nicho": "ANÁLISE",
    "manchete": "DÍVIDA BRUTA DO GOVERNO GERAL CHEGA A 83,3% DO PIB EM OUT/2026, CONTRA 71,7% ANTES DO GOVERNO LULA 3 (DEZ/2022), ALTA DE 11,6 PONTOS",
@@ -3499,6 +3492,13 @@
    "manchete": "ANO NOVO, REGRAS NOVAS: A PARTIR DESTA SEXTA, MEIS, PEQUENAS EMPRESAS E AUTÔNOMOS TÊM MUDANÇAS POR REFORMA TRIBUTÁRIA E SALÁRIO MÍNIMO",
    "fonte": "g1",
    "quando": "2027-01-01 11:48"
+  },
+  {
+   "titulo": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
+   "nicho": "POLÍTICA",
+   "manchete": "SALÁRIO MÍNIMO SOBE 7,5% E VAI A R$ 1.743 EM 2027, COM ALTA DE R$ 122 SOBRE OS R$ 1.621 DE 2026",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 12:17"
   }
  ]
 }
