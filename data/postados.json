@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Tem, mas acabou? Honda ZR-V não vende e pode estar se despedindo do Brasil",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "HONDA ZR-V EMPLACA APENAS UMA UNIDADE EM CINCO MESES E PODE ESTAR SE DESPEDINDO DO BRASIL",
-   "fonte": "Motor1",
-   "quando": "2026-12-19 12:17"
-  },
-  {
    "titulo": "Análise: O pacote fiscal passou, mas o Orçamento expôs seus limites",
    "nicho": "MERCADO",
    "manchete": "CONGRESSO APROVA ORÇAMENTO DE 2027 E DERRUBA VETOS A REAJUSTES DE SERVIDORES, DIAS DEPOIS DO PACOTE FISCAL",
@@ -3499,6 +3492,13 @@
    "manchete": "TRAVESSIAS DE MIGRANTES EM BARCOS PEQUENOS PARA O REINO UNIDO CAEM 38% EM 2026, PARA 25,6 MIL, MENOR NÍVEL EM SEIS ANOS",
    "fonte": "Al Jazeera",
    "quando": "2027-01-01 23:18"
+  },
+  {
+   "titulo": "Trump anuncia que EUA retomaram ofensiva militar contra o Irã",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP ANUNCIA QUE EUA RETOMARAM OFENSIVA MILITAR CONTRA O IRÃO E AMEAÇA DESTRUIR INFRAESTRUTURA ENERGÉTICA IRANIANA",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 23:47"
   }
  ]
 }
