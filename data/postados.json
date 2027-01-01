@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-   "nicho": "ECONOMIA",
-   "manchete": "DEMORA NA REGULAMENTAÇÃO DO REDATA AMEAÇA US$ 15 BI EM DATA CENTERS, E BRASIL JÁ PERDEU US$ 5 BI EM SEIS MESES",
-   "fonte": "g1",
-   "quando": "2026-12-19 00:18"
-  },
-  {
    "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
    "nicho": "POLÍTICA",
    "manchete": "LULA DIZ QUE O VALOR DAS EMENDAS PARLAMENTARES NO ORÇAMENTO DE 2027 É \"QUASE UM ASSALTO\"",
@@ -3499,6 +3492,13 @@
    "manchete": "BYD ENCERRA 2026 COMO QUARTA MAIOR MONTADORA DO BRASIL E QUASE DOBRA SUA PARTICIPAÇÃO DE MERCADO",
    "fonte": "UOL Notícias",
    "quando": "2027-01-01 18:18"
+  },
+  {
+   "titulo": "Light superou limite da Aneel para duração de apagões em seis de dez meses durante 2026",
+   "nicho": "EM ALTA",
+   "manchete": "LIGHT SUPERA LIMITE DA ANEEL PARA DURAÇÃO DE APAGÕES EM SEIS DOS DEZ MESES DE 2026",
+   "fonte": "Valor Econômico",
+   "quando": "2027-01-01 18:47"
   }
  ]
 }
