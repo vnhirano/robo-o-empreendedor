@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara",
-   "nicho": "POLÍTICA",
-   "manchete": "RELATOR DO ORÇAMENTO CRIA AÇÃO PARA A MESA DA CÂMARA DESTINAR R$ 40 MILHÕES PARA REFORMA DE ANEXO, DENTRO DO ORÇAMENTO DE 2027",
-   "fonte": "g1",
-   "quando": "2026-12-18 15:03"
-  },
-  {
    "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
    "nicho": "POLÍTICA",
    "manchete": "IFI ALERTA: DÍVIDA PÚBLICA PODE CHEGAR A 172% DO PIB E O AJUSTE FISCAL NECESSÁRIO AUMENTA",
@@ -3499,6 +3492,13 @@
    "manchete": "SITE E APP DA CAIXA TRAVAM NAS APOSTAS DA MEGA DA VIRADA, COM FILA VIRTUAL DE MAIS DE 54 MINUTOS, PARA UM PRÊMIO ESTIMADO EM R$ 1 BILHÃO",
    "fonte": "Poder360",
    "quando": "2027-01-01 00:47"
+  },
+  {
+   "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
+   "nicho": "POLÍTICA",
+   "manchete": "RENDA FIXA LIDERA INVESTIMENTOS EM 2026: TESOURO IPCA+ 2029 RENDE 15,38% E CDI 13,92%, ENQUANTO BITCOIN CAI 42,17%",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 01:18"
   }
  ]
 }
