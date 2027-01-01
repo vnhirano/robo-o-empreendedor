@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
-   "nicho": "PLANTÃO",
-   "manchete": "UNIÃO FECHA ACORDO PARA SALVAR O BRB COM EMPRÉSTIMO DE R$ 3 BI DA CAIXA, E FUX HOMOLOGA O NOVO ACORDO COM O DF",
-   "fonte": "O GLOBO",
-   "quando": "2026-12-18 20:17"
-  },
-  {
    "titulo": "Congresso dos EUA aprova bloqueio a carros chineses por 15 anos",
    "nicho": "AUTOMOTIVO",
    "manchete": "CONGRESSO DOS EUA APROVA BLOQUEIO DE 15 ANOS A CARROS CHINESES, E PROJETO VAI PARA TRUMP",
@@ -3499,6 +3492,13 @@
    "manchete": "ATUALIZAÇÕES DO ETHEREUM PODEM TRAVAR 317 MIL ETH DE VALIDADORES ANTIGOS EM PREPARO CONTRA RISCO QUÂNTICO",
    "fonte": "Livecoins",
    "quando": "2027-01-01 13:17"
+  },
+  {
+   "titulo": "Pessimismo com 2027 quase dobra, aponta Datafolha",
+   "nicho": "ECONOMIA",
+   "manchete": "PESSIMISMO COM 2027 QUASE DOBRA, APONTA DATAFOLHA",
+   "fonte": "ISTOÉ DINHEIRO",
+   "quando": "2027-01-01 13:47"
   }
  ]
 }
