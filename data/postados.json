@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Bradesco (BBDC4): Trabuco já tem um sucessor; veja quem assume",
-   "nicho": "MERCADO",
-   "manchete": "BRADESCO ELEGE ALEXANDRE GLÜHER PARA PRESIDIR O CONSELHO NO LUGAR DE TRABUCO, QUE VAI COMANDAR O MINISTÉRIO DA FAZENDA A PARTIR DE 2027",
-   "fonte": "Money Times",
-   "quando": "2026-12-19 02:47"
-  },
-  {
    "titulo": "Brasil precisa de ajuste fiscal de 4% do PIB, de acordo com Moody's",
    "nicho": "POLÍTICA",
    "manchete": "MOODY'S DIZ QUE BRASIL PRECISA DE AJUSTE FISCAL DE 4% DO PIB PARA AS CONTAS PÚBLICAS",
@@ -3499,6 +3492,13 @@
    "manchete": "SETE APOSTAS LEVAM R$ 129 MILHÕES CADA NA MEGA DA VIRADA",
    "fonte": "UOL Economia",
    "quando": "2027-01-01 21:17"
+  },
+  {
+   "titulo": "Cartões de crédito terão novas regras a partir desta sexta",
+   "nicho": "PLANTÃO",
+   "manchete": "CARTÃO DE CRÉDITO TERÁ NOVAS REGRAS A PARTIR DESTA SEXTA, E BANCOS VÃO MONITORAR O ROTATIVO A PARTIR DE JANEIRO DE 2027",
+   "fonte": "O GLOBO",
+   "quando": "2027-01-01 21:32"
   }
  ]
 }
