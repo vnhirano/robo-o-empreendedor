@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Risco fiscal limita Ibovespa em semana de recuperação em Wall Street",
-   "nicho": "MERCADO",
-   "manchete": "RISCO FISCAL LIMITA IBOVESPA EM SEMANA DE RECUPERAÇÃO EM WALL STREET",
-   "fonte": "VEJA",
-   "quando": "2026-12-18 21:47"
-  },
-  {
    "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
    "nicho": "POLÍTICA",
    "manchete": "MORAES MANDA ARQUIVAR INQUÉRITO SOBRE SUPOSTA INTERFERÊNCIA DE BOLSONARO NA POLÍCIA FEDERAL",
@@ -3499,6 +3492,13 @@
    "manchete": "RELAY SUSPENDE SERVIÇOS EM 2027 APÓS SUSPEITA DE INVASÃO DE US$ 11 MILHÕES, MAS DIZ QUE FUNDOS DOS USUÁRIOS NÃO ESTÃO EM RISCO",
    "fonte": "Cointelegraph",
    "quando": "2027-01-01 15:17"
+  },
+  {
+   "titulo": "Chineses já ocupam 6 das 25 posições entre os mais vendidos de dezembro",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "CHINESES JÁ OCUPAM 6 DAS 25 POSIÇÕES ENTRE OS MAIS VENDIDOS DE DEZEMBRO, E BYD TEM O MESMO NÚMERO DE CARROS QUE A CHEVROLET NO TOP 25",
+   "fonte": "Motor1",
+   "quando": "2027-01-01 15:48"
   }
  ]
 }
