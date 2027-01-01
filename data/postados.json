@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Casas Bahia (BHIA3) troca diretor financeiro e anuncia mudanças no conselho de administração",
-   "nicho": "MERCADO",
-   "manchete": "CASAS BAHIA (BHIA3) TROCA DIRETOR FINANCEIRO E MUDA CONSELHO DE ADMINISTRAÇÃO EM MEIO À RECUPERAÇÃO JUDICIAL",
-   "fonte": "Money Times",
-   "quando": "2026-12-19 01:32"
-  },
-  {
    "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
    "nicho": "ECONOMIA",
    "manchete": "DÍVIDA PÚBLICA DO MÉXICO SOBE PARA 57,4% DO PIB EM OUTUBRO, NO MAIOR NÍVEL EM 35 ANOS, E É COMPARADA À DO BRASIL",
@@ -3499,6 +3492,13 @@
    "manchete": "TOYOTA QUER FABRICAR 10 MILHÕES DE CARROS EM 2027, ALTA DE 3%, E MAIS DA METADE DA PRODUÇÃO SERÁ DE HÍBRIDOS",
    "fonte": "Motor1",
    "quando": "2027-01-01 19:47"
+  },
+  {
+   "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+   "nicho": "MERCADO",
+   "manchete": "PETROBRAS CORTA 20,9% O PREÇO DO QUEROSENE DE AVIAÇÃO, QUEDA DE R$ 1,41 POR LITRO PARA AS DISTRIBUIDORAS NO PRIMEIRO DIA DO ANO",
+   "fonte": "Money Times",
+   "quando": "2027-01-01 20:17"
   }
  ]
 }
