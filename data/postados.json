@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dívida pública pode chegar a 109,7% do PIB em 2037, diz IFI",
-   "nicho": "POLÍTICA",
-   "manchete": "IFI PROJETA DÍVIDA PÚBLICA SUBINDO 26,9 PONTOS DO PIB EM 11 ANOS E CHEGANDO A 109,7% DO PIB EM 2037",
-   "fonte": "Poder360",
-   "quando": "2026-12-18 14:32"
-  },
-  {
    "titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
    "nicho": "PLANTÃO",
    "manchete": "ARRECADAÇÃO FEDERAL BATE RECORDE EM NOVEMBRO, COM R$ 253,9 BI, E JÁ SUPERA TODO O ANO DE 2025",
@@ -3499,6 +3492,13 @@
    "manchete": "PETRÓLEO DISPARA NA ÚLTIMA SESSÃO DO ANO, FECHA EM US$ 90 E ACUMULA ALTA DE 48% EM 2026",
    "fonte": "CNN Brasil",
    "quando": "2026-12-31 23:48"
+  },
+  {
+   "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+   "nicho": "POLÍTICA",
+   "manchete": "FUX PROPÕE EXTINGUIR AS TURMAS DO STF E LIMITAR DECISÕES INDIVIDUAIS DOS MINISTROS, COM NOVAS REGRAS PARA DISTRIBUIÇÃO DE PROCESSOS E INVESTIGAÇÕES",
+   "fonte": "g1",
+   "quando": "2027-01-01 00:17"
   }
  ]
 }
