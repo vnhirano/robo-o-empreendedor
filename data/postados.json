@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso dos EUA aprova bloqueio a carros chineses por 15 anos",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "CONGRESSO DOS EUA APROVA BLOQUEIO DE 15 ANOS A CARROS CHINESES, E PROJETO VAI PARA TRUMP",
-   "fonte": "Motor1",
-   "quando": "2026-12-18 20:32"
-  },
-  {
    "titulo": "Tratores chineses podem abocanhar quase 20% do mercado brasileiro, aponta Cogo Inteligência",
    "nicho": "MERCADO",
    "manchete": "TRATORES CHINESES PODEM ABOCANHAR QUASE 20% DO MERCADO BRASILEIRO EM MEIO À RETRAÇÃO DAS VENDAS DAS MONTADORAS TRADICIONAIS",
@@ -3499,6 +3492,13 @@
    "manchete": "PESSIMISMO COM 2027 QUASE DOBRA, APONTA DATAFOLHA",
    "fonte": "ISTOÉ DINHEIRO",
    "quando": "2027-01-01 13:47"
+  },
+  {
+   "titulo": "Celina Leão exonera todos os trabalhadores comissionados do DF",
+   "nicho": "POLÍTICA",
+   "manchete": "CELINA LEÃO EXONERA TODOS OS COMISSIONADOS DO DF E BLOQUEIA 20% DAS VAGAS EM CARGOS POLÍTICOS E DE NATUREZA ESPECIAL",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 14:18"
   }
  ]
 }
