@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
-   "nicho": "CRIPTO",
-   "manchete": "FBI REVELA QUE HACKERS DA COREIA DO NORTE USARAM EMPRESA FICTÍCIA PARA OFERECER VAGAS FALSAS E ROUBAR CRIPTOMOEDAS",
-   "fonte": "Livecoins",
-   "quando": "2026-12-18 16:17"
-  },
-  {
    "titulo": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "nicho": "CRIPTO",
    "manchete": "AAVE AVALIA ALOCAR US$ 53 MILHÕES DO SEU TESOURO PARA QUITAR DÍVIDA DA KELP NA ETHEREUM, APÓS RECEITA DE LIQUIDAÇÕES EM DEZEMBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "TARCÍSIO 2 TERÁ QUE INVESTIR R$ 342 MILHÕES POR DIA E CUMPRIR UMA PROMESSA POR SEMANA PARA ATENDER PLANO ELEITORAL",
    "fonte": "Folha de S.Paulo",
    "quando": "2027-01-01 02:18"
+  },
+  {
+   "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP ACIONA LEI ANTICOMUNISTA DE 1954 DA GUERRA FRIA PARA MIRAR VÍNCULOS COM O REGIME CUBANO",
+   "fonte": "Al Jazeera",
+   "quando": "2027-01-01 02:48"
   }
  ]
 }
