@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses",
-   "nicho": "POLÍTICA",
-   "manchete": "MORAES REDUZ EM 4 ANOS E 6 MESES A PENA DE DÉBORA DO BATOM, QUE CAI PARA 9 ANOS E 6 MESES",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 11:17"
-  },
-  {
    "titulo": "Master, Deltan e Nossa Senhora: decisões divergentes levam Fachin a cobrar ministros",
    "nicho": "EM ALTA",
    "manchete": "FACHIN COBRA MINISTROS DO STF APÓS DECISÕES DIVERGENTES SOBRE MASTER, DELTAN E NOSSA SENHORA",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA BANEM CARROS CHINESES POR PELO MENOS 15 ANOS, E PEQUIM PROMETE RETALIAR",
    "fonte": "CBS News",
    "quando": "2027-01-01 22:18"
+  },
+  {
+   "titulo": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA DESLOCAM EQUIPAMENTOS MILITARES PARA POSSÍVEL NOVO ATAQUE A CUBA, DIZ JORNAL",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2027-01-01 22:48"
   }
  ]
 }
