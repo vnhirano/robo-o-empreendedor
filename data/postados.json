@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
-   "nicho": "PLANTÃO",
-   "manchete": "TRABUCO DEIXA PRESIDÊNCIA DO CONSELHO DO BRADESCO PARA ASSUMIR O MINISTÉRIO DA FAZENDA",
-   "fonte": "UOL Economia",
-   "quando": "2026-12-18 23:17"
-  },
-  {
    "titulo": "Receita Federal limita uso de outros tributos para compensar CBS",
    "nicho": "EM ALTA",
    "manchete": "RECEITA FEDERAL LIMITA USO DE OUTROS TRIBUTOS PARA COMPENSAR CBS, NOVO IMPOSTO DA REFORMA TRIBUTÁRIA",
@@ -3499,6 +3492,13 @@
    "manchete": "ETFS DE BITCOIN DOS EUA TÊM PRIMEIRA SAÍDA LÍQUIDA ANUAL: US$ 7,3 BILHÕES RETIRADOS EM 2026",
    "fonte": "Cointelegraph",
    "quando": "2027-01-01 16:47"
+  },
+  {
+   "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+   "nicho": "POLÍTICA",
+   "manchete": "LULA VETA REGRA DA LDO 2027 QUE FAZIA SÓ O EXECUTIVO BANCAR OS CORTES DE GASTOS PARA A META FISCAL, NESTA QUINTA-FEIRA (31)",
+   "fonte": "g1",
+   "quando": "2027-01-01 17:18"
   }
  ]
 }
