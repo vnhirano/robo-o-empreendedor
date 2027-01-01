@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Master, Deltan e Nossa Senhora: decisões divergentes levam Fachin a cobrar ministros",
-   "nicho": "EM ALTA",
-   "manchete": "FACHIN COBRA MINISTROS DO STF APÓS DECISÕES DIVERGENTES SOBRE MASTER, DELTAN E NOSSA SENHORA",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-19 11:47"
-  },
-  {
    "titulo": "Tem, mas acabou? Honda ZR-V não vende e pode estar se despedindo do Brasil",
    "nicho": "AUTOMOTIVO",
    "manchete": "HONDA ZR-V EMPLACA APENAS UMA UNIDADE EM CINCO MESES E PODE ESTAR SE DESPEDINDO DO BRASIL",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA DESLOCAM EQUIPAMENTOS MILITARES PARA POSSÍVEL NOVO ATAQUE A CUBA, DIZ JORNAL",
    "fonte": "Folha de S.Paulo",
    "quando": "2027-01-01 22:48"
+  },
+  {
+   "titulo": "UK migrant crossings fall to lowest level in six years in 2026",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRAVESSIAS DE MIGRANTES EM BARCOS PEQUENOS PARA O REINO UNIDO CAEM 38% EM 2026, PARA 25,6 MIL, MENOR NÍVEL EM SEIS ANOS",
+   "fonte": "Al Jazeera",
+   "quando": "2027-01-01 23:18"
   }
  ]
 }
