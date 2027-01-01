@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
-   "nicho": "POLÍTICA",
-   "manchete": "DÓLAR PODE IR DE R$ 5,50 A R$ 6 EM 2027, COM FISCAL E JUROS DOS EUA COMO PRINCIPAIS FATORES DO CÂMBIO",
-   "fonte": "InfoMoney",
-   "quando": "2026-12-19 10:47"
-  },
-  {
    "titulo": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses",
    "nicho": "POLÍTICA",
    "manchete": "MORAES REDUZ EM 4 ANOS E 6 MESES A PENA DE DÉBORA DO BATOM, QUE CAI PARA 9 ANOS E 6 MESES",
@@ -3499,6 +3492,13 @@
    "manchete": "VOLKSWAGEN EMPLACA 489 MIL VEÍCULOS NO BRASIL EM 2026",
    "fonte": "Terra",
    "quando": "2027-01-01 21:47"
+  },
+  {
+   "titulo": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "EUA BANEM CARROS CHINESES POR PELO MENOS 15 ANOS, E PEQUIM PROMETE RETALIAR",
+   "fonte": "CBS News",
+   "quando": "2027-01-01 22:18"
   }
  ]
 }
