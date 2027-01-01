@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA DIZ QUE O VALOR DAS EMENDAS PARLAMENTARES NO ORÇAMENTO DE 2027 É \"QUASE UM ASSALTO\"",
-   "fonte": "g1",
-   "quando": "2026-12-19 00:48"
-  },
-  {
    "titulo": "Preço do tomate registra alta de 651,5% em doze meses",
    "nicho": "PLANTÃO",
    "manchete": "PREÇO DO TOMATE DISPARA 651,5% EM 12 MESES E SOBE 46,8% SÓ EM NOVEMBRO NAS CEASAS",
@@ -3499,6 +3492,13 @@
    "manchete": "LIGHT SUPERA LIMITE DA ANEEL PARA DURAÇÃO DE APAGÕES EM SEIS DOS DEZ MESES DE 2026",
    "fonte": "Valor Econômico",
    "quando": "2027-01-01 18:47"
+  },
+  {
+   "titulo": "Trump aumenta para 35% tarifa sobre carros do Canadá",
+   "nicho": "POLÍTICA",
+   "manchete": "TRUMP AUMENTA PARA 35% A TARIFA SOBRE CARROS DO CANADÁ EM NOVA ESCALADA COMERCIAL COM OS EUA",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 19:17"
   }
  ]
 }
