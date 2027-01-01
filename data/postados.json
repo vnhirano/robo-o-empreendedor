@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
-   "nicho": "ECONOMIA",
-   "manchete": "RAÍZEN CONCLUI RECUPERAÇÃO EXTRAJUDICIAL DE DÍVIDAS DE R$ 61,4 BI, O MAIOR PROCESSO DO TIPO JÁ REGISTRADO NO BRASIL",
-   "fonte": "g1",
-   "quando": "2026-12-18 17:17"
-  },
-  {
    "titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
    "nicho": "ECONOMIA",
    "manchete": "LULA DIZ QUE NINGUÉM PODE GASTAR MAIS DO QUE GANHA E QUE, SE ERRAR NO CÁLCULO, 'QUEM PAGA É O POVO BRASILEIRO'",
@@ -3499,6 +3492,13 @@
    "manchete": "INCENTIVOS DE R$ 5 BILHÕES PARA DATA CENTERS VENCEM EM 2027 E DEVEM FICAR SEM USO, SEM DECRETO COM REGRAS PUBLICADO",
    "fonte": "Poder360",
    "quando": "2027-01-01 10:17"
+  },
+  {
+   "titulo": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "TRUMP DIZ QUE ESPERA QUE A FAMÍLIA CASTRO DEIXE CUBA E QUE 'TODAS AS OPÇÕES' ESTÃO NA MESA",
+   "fonte": "BBC",
+   "quando": "2027-01-01 10:48"
   }
  ]
 }
