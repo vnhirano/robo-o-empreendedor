@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Quatro carteiras de Bitcoin despertam após mais de 10 anos e movimentam US$ 92 milhões",
-   "nicho": "CRIPTO",
-   "manchete": "QUATRO CARTEIRAS DE BITCOIN PARADAS HÁ MAIS DE 10 ANOS DESPERTAM E MOVIMENTAM US$ 92 MILHÕES",
-   "fonte": "Portal do Bitcoin",
-   "quando": "2026-12-18 15:48"
-  },
-  {
    "titulo": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
    "nicho": "CRIPTO",
    "manchete": "FBI REVELA QUE HACKERS DA COREIA DO NORTE USARAM EMPRESA FICTÍCIA PARA OFERECER VAGAS FALSAS E ROUBAR CRIPTOMOEDAS",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA DIZ EM ÁUDIO QUE VAI CONTINUAR \"CUIDANDO\" DE WOLNEY QUEIROZ, QUE NÃO SERÁ RECONDUZIDO À PREVIDÊNCIA SOCIAL",
    "fonte": "Poder360",
    "quando": "2027-01-01 01:48"
+  },
+  {
+   "titulo": "Tarcísio 2 tem de investir R$ 342 mi por dia e cumprir uma promessa por semana para atender plano eleitoral",
+   "nicho": "SÃO PAULO",
+   "manchete": "TARCÍSIO 2 TERÁ QUE INVESTIR R$ 342 MILHÕES POR DIA E CUMPRIR UMA PROMESSA POR SEMANA PARA ATENDER PLANO ELEITORAL",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2027-01-01 02:18"
   }
  ]
 }
