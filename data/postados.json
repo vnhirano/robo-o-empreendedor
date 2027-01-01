@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
-   "nicho": "POLÍTICA",
-   "manchete": "DIVERGÊNCIA NO G20 IMPULSIONOU SAÍDA DE VIEIRA DO ITAMARATY, QUE DISCORDOU DE LULA POR NÃO ASSINAR DECLARAÇÃO PROPOSTA PELOS EUA",
-   "fonte": "Poder360",
-   "quando": "2026-12-18 18:17"
-  },
-  {
    "titulo": "GM compra fábrica no Ceará e investirá mais R$ 1,4 bilhão no Brasil",
    "nicho": "AUTOMOTIVO",
    "manchete": "GM COMPRA FÁBRICA NO CEARÁ E VAI INVESTIR MAIS R$ 1,4 BILHÃO NO BRASIL",
@@ -3499,6 +3492,13 @@
    "manchete": "CUBA DIZ ESTAR PRONTA PARA 'CONVERSAS SÉRIAS' COM OS EUA APÓS ATAQUE, MAS COBRA RESPEITO À SUA SOBERANIA E AO DIREITO INTERNACIONAL",
    "fonte": "Al Jazeera",
    "quando": "2027-01-01 11:17"
+  },
+  {
+   "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+   "nicho": "ECONOMIA",
+   "manchete": "ANO NOVO, REGRAS NOVAS: A PARTIR DESTA SEXTA, MEIS, PEQUENAS EMPRESAS E AUTÔNOMOS TÊM MUDANÇAS POR REFORMA TRIBUTÁRIA E SALÁRIO MÍNIMO",
+   "fonte": "g1",
+   "quando": "2027-01-01 11:48"
   }
  ]
 }
