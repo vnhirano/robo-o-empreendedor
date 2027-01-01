@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Receita Federal limita uso de outros tributos para compensar CBS",
-   "nicho": "EM ALTA",
-   "manchete": "RECEITA FEDERAL LIMITA USO DE OUTROS TRIBUTOS PARA COMPENSAR CBS, NOVO IMPOSTO DA REFORMA TRIBUTÁRIA",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-18 23:32"
-  },
-  {
    "titulo": "Lula promete prótese, e mulher diz: “Em 2005, o senhor falou a mesma coisa”",
    "nicho": "POLÍTICA",
    "manchete": "LULA PROMETE PRÓTESE DENTÁRIA A CATADORA E ELA RESPONDE: \"EM 2005, O SENHOR FALOU A MESMA COISA\"",
@@ -3499,6 +3492,13 @@
    "manchete": "LULA VETA REGRA DA LDO 2027 QUE FAZIA SÓ O EXECUTIVO BANCAR OS CORTES DE GASTOS PARA A META FISCAL, NESTA QUINTA-FEIRA (31)",
    "fonte": "g1",
    "quando": "2027-01-01 17:18"
+  },
+  {
+   "titulo": "Moraes assume STF e 5 ministros deixam tribunais em 2027",
+   "nicho": "POLÍTICA",
+   "manchete": "MORAES ASSUME O STF E 5 MINISTROS DEIXAM OS TRIBUNAIS SUPERIORES EM 2027",
+   "fonte": "Poder360",
+   "quando": "2027-01-01 17:48"
   }
  ]
 }
