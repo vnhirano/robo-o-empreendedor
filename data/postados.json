@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
-   "nicho": "ECONOMIA",
-   "manchete": "LULA ASSINA MEDIDA PROVISÓRIA QUE DÁ GARANTIAS JURÍDICAS PARA SALVAR O BRB DO ROMBO ABERTO PELO BANCO MASTER",
-   "fonte": "g1",
-   "quando": "2026-12-19 21:47"
-  },
-  {
    "titulo": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
    "nicho": "POLÍTICA",
    "manchete": "JUSTIÇA MANDA GOVERNO LULA DETALHAR SHOW DE ROGER WATERS NA POSSE E DÁ ATÉ 28 DE DEZEMBRO PARA EXPLICAR A APRESENTAÇÃO",
@@ -3499,6 +3492,13 @@
    "manchete": "PORTOS DO ORIENTE MÉDIO MANDAM NAVIOS DEIXAREM A ÁREA APÓS AMEAÇAS DO IRÃ, E QATARENERGY SUSPENDE TODAS AS OPERAÇÕES EM SEUS PORTOS",
    "fonte": "Reuters",
    "quando": "2027-01-02 14:17"
+  },
+  {
+   "titulo": "'Guerra de liminares': Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
+   "nicho": "POLÍTICA",
+   "manchete": "FACHIN PROPÕE REUNIÃO DA COMISSÃO DE REGIMENTO PARA TENTAR CONSENSO SOBRE MUDANÇAS NAS REGRAS DO STF EM MEIO À 'GUERRA DE LIMINARES'",
+   "fonte": "g1",
+   "quando": "2027-01-02 14:32"
   }
  ]
 }
