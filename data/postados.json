@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Análise: O pacote fiscal passou, mas o Orçamento expôs seus limites",
-   "nicho": "MERCADO",
-   "manchete": "CONGRESSO APROVA ORÇAMENTO DE 2027 E DERRUBA VETOS A REAJUSTES DE SERVIDORES, DIAS DEPOIS DO PACOTE FISCAL",
-   "fonte": "Money Times",
-   "quando": "2026-12-19 12:47"
-  },
-  {
    "titulo": "ANÁLISE:inflacao",
    "nicho": "ANÁLISE",
    "manchete": "IPCA EM 12 MESES CHEGA A 4,82% EM NOV/2026, ANTES 4,46% EM NOV/2025 E 12,13% NO PICO DE ABR/2022",
@@ -3499,6 +3492,13 @@
    "manchete": "TRUMP ANUNCIA QUE EUA RETOMARAM OFENSIVA MILITAR CONTRA O IRÃO E AMEAÇA DESTRUIR INFRAESTRUTURA ENERGÉTICA IRANIANA",
    "fonte": "Poder360",
    "quando": "2027-01-01 23:47"
+  },
+  {
+   "titulo": "URGENTE: Israel tentou matar Mojtaba Khamenei em ataque a Mashhad, diz Axios",
+   "nicho": "EM ALTA",
+   "manchete": "ISRAEL TENTOU MATAR O LÍDER SUPREMO DO IRÃO, MOJTABA KHAMENEI, EM ATAQUE A MASHHAD, DIZ AXIOS",
+   "fonte": "Terra Brasil Notícias",
+   "quando": "2027-01-02 00:17"
   }
  ]
 }
