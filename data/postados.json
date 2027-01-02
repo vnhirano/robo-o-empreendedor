@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
-   "nicho": "POLÍTICA",
-   "manchete": "CONGRESSO DA COLÔMBIA APROVA LEI FISCAL, MAS ELA É INSUFICIENTE PARA EQUILIBRAR AS CONTAS PÚBLICAS",
-   "fonte": "Valor Econômico",
-   "quando": "2026-12-19 18:18"
-  },
-  {
    "titulo": "Josias de Souza: Primeiro condenado do caso Master-BRB é o contribuinte",
    "nicho": "PLANTÃO",
    "manchete": "STF HOMOLOGA ACORDO ENTRE UNIÃO E DF PARA SOCORRER O BRB, EM CRISE APÓS AS OPERAÇÕES FRAUDULENTAS COM O MASTER, E JOSIAS DE SOUZA DIZ QUE O CONTRIBUINTE VAI PAGAR A CONTA",
@@ -3499,6 +3492,13 @@
    "manchete": "PERDAS COM INVASÕES A PLATAFORMAS DE CRIPTO CAEM 25% EM DEZEMBRO, PARA US$ 206 MILHÕES",
    "fonte": "Cointelegraph",
    "quando": "2027-01-02 11:17"
+  },
+  {
+   "titulo": "Roubos caem 69,3% em 4 anos na antiga Cracolândia",
+   "nicho": "POLÍTICA",
+   "manchete": "ROUBOS CAEM 69,3% EM 4 ANOS NA ANTIGA CRACOLÂNDIA, E HOMICÍDIOS RECUAM 70,6% NA MESMA ÁREA",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 11:47"
   }
  ]
 }
