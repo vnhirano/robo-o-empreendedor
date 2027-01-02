@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
-   "nicho": "POLÍTICA",
-   "manchete": "JUSTIÇA MANDA GOVERNO LULA DETALHAR SHOW DE ROGER WATERS NA POSSE E DÁ ATÉ 28 DE DEZEMBRO PARA EXPLICAR A APRESENTAÇÃO",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 22:17"
-  },
-  {
    "titulo": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
    "nicho": "POLÍTICA",
    "manchete": "LULA PUBLICA MP QUE AUTORIZA CRÉDITO DE R$ 3 BILHÕES AO BRB, BANCO ENVOLVIDO NO ROMBO DO MASTER",
@@ -3499,6 +3492,13 @@
    "manchete": "FACHIN PROPÕE REUNIÃO DA COMISSÃO DE REGIMENTO PARA TENTAR CONSENSO SOBRE MUDANÇAS NAS REGRAS DO STF EM MEIO À 'GUERRA DE LIMINARES'",
    "fonte": "g1",
    "quando": "2027-01-02 14:32"
+  },
+  {
+   "titulo": "Quem são os líderes iranianos mortos em ataque de Israel e EUA",
+   "nicho": "POLÍTICA",
+   "manchete": "MÍDIA IRANIANA CONFIRMA MORTE DE AO MENOS 3 AUTORIDADES DO IRÃ EM OFENSIVA DE ISRAEL E EUA RETOMADA NA SEXTA",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 14:49"
   }
  ]
 }
