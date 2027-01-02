@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, aponta Serasa",
-   "nicho": "EMPREENDEDORISMO",
-   "manchete": "INADIMPLÊNCIA SOBE E ATINGE 9,5 MILHÕES DE EMPRESAS EM OUTUBRO, APONTA SERASA",
-   "fonte": "CNN Brasil",
-   "quando": "2026-12-20 00:48"
-  },
-  {
    "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
    "nicho": "POLÍTICA",
    "manchete": "FACHIN CRIA COLEGIADO COM PODER DE SUSPENDER PAGAMENTO DE PRECATÓRIOS DIANTE DE SUSPEITAS DE FRAUDE",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ AMEAÇA TERMINAIS DE PETRÓLEO NO GOLFO, ARÁBIA SAUDITA DIZ QUE SUA MAIOR REFINARIA FOI ATINGIDA E TRÁFEGO EM ORMUZ PARA DE NOVO",
    "fonte": "Bloomberg",
    "quando": "2027-01-02 16:47"
+  },
+  {
+   "titulo": "Caixa anuncia programa de demissão voluntária para até 4 mil funcionários",
+   "nicho": "PLANTÃO",
+   "manchete": "CAIXA ANUNCIA PROGRAMA DE DEMISSÃO VOLUNTÁRIA PARA ATÉ 4 MIL FUNCIONÁRIOS DO BANCO PÚBLICO",
+   "fonte": "Valor Econômico",
+   "quando": "2027-01-02 17:02"
   }
  ]
 }
