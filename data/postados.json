@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
-   "nicho": "PLANTÃO",
-   "manchete": "LCI E LCA PERDEM ISENÇÃO DE IMPOSTO DE RENDA EM 2027 E QUEM INVESTE NESSAS APLICAÇÕES PASSA A PAGAR IR",
-   "fonte": "G1",
-   "quando": "2026-12-20 10:17"
-  },
-  {
    "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
    "nicho": "GEOPOLÍTICA",
    "manchete": "TRUMP ADOTA ESTRATÉGIA DE 'PRESSÃO MÁXIMA' CONTRA CUBA, COM ABORDAGEM DIFERENTE DA QUE USOU NA VENEZUELA",
@@ -3499,6 +3492,13 @@
    "manchete": "ITAMARATY ORIENTA BRASILEIROS A EVITAR VIAGENS AO ORIENTE MÉDIO APÓS NOVOS ATAQUES AO IRÃ",
    "fonte": "g1",
    "quando": "2027-01-02 18:48"
+  },
+  {
+   "titulo": "Em retomada da guerra no Oriente Médio, EUA anunciam morte do líder supremo do Irã e lançam a região em terreno perigoso",
+   "nicho": "EM ALTA",
+   "manchete": "EUA ANUNCIAM MORTE DO LÍDER SUPREMO DO IRÃ EM RETOMADA DA GUERRA NO ORIENTE MÉDIO",
+   "fonte": "O GLOBO",
+   "quando": "2027-01-02 19:17"
   }
  ]
 }
