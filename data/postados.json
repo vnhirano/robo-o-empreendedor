@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Josias de Souza: Primeiro condenado do caso Master-BRB é o contribuinte",
-   "nicho": "PLANTÃO",
-   "manchete": "STF HOMOLOGA ACORDO ENTRE UNIÃO E DF PARA SOCORRER O BRB, EM CRISE APÓS AS OPERAÇÕES FRAUDULENTAS COM O MASTER, E JOSIAS DE SOUZA DIZ QUE O CONTRIBUINTE VAI PAGAR A CONTA",
-   "fonte": "UOL Notícias",
-   "quando": "2026-12-19 18:47"
-  },
-  {
    "titulo": "ANÁLISE:alimentos",
    "nicho": "ANÁLISE",
    "manchete": "ALIMENTOS E BEBIDAS SOBEM 7,5% EM 12 MESES ATÉ NOV/2026, ANTES 3,9% EM NOV/2025",
@@ -3499,6 +3492,13 @@
    "manchete": "ROUBOS CAEM 69,3% EM 4 ANOS NA ANTIGA CRACOLÂNDIA, E HOMICÍDIOS RECUAM 70,6% NA MESMA ÁREA",
    "fonte": "Poder360",
    "quando": "2027-01-02 11:47"
+  },
+  {
+   "titulo": "Alvo de ataques, Irã bombardeia aliados dos EUA no Oriente Médio",
+   "nicho": "EM ALTA",
+   "manchete": "IRÃ BOMBARDEIA ALIADOS DOS EUA NO ORIENTE MÉDIO, DEPOIS DE SER ALVO DE ATAQUES AMERICANOS",
+   "fonte": "Metrópoles",
+   "quando": "2027-01-02 12:17"
   }
  ]
 }
