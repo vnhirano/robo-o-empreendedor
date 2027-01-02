@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "TRUMP ADOTA ESTRATÉGIA DE 'PRESSÃO MÁXIMA' CONTRA CUBA, COM ABORDAGEM DIFERENTE DA QUE USOU NA VENEZUELA",
-   "fonte": "BBC",
-   "quando": "2026-12-20 10:32"
-  },
-  {
    "titulo": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
    "nicho": "GEOPOLÍTICA",
    "manchete": "SEGUNDO COALIZÃO LIDERADA PELA ARÁBIA SAUDITA, DRONE HUTI ATINGE INSTALAÇÃO DE GÁS EM JEDÁ HORAS APÓS AMEAÇAR PORTOS SAUDITAS DO MAR VERMELHO",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA ANUNCIAM MORTE DO LÍDER SUPREMO DO IRÃ EM RETOMADA DA GUERRA NO ORIENTE MÉDIO",
    "fonte": "O GLOBO",
    "quando": "2027-01-02 19:17"
+  },
+  {
+   "titulo": "America already had an inflation problem. The new strikes on Iran make it harder for the Fed to solve.",
+   "nicho": "MERCADO",
+   "manchete": "INFLAÇÃO NOS EUA JÁ ERA UM PROBLEMA, E OS NOVOS ATAQUES AO IRÃ DIFICULTAM A VIDA DO FED PARA CONTER OS PREÇOS",
+   "fonte": "MarketWatch",
+   "quando": "2027-01-02 19:33"
   }
  ]
 }
