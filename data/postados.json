@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "ANÁLISE:alimentos",
-   "nicho": "ANÁLISE",
-   "manchete": "ALIMENTOS E BEBIDAS SOBEM 7,5% EM 12 MESES ATÉ NOV/2026, ANTES 3,9% EM NOV/2025",
-   "fonte": "Banco Central",
-   "quando": "2026-12-19 19:02"
-  },
-  {
    "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO ACEITA PEDIDO DE CONFEDERAÇÕES E PROPÕE AO STF ADIAR PARA MARÇO DE 2027 NOVO TRIBUTO FEDERAL SOBRE CONSUMO E IMPOSTO DO PECADO",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ BOMBARDEIA ALIADOS DOS EUA NO ORIENTE MÉDIO, DEPOIS DE SER ALVO DE ATAQUES AMERICANOS",
    "fonte": "Metrópoles",
    "quando": "2027-01-02 12:17"
+  },
+  {
+   "titulo": "Jéssica Sant'Ana: Dívida, baixo crescimento e pressão por gastos desafiam economia de Lula 4",
+   "nicho": "ECONOMIA",
+   "manchete": "ECONOMIA DE LULA 4 ENFRENTA DÍVIDA ALTA, BAIXO CRESCIMENTO E PRESSÃO POR MAIS GASTOS",
+   "fonte": "UOL Economia",
+   "quando": "2027-01-02 12:32"
   }
  ]
 }
