@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
-   "nicho": "ECONOMIA",
-   "manchete": "GASTOS DE TURISTAS ESTRANGEIROS NO BRASIL BATEM RECORDE DO PERÍODO E CHEGAM A US$ 10,1 BILHÕES ENTRE JANEIRO E NOVEMBRO",
-   "fonte": "G1",
-   "quando": "2026-12-19 15:18"
-  },
-  {
    "titulo": "Fim da escala 6×1 põe conta bilionária na mesa do varejo às vésperas do Natal",
    "nicho": "MERCADO",
    "manchete": "FIM DA 6X1 PÕE CONTA BILIONÁRIA NA MESA DO VAREJO ÀS VÉSPERAS DO NATAL, COM TRANSIÇÃO PARA A ESCALA 5X2 A PARTIR DE QUARTA, 16",
@@ -3499,6 +3492,13 @@
    "manchete": "PETRÓLEO SOBE E BITCOIN CAI APÓS EUA E ISRAEL LANÇAREM NOVOS ATAQUES AO IRÃO, COM PREÇOS DO PETRÓLEO PUXADOS EM PLATAFORMAS OFFSHORE",
    "fonte": "MarketWatch",
    "quando": "2027-01-02 01:33"
+  },
+  {
+   "titulo": "Feminicídios na capital paulista caem 17,8% em 2026",
+   "nicho": "POLÍTICA",
+   "manchete": "FEMINICÍDIOS NA CAPITAL PAULISTA CAEM 17,8% EM 2026, ENQUANTO PRISÕES POR VIOLÊNCIA DOMÉSTICA SOBEM 40,4%",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 01:47"
   }
  ]
 }
