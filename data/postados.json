@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO ACEITA PEDIDO DE CONFEDERAÇÕES E PROPÕE AO STF ADIAR PARA MARÇO DE 2027 NOVO TRIBUTO FEDERAL SOBRE CONSUMO E IMPOSTO DO PECADO",
-   "fonte": "g1",
-   "quando": "2026-12-19 19:17"
-  },
-  {
    "titulo": "Receita Federal recupera R$ 30 bilhões em negociações tributárias",
    "nicho": "POLÍTICA",
    "manchete": "RECEITA FEDERAL DIZ TER RECUPERADO R$ 30 BILHÕES EM NEGOCIAÇÕES TRIBUTÁRIAS, COM ACORDOS COM AMERICANAS E RAÍZEN",
@@ -3499,6 +3492,13 @@
    "manchete": "ECONOMIA DE LULA 4 ENFRENTA DÍVIDA ALTA, BAIXO CRESCIMENTO E PRESSÃO POR MAIS GASTOS",
    "fonte": "UOL Economia",
    "quando": "2027-01-02 12:32"
+  },
+  {
+   "titulo": "Casa Branca diz que Irã tinha planos para matar Trump e JD Vance",
+   "nicho": "POLÍTICA",
+   "manchete": "CASA BRANCA DIZ QUE IRÃ TINHA PLANOS PARA MATAR TRUMP E JD VANCE E DIVULGA DOCUMENTOS PARA JUSTIFICAR NOVA OFENSIVA MILITAR",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 12:48"
   }
  ]
 }
