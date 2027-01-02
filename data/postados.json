@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "TRE-PR diz só ter sido notificado sobre Dallagnol após início da diplomação",
-   "nicho": "MERCADO",
-   "manchete": "TRE-PR DIZ QUE SÓ FOI NOTIFICADO SOBRE DALLAGNOL APÓS O INÍCIO DA DIPLOMAÇÃO E EXPLICA A FLÁVIO DINO POR QUE DIPLOMOU O SENADOR ELEITO",
-   "fonte": "Money Times",
-   "quando": "2026-12-19 17:18"
-  },
-  {
    "titulo": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "nicho": "GEOPOLÍTICA",
    "manchete": "ROMÊNIA ACUSA RÚSSIA DE ATACAR TRÊS NAVIOS CARGUEIROS EM ÁGUAS DA OTAN",
@@ -3499,6 +3492,13 @@
    "manchete": "ASSESSOR DO LÍDER SUPREMO DO IRÃO É MORTO EM ATAQUE DE ISRAEL E EUA",
    "fonte": "Poder360",
    "quando": "2027-01-02 10:19"
+  },
+  {
+   "titulo": "EUA dizem que Cuba depende da China para desenvolver drones",
+   "nicho": "POLÍTICA",
+   "manchete": "RELATÓRIO DA INTELIGÊNCIA DOS EUA DIZ QUE CUBA DEPENDE DA CHINA PARA DESENVOLVER SEU PROGRAMA DE DRONES",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 10:47"
   }
  ]
 }
