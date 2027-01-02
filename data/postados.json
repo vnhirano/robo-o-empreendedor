@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Manchas de óleo atingem 11 praias de Pernambuco, Rio Grande do Norte e Paraíba",
-   "nicho": "PLANTÃO",
-   "manchete": "MANCHAS DE ÓLEO ATINGEM 11 PRAIAS DE PERNAMBUCO, RIO GRANDE DO NORTE E PARAÍBA",
-   "fonte": "G1",
-   "quando": "2026-12-20 01:47"
-  },
-  {
    "titulo": "EUA atacam barco perto da Colômbia; 3 pessoas são resgatadas",
    "nicho": "POLÍTICA",
    "manchete": "EUA ATACAM BARCO PERTO DA COLÔMBIA; COMANDO SUL DIZ QUE EMBARCAÇÃO ESTAVA ENVOLVIDA NO NARCOTRÁFICO E 3 PESSOAS FORAM RESGATADAS",
@@ -3499,6 +3492,13 @@
    "manchete": "CELINA LEÃO PROMETE 'CHOQUE DE REDUÇÃO DE GASTOS' NO BRB, COM CORTES E PLANO DE DEMISSÃO EM BREVE",
    "fonte": "Money Times",
    "quando": "2027-01-02 17:17"
+  },
+  {
+   "titulo": "8 motivos para NÃO usar o agente de IA Muse",
+   "nicho": "IA",
+   "manchete": "MUSE, AGENTE DE IA DA META, ULTRAPASSA 10 MILHÕES DE DOWNLOADS E CHEGA AO TOPO DA APP STORE",
+   "fonte": "Canaltech",
+   "quando": "2027-01-02 17:48"
   }
  ]
 }
