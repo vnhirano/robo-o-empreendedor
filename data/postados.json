@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Após queda, Custo Brasil volta a subir na gestão Lula e chega a R$ 3,5 trilhões",
-   "nicho": "ECONOMIA",
-   "manchete": "CUSTO BRASIL VOLTA A SUBIR NA GESTÃO LULA E CHEGA A R$ 3,5 TRILHÕES, DEPOIS DE QUEDA",
-   "fonte": "Gazeta do Povo",
-   "quando": "2026-12-19 21:17"
-  },
-  {
    "titulo": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
    "nicho": "ECONOMIA",
    "manchete": "LULA ASSINA MEDIDA PROVISÓRIA QUE DÁ GARANTIAS JURÍDICAS PARA SALVAR O BRB DO ROMBO ABERTO PELO BANCO MASTER",
@@ -3499,6 +3492,13 @@
    "manchete": "GOVERNO LULA FALA EM PENTE-FINO DESDE 2023, MAS A UNIÃO GASTOU R$ 86 BI A MAIS DO QUE O ESPERADO COM BENEFÍCIOS",
    "fonte": "Poder360",
    "quando": "2027-01-02 14:02"
+  },
+  {
+   "titulo": "Middle East ports order vessels to leave after Iran threats",
+   "nicho": "PLANTÃO",
+   "manchete": "PORTOS DO ORIENTE MÉDIO MANDAM NAVIOS DEIXAREM A ÁREA APÓS AMEAÇAS DO IRÃ, E QATARENERGY SUSPENDE TODAS AS OPERAÇÕES EM SEUS PORTOS",
+   "fonte": "Reuters",
+   "quando": "2027-01-02 14:17"
   }
  ]
 }
