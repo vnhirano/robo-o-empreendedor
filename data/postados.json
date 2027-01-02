@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-   "nicho": "POLÍTICA",
-   "manchete": "FACHIN CRIA COLEGIADO COM PODER DE SUSPENDER PAGAMENTO DE PRECATÓRIOS DIANTE DE SUSPEITAS DE FRAUDE",
-   "fonte": "Poder360",
-   "quando": "2026-12-20 01:17"
-  },
-  {
    "titulo": "Manchas de óleo atingem 11 praias de Pernambuco, Rio Grande do Norte e Paraíba",
    "nicho": "PLANTÃO",
    "manchete": "MANCHAS DE ÓLEO ATINGEM 11 PRAIAS DE PERNAMBUCO, RIO GRANDE DO NORTE E PARAÍBA",
@@ -3499,6 +3492,13 @@
    "manchete": "CAIXA ANUNCIA PROGRAMA DE DEMISSÃO VOLUNTÁRIA PARA ATÉ 4 MIL FUNCIONÁRIOS DO BANCO PÚBLICO",
    "fonte": "Valor Econômico",
    "quando": "2027-01-02 17:02"
+  },
+  {
+   "titulo": "Celina Leão: ‘Expectativa sobre BRB é positiva; vamos ter choque de gestão e corte de gastos’",
+   "nicho": "MERCADO",
+   "manchete": "CELINA LEÃO PROMETE 'CHOQUE DE REDUÇÃO DE GASTOS' NO BRB, COM CORTES E PLANO DE DEMISSÃO EM BREVE",
+   "fonte": "Money Times",
+   "quando": "2027-01-02 17:17"
   }
  ]
 }
