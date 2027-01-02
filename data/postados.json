@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "SEGUNDO COALIZÃO LIDERADA PELA ARÁBIA SAUDITA, DRONE HUTI ATINGE INSTALAÇÃO DE GÁS EM JEDÁ HORAS APÓS AMEAÇAR PORTOS SAUDITAS DO MAR VERMELHO",
-   "fonte": "Al Jazeera",
-   "quando": "2026-12-20 10:48"
-  },
-  {
    "titulo": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
    "nicho": "POLÍTICA",
    "manchete": "DALLAGNOL, JÁ DIPLOMADO, TEM MAIORIA NO TSE PARA SER CASSADO; JULGAMENTO É SUSPENSO APÓS PEDIDO DE VISTA DE MENDONÇA",
@@ -3499,6 +3492,13 @@
    "manchete": "INFLAÇÃO NOS EUA JÁ ERA UM PROBLEMA, E OS NOVOS ATAQUES AO IRÃ DIFICULTAM A VIDA DO FED PARA CONTER OS PREÇOS",
    "fonte": "MarketWatch",
    "quando": "2027-01-02 19:33"
+  },
+  {
+   "titulo": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+   "nicho": "ECONOMIA",
+   "manchete": "ECONOMISTA ALERTA QUE CONFLITO NO ORIENTE MÉDIO PODE LEVAR O MUNDO MAIS PERTO DE RECESSÃO, COM ALTA DA ENERGIA, DOS JUROS E DA INFLAÇÃO",
+   "fonte": "g1",
+   "quando": "2027-01-02 19:47"
   }
  ]
 }
