@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Europa recua e propõe manter espaço para carros à combustão",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "PARLAMENTO EUROPEU RECUA E PROPÕE MANTER ESPAÇO PARA CARROS À COMBUSTÃO, COM CORTE DE ATÉ 95% NAS EMISSÕES DE CO₂ EM 2035, EM VEZ DE EMISSÃO ZERO",
-   "fonte": "AutoPapo",
-   "quando": "2026-12-19 23:48"
-  },
-  {
    "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "nicho": "IA",
    "manchete": "CONTROLADOR DA FAA DENUNCIA QUE IMPLANTAÇÃO APRESSADA DE IA NO CONTROLE AÉREO DOS EUA DEIXA COLEGAS 'CONFUSOS E FRUSTRADOS'",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ ATACA EMBAIXADAS DOS EUA NO IRAQUE, ARÁBIA SAUDITA E QATAR, EM RESPOSTA À RETOMADA DA OFENSIVA MILITAR",
    "fonte": "Poder360",
    "quando": "2027-01-02 15:47"
+  },
+  {
+   "titulo": "Tesla bate recorde e vende 1,84 milhão de carros em 2026, impulsionada pelo Model Y",
+   "nicho": "AUTOMOTIVO",
+   "manchete": "TESLA BATE RECORDE E VENDE 1,84 MILHÃO DE CARROS EM 2026, IMPULSIONADA PELO MODEL Y",
+   "fonte": "Bloomberg Línea Brasil",
+   "quando": "2027-01-02 16:17"
   }
  ]
 }
