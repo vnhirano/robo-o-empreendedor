@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "IRÃ AMPLIA ATAQUES PARA ALÉM DO ESTREITO DE ORMUZ E AMEAÇA SUFOCAR FORNECIMENTO DE PETRÓLEO",
-   "fonte": "CNN Brasil",
-   "quando": "2026-12-19 20:17"
-  },
-  {
    "titulo": "Presidente de Cuba diz que transformará país em 'inferno na Terra' para eventuais invasores",
    "nicho": "GEOPOLÍTICA",
    "manchete": "PRESIDENTE DE CUBA DIZ QUE VAI TRANSFORMAR O PAÍS EM 'INFERNO NA TERRA' PARA EVENTUAIS INVASORES",
@@ -3499,6 +3492,13 @@
    "manchete": "VOLUME DIÁRIO DE OPÇÕES NA B3 SOBE 79% EM 2026, DE R$ 781 MILHÕES PARA R$ 1,4 BILHÃO, COM MAIS INVESTIDORES NO MERCADO",
    "fonte": "Money Times",
    "quando": "2027-01-02 13:18"
+  },
+  {
+   "titulo": "Após \"ocorrência de segurança\", Pix do BRB segue indisponível pelo 4° dia",
+   "nicho": "PLANTÃO",
+   "manchete": "PIX DO BRB SEGUE INDISPONÍVEL PELO 4º DIA APÓS 'OCORRÊNCIA DE SEGURANÇA'; SERVIDOR DO TOCANTINS SEM RECEBER SALÁRIO",
+   "fonte": "Metrópoles",
+   "quando": "2027-01-02 13:47"
   }
  ]
 }
