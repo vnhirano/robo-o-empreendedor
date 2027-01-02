@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade",
-   "nicho": "CRIPTO",
-   "manchete": "JUSTIÇA DÁ 30 DIAS PARA ESPOSA VENEZUELANA DO FARAÓ DOS BITCOINS ENTREGAR SENHAS DE CRIPTOMOEDAS EM TROCA DA LIBERDADE",
-   "fonte": "Livecoins",
-   "quando": "2026-12-19 23:18"
-  },
-  {
    "titulo": "Europa recua e propõe manter espaço para carros à combustão",
    "nicho": "AUTOMOTIVO",
    "manchete": "PARLAMENTO EUROPEU RECUA E PROPÕE MANTER ESPAÇO PARA CARROS À COMBUSTÃO, COM CORTE DE ATÉ 95% NAS EMISSÕES DE CO₂ EM 2035, EM VEZ DE EMISSÃO ZERO",
@@ -3499,6 +3492,13 @@
    "manchete": "REFORMA TRIBUTÁRIA ADIADA: COBRANÇA DA CBS, COM ALÍQUOTA DE 10,5%, SÓ COMEÇA EM MARÇO, ENQUANTO O IBS JÁ TEM ALÍQUOTA NESTE ANO",
    "fonte": "g1",
    "quando": "2027-01-02 15:17"
+  },
+  {
+   "titulo": "Irã ataca embaixadas dos EUA no Iraque, Arábia Saudita e Qatar",
+   "nicho": "POLÍTICA",
+   "manchete": "IRÃ ATACA EMBAIXADAS DOS EUA NO IRAQUE, ARÁBIA SAUDITA E QATAR, EM RESPOSTA À RETOMADA DA OFENSIVA MILITAR",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 15:47"
   }
  ]
 }
