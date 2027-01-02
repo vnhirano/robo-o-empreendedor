@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
-   "nicho": "POLÍTICA",
-   "manchete": "MORAES ASSINA REDUÇÃO DE PENA DE MAIS 40 CONDENADOS COM A LEI DA DOSIMETRIA, E SOBE PARA 107 O NÚMERO DE BENEFICIADOS",
-   "fonte": "g1",
-   "quando": "2026-12-19 16:47"
-  },
-  {
    "titulo": "TRE-PR diz só ter sido notificado sobre Dallagnol após início da diplomação",
    "nicho": "MERCADO",
    "manchete": "TRE-PR DIZ QUE SÓ FOI NOTIFICADO SOBRE DALLAGNOL APÓS O INÍCIO DA DIPLOMAÇÃO E EXPLICA A FLÁVIO DINO POR QUE DIPLOMOU O SENADOR ELEITO",
@@ -3499,6 +3492,13 @@
    "manchete": "EUA LANÇAM \"MÃE DE TODAS AS BOMBAS\" NO IRÃ",
    "fonte": "UOL Notícias",
    "quando": "2027-01-02 02:47"
+  },
+  {
+   "titulo": "Assessor do líder supremo do Irã é morto em ataque de Israel e EUA",
+   "nicho": "POLÍTICA",
+   "manchete": "ASSESSOR DO LÍDER SUPREMO DO IRÃO É MORTO EM ATAQUE DE ISRAEL E EUA",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 10:19"
   }
  ]
 }
