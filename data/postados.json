@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Jair Renan é diplomado e mostra foto de Flávio com faixa presidencial",
-   "nicho": "POLÍTICA",
-   "manchete": "JAIR RENAN É DIPLOMADO DEPUTADO FEDERAL POR SC E PUBLICA FOTO DE FLÁVIO COM FAIXA PRESIDENCIAL",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 13:48"
-  },
-  {
    "titulo": "Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027",
    "nicho": "MERCADO",
    "manchete": "IFI PREVÊ MELHORA DE R$ 21,6 BI NO RESULTADO PRIMÁRIO EM 2027, MAS MINISTRO DO PLANEJAMENTO VÊ CHANCE DE SUPERÁVIT DE R$ 80 BI",
@@ -3499,6 +3492,13 @@
    "manchete": "EM MEIO A CRISE ECONÔMICA, CUBA CELEBRA ANIVERSÁRIO DA REVOLUÇÃO DE 1959 COM MEDO DE NOVOS ATAQUES",
    "fonte": "Al Jazeera",
    "quando": "2027-01-02 00:33"
+  },
+  {
+   "titulo": "Irã reage a ataque dos EUA e lança mísseis contra Israel",
+   "nicho": "POLÍTICA",
+   "manchete": "IRÃ REAGE A NOVO ATAQUE DOS EUA E LANÇA MÍSSEIS CONTRA ISRAEL, DEPOIS QUE TRUMP ANUNCIOU NOVA OFENSIVA CONTRA O TERRITÓRIO IRANIANO",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 00:47"
   }
  ]
 }
