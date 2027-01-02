@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
-   "nicho": "POLÍTICA",
-   "manchete": "LULA PUBLICA MP QUE AUTORIZA CRÉDITO DE R$ 3 BILHÕES AO BRB, BANCO ENVOLVIDO NO ROMBO DO MASTER",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 22:47"
-  },
-  {
    "titulo": "Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade",
    "nicho": "CRIPTO",
    "manchete": "JUSTIÇA DÁ 30 DIAS PARA ESPOSA VENEZUELANA DO FARAÓ DOS BITCOINS ENTREGAR SENHAS DE CRIPTOMOEDAS EM TROCA DA LIBERDADE",
@@ -3499,6 +3492,13 @@
    "manchete": "MÍDIA IRANIANA CONFIRMA MORTE DE AO MENOS 3 AUTORIDADES DO IRÃ EM OFENSIVA DE ISRAEL E EUA RETOMADA NA SEXTA",
    "fonte": "Poder360",
    "quando": "2027-01-02 14:49"
+  },
+  {
+   "titulo": "Reforma tributária: veja as regras para nano, microempreendedores, empresas do Simples e saiba quem precisa de CNPJ técnico",
+   "nicho": "POLÍTICA",
+   "manchete": "REFORMA TRIBUTÁRIA ADIADA: COBRANÇA DA CBS, COM ALÍQUOTA DE 10,5%, SÓ COMEÇA EM MARÇO, ENQUANTO O IBS JÁ TEM ALÍQUOTA NESTE ANO",
+   "fonte": "g1",
+   "quando": "2027-01-02 15:17"
   }
  ]
 }
