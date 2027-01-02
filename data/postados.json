@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Presidente de Cuba diz que transformará país em 'inferno na Terra' para eventuais invasores",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "PRESIDENTE DE CUBA DIZ QUE VAI TRANSFORMAR O PAÍS EM 'INFERNO NA TERRA' PARA EVENTUAIS INVASORES",
-   "fonte": "Folha de S.Paulo",
-   "quando": "2026-12-19 20:48"
-  },
-  {
    "titulo": "Após queda, Custo Brasil volta a subir na gestão Lula e chega a R$ 3,5 trilhões",
    "nicho": "ECONOMIA",
    "manchete": "CUSTO BRASIL VOLTA A SUBIR NA GESTÃO LULA E CHEGA A R$ 3,5 TRILHÕES, DEPOIS DE QUEDA",
@@ -3499,6 +3492,13 @@
    "manchete": "PIX DO BRB SEGUE INDISPONÍVEL PELO 4º DIA APÓS 'OCORRÊNCIA DE SEGURANÇA'; SERVIDOR DO TOCANTINS SEM RECEBER SALÁRIO",
    "fonte": "Metrópoles",
    "quando": "2027-01-02 13:47"
+  },
+  {
+   "titulo": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam",
+   "nicho": "POLÍTICA",
+   "manchete": "GOVERNO LULA FALA EM PENTE-FINO DESDE 2023, MAS A UNIÃO GASTOU R$ 86 BI A MAIS DO QUE O ESPERADO COM BENEFÍCIOS",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 14:02"
   }
  ]
 }
