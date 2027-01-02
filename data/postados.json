@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "JETOUR vende 10 mil carros no Brasil e investe R$ 800 milhões",
-   "nicho": "AUTOMOTIVO",
-   "manchete": "JETOUR VENDE 10 MIL CARROS NO BRASIL E INVESTE R$ 800 MILHÕES",
-   "fonte": "Terra",
-   "quando": "2026-12-20 02:47"
-  },
-  {
    "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
    "nicho": "PLANTÃO",
    "manchete": "LCI E LCA PERDEM ISENÇÃO DE IMPOSTO DE RENDA EM 2027 E QUEM INVESTE NESSAS APLICAÇÕES PASSA A PAGAR IR",
@@ -3499,6 +3492,13 @@
    "manchete": "RUBIO DIZ QUE CLÉRIGOS QUE GOVERNAM O IRÃ TÊM 'VISÃO APOCALÍPTICA' E DEFENDE CONTINUIDADE DA OFENSIVA MILITAR",
    "fonte": "Poder360",
    "quando": "2027-01-02 18:32"
+  },
+  {
+   "titulo": "Itamaraty emite alerta e orienta brasileiros a evitarem viagens para países do Oriente Médio após ataques ao Irã",
+   "nicho": "POLÍTICA",
+   "manchete": "ITAMARATY ORIENTA BRASILEIROS A EVITAR VIAGENS AO ORIENTE MÉDIO APÓS NOVOS ATAQUES AO IRÃ",
+   "fonte": "g1",
+   "quando": "2027-01-02 18:48"
   }
  ]
 }
