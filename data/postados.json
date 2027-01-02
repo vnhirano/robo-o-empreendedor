@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Receita Federal recupera R$ 30 bilhões em negociações tributárias",
-   "nicho": "POLÍTICA",
-   "manchete": "RECEITA FEDERAL DIZ TER RECUPERADO R$ 30 BILHÕES EM NEGOCIAÇÕES TRIBUTÁRIAS, COM ACORDOS COM AMERICANAS E RAÍZEN",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 19:47"
-  },
-  {
    "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
    "nicho": "GEOPOLÍTICA",
    "manchete": "IRÃ AMPLIA ATAQUES PARA ALÉM DO ESTREITO DE ORMUZ E AMEAÇA SUFOCAR FORNECIMENTO DE PETRÓLEO",
@@ -3499,6 +3492,13 @@
    "manchete": "CASA BRANCA DIZ QUE IRÃ TINHA PLANOS PARA MATAR TRUMP E JD VANCE E DIVULGA DOCUMENTOS PARA JUSTIFICAR NOVA OFENSIVA MILITAR",
    "fonte": "Poder360",
    "quando": "2027-01-02 12:48"
+  },
+  {
+   "titulo": "Entenda como lidar com um desafio importante do mercado de opções para buscar ganhos de até 650%",
+   "nicho": "MERCADO",
+   "manchete": "VOLUME DIÁRIO DE OPÇÕES NA B3 SOBE 79% EM 2026, DE R$ 781 MILHÕES PARA R$ 1,4 BILHÃO, COM MAIS INVESTIDORES NO MERCADO",
+   "fonte": "Money Times",
+   "quando": "2027-01-02 13:18"
   }
  ]
 }
