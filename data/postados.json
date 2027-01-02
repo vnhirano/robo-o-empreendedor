@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
-   "nicho": "POLÍTICA",
-   "manchete": "GOVERNO TRUMP PREPARA DEPORTAÇÃO DE 4.400 REFUGIADOS DA SOMÁLIA, E RUBIO DIZ QUE O GRUPO REPRESENTA 'RISCO À POLÍTICA EXTERNA'",
-   "fonte": "Poder360",
-   "quando": "2026-12-20 02:18"
-  },
-  {
    "titulo": "JETOUR vende 10 mil carros no Brasil e investe R$ 800 milhões",
    "nicho": "AUTOMOTIVO",
    "manchete": "JETOUR VENDE 10 MIL CARROS NO BRASIL E INVESTE R$ 800 MILHÕES",
@@ -3499,6 +3492,13 @@
    "manchete": "IRÃ DIZ QUE ATINGIU BASE BRITÂNICA NO CHIPRE ENQUANTO AMEAÇAS AÉREAS ERAM INTERCEPTADAS",
    "fonte": "Reuters",
    "quando": "2027-01-02 18:17"
+  },
+  {
+   "titulo": "Rubio diz que Irã é governado por clérigos com “visão apocalíptica”",
+   "nicho": "POLÍTICA",
+   "manchete": "RUBIO DIZ QUE CLÉRIGOS QUE GOVERNAM O IRÃ TÊM 'VISÃO APOCALÍPTICA' E DEFENDE CONTINUIDADE DA OFENSIVA MILITAR",
+   "fonte": "Poder360",
+   "quando": "2027-01-02 18:32"
   }
  ]
 }
