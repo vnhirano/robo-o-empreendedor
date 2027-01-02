@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Fim da escala 6×1 põe conta bilionária na mesa do varejo às vésperas do Natal",
-   "nicho": "MERCADO",
-   "manchete": "FIM DA 6X1 PÕE CONTA BILIONÁRIA NA MESA DO VAREJO ÀS VÉSPERAS DO NATAL, COM TRANSIÇÃO PARA A ESCALA 5X2 A PARTIR DE QUARTA, 16",
-   "fonte": "Money Times",
-   "quando": "2026-12-19 15:48"
-  },
-  {
    "titulo": "Deltan é vítima de infame perseguição, diz Everardo Maciel",
    "nicho": "POLÍTICA",
    "manchete": "EX-SECRETÁRIO DA RECEITA, EVERARDO MACIEL, DIZ QUE ARGUMENTOS PARA IMPEDIR A DIPLOMAÇÃO DE DELTAN SÃO \"PÍFIOS\"",
@@ -3499,6 +3492,13 @@
    "manchete": "FEMINICÍDIOS NA CAPITAL PAULISTA CAEM 17,8% EM 2026, ENQUANTO PRISÕES POR VIOLÊNCIA DOMÉSTICA SOBEM 40,4%",
    "fonte": "Poder360",
    "quando": "2027-01-02 01:47"
+  },
+  {
+   "titulo": "Premiê de Israel afirma que ofensiva junto aos EUA mira programa nuclear do Irã",
+   "nicho": "GEOPOLÍTICA",
+   "manchete": "PREMIÊ DE ISRAEL AFIRMA QUE OFENSIVA JUNTO AOS EUA MIRA PROGRAMA NUCLEAR DO IRÃ",
+   "fonte": "Folha de S.Paulo",
+   "quando": "2027-01-02 02:17"
   }
  ]
 }
