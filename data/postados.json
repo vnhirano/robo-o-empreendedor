@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "nicho": "IA",
-   "manchete": "CONTROLADOR DA FAA DENUNCIA QUE IMPLANTAÇÃO APRESSADA DE IA NO CONTROLE AÉREO DOS EUA DEIXA COLEGAS 'CONFUSOS E FRUSTRADOS'",
-   "fonte": "TechCrunch",
-   "quando": "2026-12-20 00:18"
-  },
-  {
    "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, aponta Serasa",
    "nicho": "EMPREENDEDORISMO",
    "manchete": "INADIMPLÊNCIA SOBE E ATINGE 9,5 MILHÕES DE EMPRESAS EM OUTUBRO, APONTA SERASA",
@@ -3499,6 +3492,13 @@
    "manchete": "TESLA BATE RECORDE E VENDE 1,84 MILHÃO DE CARROS EM 2026, IMPULSIONADA PELO MODEL Y",
    "fonte": "Bloomberg Línea Brasil",
    "quando": "2027-01-02 16:17"
+  },
+  {
+   "titulo": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy",
+   "nicho": "PLANTÃO",
+   "manchete": "IRÃ AMEAÇA TERMINAIS DE PETRÓLEO NO GOLFO, ARÁBIA SAUDITA DIZ QUE SUA MAIOR REFINARIA FOI ATINGIDA E TRÁFEGO EM ORMUZ PARA DE NOVO",
+   "fonte": "Bloomberg",
+   "quando": "2027-01-02 16:47"
   }
  ]
 }
