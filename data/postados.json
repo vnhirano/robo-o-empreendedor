@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
-   "nicho": "POLÍTICA",
-   "manchete": "STF CONDENA TAGLIAFERRO, EX-ASSESSOR DE MORAES, A 11 ANOS DE PRISÃO",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 14:47"
-  },
-  {
    "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
    "nicho": "ECONOMIA",
    "manchete": "GASTOS DE TURISTAS ESTRANGEIROS NO BRASIL BATEM RECORDE DO PERÍODO E CHEGAM A US$ 10,1 BILHÕES ENTRE JANEIRO E NOVEMBRO",
@@ -3499,6 +3492,13 @@
    "manchete": "APAGÃO NO RIO: QUASE 36 MIL IMÓVEIS SEGUEM SEM LUZ NO INÍCIO DE 2027, E COPACABANA É O BAIRRO MAIS ATINGIDO",
    "fonte": "O GLOBO",
    "quando": "2027-01-02 01:17"
+  },
+  {
+   "titulo": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "nicho": "MERCADO",
+   "manchete": "PETRÓLEO SOBE E BITCOIN CAI APÓS EUA E ISRAEL LANÇAREM NOVOS ATAQUES AO IRÃO, COM PREÇOS DO PETRÓLEO PUXADOS EM PLATAFORMAS OFFSHORE",
+   "fonte": "MarketWatch",
+   "quando": "2027-01-02 01:33"
   }
  ]
 }
