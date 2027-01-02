@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "nicho": "GEOPOLÍTICA",
-   "manchete": "ROMÊNIA ACUSA RÚSSIA DE ATACAR TRÊS NAVIOS CARGUEIROS EM ÁGUAS DA OTAN",
-   "fonte": "BBC",
-   "quando": "2026-12-19 17:48"
-  },
-  {
    "titulo": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
    "nicho": "POLÍTICA",
    "manchete": "CONGRESSO DA COLÔMBIA APROVA LEI FISCAL, MAS ELA É INSUFICIENTE PARA EQUILIBRAR AS CONTAS PÚBLICAS",
@@ -3499,6 +3492,13 @@
    "manchete": "RELATÓRIO DA INTELIGÊNCIA DOS EUA DIZ QUE CUBA DEPENDE DA CHINA PARA DESENVOLVER SEU PROGRAMA DE DRONES",
    "fonte": "Poder360",
    "quando": "2027-01-02 10:47"
+  },
+  {
+   "titulo": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "nicho": "CRIPTO",
+   "manchete": "PERDAS COM INVASÕES A PLATAFORMAS DE CRIPTO CAEM 25% EM DEZEMBRO, PARA US$ 206 MILHÕES",
+   "fonte": "Cointelegraph",
+   "quando": "2027-01-02 11:17"
   }
  ]
 }
