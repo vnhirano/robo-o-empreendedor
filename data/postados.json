@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "Deltan é vítima de infame perseguição, diz Everardo Maciel",
-   "nicho": "POLÍTICA",
-   "manchete": "EX-SECRETÁRIO DA RECEITA, EVERARDO MACIEL, DIZ QUE ARGUMENTOS PARA IMPEDIR A DIPLOMAÇÃO DE DELTAN SÃO \"PÍFIOS\"",
-   "fonte": "Poder360",
-   "quando": "2026-12-19 16:17"
-  },
-  {
    "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
    "nicho": "POLÍTICA",
    "manchete": "MORAES ASSINA REDUÇÃO DE PENA DE MAIS 40 CONDENADOS COM A LEI DA DOSIMETRIA, E SOBE PARA 107 O NÚMERO DE BENEFICIADOS",
@@ -3499,6 +3492,13 @@
    "manchete": "PREMIÊ DE ISRAEL AFIRMA QUE OFENSIVA JUNTO AOS EUA MIRA PROGRAMA NUCLEAR DO IRÃ",
    "fonte": "Folha de S.Paulo",
    "quando": "2027-01-02 02:17"
+  },
+  {
+   "titulo": "EUA lançam \"mãe de todas as bombas\" no Irã",
+   "nicho": "EM ALTA",
+   "manchete": "EUA LANÇAM \"MÃE DE TODAS AS BOMBAS\" NO IRÃ",
+   "fonte": "UOL Notícias",
+   "quando": "2027-01-02 02:47"
   }
  ]
 }
