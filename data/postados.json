@@ -1,13 +1,6 @@
 {
  "postados": [
   {
-   "titulo": "EUA atacam barco perto da Colômbia; 3 pessoas são resgatadas",
-   "nicho": "POLÍTICA",
-   "manchete": "EUA ATACAM BARCO PERTO DA COLÔMBIA; COMANDO SUL DIZ QUE EMBARCAÇÃO ESTAVA ENVOLVIDA NO NARCOTRÁFICO E 3 PESSOAS FORAM RESGATADAS",
-   "fonte": "Poder360",
-   "quando": "2026-12-20 02:02"
-  },
-  {
    "titulo": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
    "nicho": "POLÍTICA",
    "manchete": "GOVERNO TRUMP PREPARA DEPORTAÇÃO DE 4.400 REFUGIADOS DA SOMÁLIA, E RUBIO DIZ QUE O GRUPO REPRESENTA 'RISCO À POLÍTICA EXTERNA'",
@@ -3499,6 +3492,13 @@
    "manchete": "MUSE, AGENTE DE IA DA META, ULTRAPASSA 10 MILHÕES DE DOWNLOADS E CHEGA AO TOPO DA APP STORE",
    "fonte": "Canaltech",
    "quando": "2027-01-02 17:48"
+  },
+  {
+   "titulo": "Iran says it struck British base in Cyprus as aerial threats intercepted",
+   "nicho": "PLANTÃO",
+   "manchete": "IRÃ DIZ QUE ATINGIU BASE BRITÂNICA NO CHIPRE ENQUANTO AMEAÇAS AÉREAS ERAM INTERCEPTADAS",
+   "fonte": "Reuters",
+   "quando": "2027-01-02 18:17"
   }
  ]
 }
